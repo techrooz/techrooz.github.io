@@ -620,5 +620,14 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
+ },
+ {
+  "at": "2026-12-06T16:18:32Z",
+  "cat": "news",
+  "photo": "",
+  "source": "",
+  "caption": "⚡ تست ارسال تک‌روز\nاین پیام فقط برای بررسی اتصال کاناله.",
+  "posted": false,
+  "silent": true
  }
 ]
