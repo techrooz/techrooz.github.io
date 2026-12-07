@@ -620,5 +620,13 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
+ },
+ {
+  "at": "2026-12-07T14:20:00Z",
+  "cat": "mobile",
+  "posted": false,
+  "silent": true,
+  "source": "https://telegram.org/blog/new-saved-messages-and-9-more",
+  "caption": "📌 <b>یه لینک رو توی تلگرام برای خودت فرستادی، ولی حالا پیداش نمی‌کنی؟</b>\n\nبرو توی <b>Saved Messages (پیام‌های ذخیره‌شده)</b> و روی عنوان بالای صفحه بزن. با <b>View as Chats (نمایش بر اساس گفتگو)</b>، پیام‌های فورواردشده به تفکیک چت یا کانالِ اصلی دیده می‌شن.\n\nمثلاً اگه لینک رو از یه کانال آموزشی ذخیره کردی، به‌جای زیرورو کردن همهٔ پیام‌ها، همون کانال رو توی فهرست باز کن.\n\nبرای اون دوستی بفرست که هرچی می‌بینه برای خودش فوروارد می‌کنه 😄\n<a href=\"https://telegram.org/blog/new-saved-messages-and-9-more\">راهنمای رسمی تلگرام</a>"
  }
 ]
