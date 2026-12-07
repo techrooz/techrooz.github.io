@@ -616,5 +616,194 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
+ },
+ {
+  "at": "2026-12-07T16:13:41Z",
+  "cat": "news",
+  "source": "https://developer.android.com/blog/posts/the-first-beta-of-android-18/",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "📱 <b>اندروید ۱۸ رسیده، ولی هنوز برای گوشی اصلی عجله نکن</b>\n\nگوگل ۴ دسامبر اولین بتای Android 18 را معرفی کرد؛ بتاست، نه نسخهٔ پایدار. اگر گوشی اصلی‌ات ابزار کارته، صبر منطقی‌تره. نکتهٔ مهم در یادداشت رسمی گوگل: کاربرهای Android 17 QPR3 Beta که می‌خواهند بدون پاک‌شدن داده به نسخهٔ پایدار همان شاخه بروند، نباید این بتا را نصب کنند.\n\n<a href=\"https://developer.android.com/blog/posts/the-first-beta-of-android-18/\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T05:00:00Z",
+  "cat": "ai",
+  "source": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>چت موقت با حذف‌کردن چت معمولی یکی نیست</b>\n\nChatGPT در Temporary Chat گفت‌وگو را در تاریخچه نشان نمی‌دهد و تا وقتی موقت است، از آن برای بهبود مدل استفاده نمی‌کند. این به معنی حذف فوری از همهٔ سامانه‌ها نیست. برای سؤال ساده‌ای که نمی‌خواهی بین چت‌های قبلی‌ات بماند، همین حالت را انتخاب کن؛ اطلاعات حساس هم وارد نکن.\n\n<a href=\"https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T05:40:00Z",
+  "cat": "mobile",
+  "source": "https://www.samsung.com/us/support/answer/ANS10003675/",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>گوشی سامسونگت رو می‌دی تعمیر؟ قبلش این گزینه رو ببین</b>\n\nروی مدل‌های سازگار، Maintenance mode برای تعمیرکار یک محیط جدا می‌سازد تا برای تست گوشی به عکس‌ها، پیام‌ها و حساب‌های اصلی‌ات دسترسی نداشته باشد. در تنظیمات عبارت Maintenance mode را جست‌وجو کن. قبل از تحویل، جداگانه بک‌آپ بگیر؛ این حالت جای نسخهٔ پشتیبان نیست.\n\n<a href=\"https://www.samsung.com/us/support/answer/ANS10003675/\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T06:20:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/drive/answer/176692?hl=en-LR",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>متن توی PDF اسکن‌شده انتخاب نمی‌شه؟ این‌طوری درش بیار</b>\n\nروی کامپیوتر، فایل خوانا را در Drive باز کن: راست‌کلیک روی فایل ← Open with ← Google Docs. گوگل متن قابل‌ویرایش می‌سازد، ولی ستون‌ها و جدول‌ها ممکن است درست درنیایند. برای تست، اول روی یک صفحهٔ غیرحساس امتحان کن و متن را با اصلش تطبیق بده.\n\n<a href=\"https://support.google.com/drive/answer/176692?hl=en-LR\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T07:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-ca/guide/iphone/iphd8ac2cfea/27/ios/27",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>متر نداری؟ آیفون برای یه اندازه‌گیری تقریبی به کارت میاد</b>\n\nبرنامهٔ Measure را باز کن، نقطهٔ شروع را انتخاب کن، گوشی را حرکت بده و نقطهٔ آخر را ثبت کن. برای تخمین عرض میز خوب است؛ برای برش، خریدی که میلی‌متر مهم است یا کار ساختمانی، با متر واقعی دوباره اندازه بگیر.\n\n<a href=\"https://support.apple.com/en-ca/guide/iphone/iphd8ac2cfea/27/ios/27\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T07:40:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/calendar/answer/11190973?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>جلسه وسط وقت تمرکزت افتاده؟ این گزینهٔ تقویم گوگل رو ببین</b>\n\nاگر حساب کاری یا آموزشی سازگاری داری، گزینهٔ Focus time را به‌عنوان یک رویداد امتحان کن. موقع ساخت می‌توانی مشخص کنی Google Calendar در آن بازه دعوت‌های جلسه را خودکار رد کند یا نه. قبل از فعال‌کردن رد خودکار، محدوده را چک کن که جلسهٔ لازم رد نشود.\n\n<a href=\"https://support.google.com/calendar/answer/11190973?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T08:20:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/accounts/answer/13548313?hl=en-8",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>Passkey یعنی گوشی رمز اثر انگشتت رو می‌فرسته؟ نه</b>\n\nاثر انگشت، تشخیص چهره یا پین برای بازکردن قفل روی دستگاه استفاده می‌شود. حساب گوگل برای تأیید ورود از سازوکار کلید دیجیتال استفاده می‌کند، نه ارسال اثر انگشت به سایت. فقط روی دستگاه شخصی که خودت قفلش را کنترل می‌کنی Passkey بساز.\n\n<a href=\"https://support.google.com/accounts/answer/13548313?hl=en-8\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T09:00:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/chrome/answer/12929150?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>با ۳۰ تب باز، کروم کند شده؟ تب‌ها رو لازم نیست ببندی</b>\n\nدر کروم کامپیوتر، Settings ← Performance ← Memory Saver را ببین. کروم برای آزاد کردن حافظه تب‌های غیرفعال را موقتاً از کار می‌اندازد و وقتی برگردی دوباره بارشان می‌کند. اگر سایتی باید همیشه فعال بماند، آن را به فهرست استثناها اضافه کن.\n\n<a href=\"https://support.google.com/chrome/answer/12929150?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T09:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-us/118570",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>یه آهنگ شنیدی و اسمش رو نمی‌دونی؟ لازم نیست اپ باز کنی</b>\n\nروی آیفون کنترل Recognize Music را به Control Center اضافه کن. دفعهٔ بعد که آهنگ پخش شد، همان کنترل را بزن تا شزم تلاش کند اسمش را تشخیص بدهد. اگر پیدا نکرد، روی بخش واضح‌تر آهنگ دوباره امتحان کن.\n\n<a href=\"https://support.apple.com/en-us/118570\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T10:20:00Z",
+  "cat": "free",
+  "source": "https://support.mozilla.org/en-US/kb/website-translation",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>ترجمهٔ صفحه، بدون فرستادن متنش به سرور؟</b>\n\nفایرفاکس برای زبان‌های پشتیبانی‌شده ترجمهٔ داخلی دارد و پردازش ترجمه را روی دستگاه انجام می‌دهد. اگر گزینهٔ ترجمه را کنار نوار آدرس می‌بینی، یک صفحهٔ آزمایشی را باز کن و زبان‌ها را بررسی کن. برای هر جفت‌زبانی در دسترس نیست.\n\n<a href=\"https://support.mozilla.org/en-US/kb/website-translation\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T11:00:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/docs/answer/190843?hl=en-en",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>یه متن توی گوگل‌داکس پاک شد؟ قبل از بازنویسی اینجا رو نگاه کن</b>\n\nدر نسخهٔ کامپیوتر File ← Version history ← See version history را باز کن. قبل از برگرداندن کل سند، بخش لازم را از نسخهٔ قبلی پیدا کن. اگر فقط یک پاراگراف جا افتاده، همان را بردار تا اصلاح‌های تازهٔ بقیه از بین نرود. برای دیدن تاریخچه به دسترسی ویرایش نیاز داری.\n\n<a href=\"https://support.google.com/docs/answer/190843?hl=en-en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T11:40:00Z",
+  "cat": "free",
+  "source": "https://support.apple.com/en-euro/guide/mac-help/mh26782/mac",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>روی مک فقط از یک تکهٔ صفحه فیلم بگیر</b>\n\nShift+Command+5 را بزن و گزینهٔ ضبط بخشی از صفحه را انتخاب کن. کادر را روی همان پنجره یا نمودار بگیر، نه کل دسکتاپ. برای فرستادن یک باگ، این روش کمک می‌کند تب‌ها و اعلان‌های شخصی بی‌دلیل توی ویدیو نیفتند.\n\n<a href=\"https://support.apple.com/en-euro/guide/mac-help/mh26782/mac\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T12:20:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-gb/102635",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>رمز وای‌فای رو برای مهمون بلند بلند نخون</b>\n\nاگر هر دو دستگاه شرایط اپل را دارند (از جمله روشن بودن Wi-Fi و بلوتوث و ذخیره بودن اطلاعات حساب در مخاطبین)، روی آیفون متصل و بازشده می‌توانی Share Password را بزنی، وقتی طرف مقابل همان شبکه را انتخاب می‌کند. روی دستگاه‌های ناسازگار این پنجره ظاهر نمی‌شود.\n\n<a href=\"https://support.apple.com/en-gb/102635\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T13:00:00Z",
+  "cat": "free",
+  "source": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>گیت‌هاب جلوی فرستادن فایل رو گرفت؟ اول دنبال کلید API بگرد</b>\n\nPush protection می‌تواند قبل از انتشار بعضی رازهای شناخته‌شده، مثل توکن API، جلوی push را بگیرد. اگر اخطار دیدی، به‌جای رد کردن هشدار، مقدار را از فایل و تاریخچهٔ در حال ارسال پاک کن؛ اگر جایی در معرض دیگران قرار گرفته، کلید را هم عوض کن.\n\n<a href=\"https://docs.github.com/en/code-security/concepts/secret-security/push-protection\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T13:40:00Z",
+  "cat": "free",
+  "source": "https://learn.microsoft.com/en-us/windows/powertoys/image-resizer",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>۱۰ عکس رو یکی‌یکی کوچیک نکن؛ این ابزار ویندوز دسته‌ای انجامش می‌ده</b>\n\nاگر PowerToys نصب و Image Resizer فعال باشد، در File Explorer چند عکس را انتخاب کن و از منوی راست‌کلیک Resize with Image Resizer را بزن. برای بار اول نسخه‌های کوچک‌شده را جدا بساز و دقت کن فایل‌های اصلی جایگزین نشوند.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/image-resizer\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T14:20:00Z",
+  "cat": "ai",
+  "source": "https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>وقت خوندن متن طولانی رو نداری؟ اول یه مرور صوتی بگیر</b>\n\nدر NotebookLM یک منبع غیرحساس اضافه کن و Audio Overview بگیر. استفادهٔ خوبش مرور کلی است: اگر در خلاصه یک تاریخ، عدد یا ادعای مهم شنیدی، همان را در منبع اصلی پیدا کن. این فایل صوتی جای خود منبع را نمی‌گیرد.\n\n<a href=\"https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T15:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-ie/104962",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>اسم این گل چیه؟ اگه آیفون سازگار داری از خود عکس بپرس</b>\n\nدر Photos عکس واضح را باز کن. اگر دکمهٔ اطلاعات علامت درخشان یا نماد شناسایی داشت، Visual Look Up را امتحان کن. نتیجه فقط پیشنهاد است؛ برای تصمیم‌هایی مثل خوردن گیاه یا قارچ به تشخیص گوشی تکیه نکن.\n\n<a href=\"https://support.apple.com/en-ie/104962\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T15:40:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/accounts/answer/3024190?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>گرفتن بک‌آپ گوگل یعنی فایل‌ها از حسابت پاک می‌شن؟ نه</b>\n\nدر Google Takeout می‌توانی فقط سرویس موردنظرت را انتخاب کنی و یک نسخه از داده‌ات بگیری. دانلود نسخهٔ پشتیبان داده را از سرور گوگل حذف نمی‌کند. از یک دستهٔ کوچک شروع کن، فایل خروجی را باز کن و جایی نگه دار که عمومی نباشد.\n\n<a href=\"https://support.google.com/accounts/answer/3024190?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T16:20:00Z",
+  "cat": "free",
+  "source": "https://support.microsoft.com/en-us/windows/experience/snap-your-windows",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>دو پنجره رو کنار هم بچین، بدون اینکه اندازه‌شون رو با ماوس تنظیم کنی</b>\n\nدر ویندوز ۱۱، Win+Z را بزن، یکی از چیدمان‌های Snap را انتخاب کن و برای بخش دوم پنجرهٔ دیگر را بگذار. مثلاً سمت چپ مقاله، سمت راست یادداشت. چیدمان‌های قابل‌نمایش به اندازهٔ صفحه هم بستگی دارند.\n\n<a href=\"https://support.microsoft.com/en-us/windows/experience/snap-your-windows\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T17:00:00Z",
+  "cat": "free",
+  "source": "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>روی ویندوز حرف بزن تا متن تایپ شه</b>\n\nدر یک کادر متن روی ویندوز، Win+H را بزن. برای Voice typing میکروفون و اینترنت لازم است. اول با جملهٔ غیرحساس تست کن و اگر زبان موردنظرت در تنظیمات پشتیبانی نمی‌شود، تصور نکن مشکل از میکروفون است.\n\n<a href=\"https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T17:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/android/answer/9286773?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>یه فایل حجیم رو می‌خوای به گوشی کناری بدی؟ لازم نیست اول آپلود کنی</b>\n\nدر منوی Share دستگاه اندرویدی Quick Share را انتخاب کن. روی دستگاه سازگارِ گیرنده، قفل را باز کن و تأیید بگیر. فقط همان دستگاه درست را انتخاب کن؛ اگر برای دریافت، نمایش‌پذیری را گسترده کردی، بعدش دوباره محدودش کن.\n\n<a href=\"https://support.google.com/android/answer/9286773?hl=en\">منبع رسمی</a>"
  }
 ]
