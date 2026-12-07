@@ -140,9 +140,11 @@ def one_pass():
         if r.get("ok"):
             item["posted"] = True
             changed = True
-    # keep only the last 50 posted items so the file stays small
-    posted = [i for i in queue if i.get("posted")][-50:]
-    queue = posted + [i for i in queue if not i.get("posted")]
+    # Keep every published site article available to the site builder, even
+    # after its queue entry falls outside the recent Telegram history.
+    posted = [i for i in queue if i.get("posted")]
+    archived_site = [i for i in posted[:-50] if i.get("site")]
+    queue = archived_site + posted[-50:] + [i for i in queue if not i.get("posted")]
     with open(QUEUE, "w", encoding="utf-8") as f:
         json.dump(queue, f, ensure_ascii=False, indent=1)
     print("changed" if changed else "nothing due")
