@@ -48,38 +48,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-17T12:00:00Z",
-  "cat": "reel",
-  "photo": "https://techrooz.github.io/v/cover_internet.jpg",
-  "caption": "🌐 <b>اگه اینترنت رو دو برابر سریع کنن، باز هم کند می‌شه؟</b>\n\nامشب ریلش توی اینستاگرام میاد 🔔\n\n⚡ تک‌روز | @techrooz_fa",
-  "source": "",
-  "posted": true
- },
- {
-  "at": "2026-11-17T15:10:00Z",
-  "cat": "reel",
-  "video_src": "https://techrooz.github.io/v/internet_v2.mp4",
-  "caption": "🌐 <b>اینترنت دو برابر سریع‌تر؛ ولی باز هم کند؟</b>\n\nریلش همین الان توی اینستاگرام اومد 👇\n\n💬 کلمه‌ی «اینترنت» رو کامنت کن تا راهنما رو بفرستیم.\n\n📲 اینستاگرام: instagram.com/techrooz.fa\n⚡ تک‌روز | @techrooz_fa",
-  "source": "",
-  "posted": true
- },
- {
-  "at": "2026-11-18T06:30:00Z",
-  "cat": "poll",
-  "photo": "",
-  "poll": {
-   "question": "عکس مهم رو توی واتساپ چطوری می‌فرستی؟",
-   "options": [
-    "عکس معمولی",
-    "به‌شکل فایل (Document)",
-    "نمی‌دونستم فایل هم می‌شه"
-   ]
-  },
-  "caption": "",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-11-18T08:30:00Z",
   "cat": "ai",
   "photo": "",
@@ -89,14 +57,6 @@
    "title": "ساخت تصویر با هوش مصنوعی (قسمت 3 از ۴): درست کردن خروجی خراب",
    "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\nعکس اولت خوب نشد؟ طبیعیه. این ۴ تا ترفند رو بزن:\n1️⃣ <b>دست خراب؟</b> بنویس <code>hands out of frame</code>\n2️⃣ <b>متن توی عکس غلطه؟</b> بنویس <code>no text</code> و متن رو بعداً با خود گوشی اضافه کن.\n3️⃣ <b>خیلی ساختگیه؟</b> اضافه کن <code>natural skin texture, candid, slight film grain</code>\n4️⃣ <b>ترکیب‌بندی بده؟</b> بنویس <code>subject centered, plenty of empty space on the right</code>\n\n▪️ از «نه» و «بدون» طولانی استفاده نکن؛ کوتاه و مشخص بنویس.\n▪️ بعد از ۳ تا ۴ بار تلاش، پرامپت رو از صفر بنویس؛ ادامه‌دادن روی پرامپت خراب معمولاً وقت تلف کردنه."
   },
-  "posted": true
- },
- {
-  "at": "2026-11-18T14:10:00Z",
-  "cat": "reel",
-  "video_src": "https://techrooz.github.io/v/waphoto.mp4",
-  "caption": "📷 <b>چرا واتساپ کیفیت عکس رو خراب می‌کنه؟</b>\n\nریلش همین الان توی اینستاگرام اومد؛ اینجا هم ببین 👇\n\n💬 عکس مهم رو تا حالا به‌صورت فایل (Document) فرستادی؟\n\n📲 اینستاگرام: instagram.com/techrooz.fa\n⚡ تک‌روز | @techrooz_fa",
-  "source": "",
   "posted": true
  },
  {
@@ -579,88 +539,6 @@
   "caption": "⚡ <b>وقت خوندن متن طولانی رو نداری؟ اول یه مرور صوتی بگیر</b>\n\nدر NotebookLM یک منبع غیرحساس اضافه کن و Audio Overview بگیر. استفادهٔ خوبش مرور کلی است: اگر در خلاصه یک تاریخ، عدد یا ادعای مهم شنیدی، همان را در منبع اصلی پیدا کن. این فایل صوتی جای خود منبع را نمی‌گیرد.\n\n<a href=\"https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/\">منبع رسمی</a>"
  },
  {
-  "at": "2026-11-02T12:00:00Z",
-  "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
-  "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
-  "source": "https://www.engadget.com/2303446/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/",
-  "posted": false,
-  "hold": true,
-  "cat": "games"
- },
- {
-  "at": "2026-11-17T16:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎬 <b>۵ پرامپت برای ساخت ویدیوی ۴ تا ۶ ثانیه‌ای با هوش مصنوعی</b>\n\nفرمول ساده‌ی همه‌شون: سوژه + حرکت + حرکت دوربین + نور + سبک 👇\n\n1️⃣ <b>چای و باران</b>\n<code>Slow dolly-in on a steaming cup of tea on a wooden table beside a rainy window, warm soft light, shallow depth of field, calm mood, 5 seconds, cinematic</code>\n\n2️⃣ <b>خیابان شب</b>\n<code>A quiet city street at night after rain, neon reflections on the wet asphalt, a person with an umbrella walks away from the camera, slow tracking shot, cinematic, 6 seconds</code>\n\n3️⃣ <b>طبیعت و مه</b>\n<code>Aerial slow flight over a misty pine forest at sunrise, light rays through the fog, smooth drone movement, realistic, 6 seconds</code>\n\n4️⃣ <b>قهوه‌ریزی</b>\n<code>Macro shot of coffee being poured into a white cup, steam rising, slow motion, dark background with soft side light, 4 seconds</code>\n\n5️⃣ <b>گربه کنار پنجره</b>\n<code>A cat sitting on a windowsill watching snow fall outside, gentle camera push-in, soft daylight, cozy atmosphere, 5 seconds</code>\n\n💡 <b>نکته‌ها:</b>\n▪️ فقط یه حرکت اصلی توی هر پرامپت بنویس؛ چند حرکت همزمان معمولاً خراب می‌شه\n▪️ حرکت دوربین رو صریح بنویس (dolly-in، tracking، aerial)\n▪️ انتظار نداشته باش بار اول عالی باشه؛ ۲ تا ۳ بار امتحان کن\n\n⚠️ <b>صادقانه:</b> ابزارهای ساخت ویدیو (مثل Kling، Hailuo، Veo، Runway و...) رو ما برای ایران تست نکردیم. بیشترشون ممکنه نیاز به فیلترشکن یا اعتبار/اشتراک داشته باشن و نسخه‌ی رایگانشون محدودیت داره. پرامپت‌ها رو برای هر ابزاری می‌تونی استفاده کنی.\n\n💬 تو از کدوم ابزار ویدیو بدون مشکل استفاده می‌کنی؟ کامنت بذار تا بقیه هم بدونن.\n\n#پرامپت_ویدیو #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "پنج پرامپت ویدیوی سینمایی کوتاه",
-   "body": "فرمول پرامپت ویدیو: سوژه، حرکت، حرکت دوربین، نور و سبک. پنج نمونه:\n\n<b>1. چای و باران</b>\n<code>Slow dolly-in on a steaming cup of tea on a wooden table beside a rainy window, warm soft light, shallow depth of field, calm mood, 5 seconds, cinematic</code>\n\n<b>2. خیابان شب</b>\n<code>A quiet city street at night after rain, neon reflections on the wet asphalt, a person with an umbrella walks away from the camera, slow tracking shot, cinematic, 6 seconds</code>\n\n<b>3. طبیعت و مه</b>\n<code>Aerial slow flight over a misty pine forest at sunrise, light rays through the fog, smooth drone movement, realistic, 6 seconds</code>\n\n<b>4. قهوه‌ریزی</b>\n<code>Macro shot of coffee being poured into a white cup, steam rising, slow motion, dark background with soft side light, 4 seconds</code>\n\n<b>5. گربه کنار پنجره</b>\n<code>A cat sitting on a windowsill watching snow fall outside, gentle camera push-in, soft daylight, cozy atmosphere, 5 seconds</code>\n\nتوجه: ابزارهای تولید ویدیو را برای کاربران ایران بررسی نکرده‌ایم. بسیاری از آن‌ها ممکن است نیازمند فیلترشکن یا اعتبار پولی باشند."
-  },
-  "posted": false,
-  "hold": true,
-  "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-11-21T16:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎥 <b>۵ پرامپت ویدیو برای ریل، استوری و پس‌زمینه</b>\n\n\n1️⃣ <b>چرخش گوشی</b>\n<code>A smartphone slowly rotating on a dark glossy surface, cyan and violet rim light, soft reflections, smooth orbit camera, 6 seconds, product commercial style</code>\n\n2️⃣ <b>ذرات و لوگو</b>\n<code>Glowing cyan particles flowing and forming a simple chip shape on a dark navy background, slow camera push-in, soft bloom, 5 seconds</code>\n\n3️⃣ <b>دست و صفحه‌کلید</b>\n<code>Close-up of hands typing on a laptop keyboard at night, soft screen glow on the face out of focus, slow rack focus, 5 seconds, cinematic</code>\n\n4️⃣ <b>رباتِ پرنده</b>\n<code>A small friendly white robot floating through a bright modern room, gentle handheld camera follow, soft daylight, 6 seconds, 3D animation style</code>\n\n5️⃣ <b>لوپ آرام</b>\n<code>Seamless loop: slow-moving gradient waves in navy, cyan and violet, smooth, minimal, calm, 6 seconds, no objects</code>\n\n💡 برای استوری، آخرش اضافه کن <code>vertical 9:16</code>.\n\n⚠️ مثل پست قبلی: ابزارهای ویدیو رو ما برای ایران تست نکردیم و ممکنه فیلترشکن یا اشتراک بخوان.\n\n💬 این هفته چی ساختی؟ همین‌جا برامون بفرست.\n📌 برای دوستی که ریل می‌سازه بفرست 👀\n\n#پرامپت_ویدیو #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "پنج پرامپت ویدیو برای محتوا و تبلیغ",
-   "body": "پنج پرامپت ویدیوی کوتاه برای ریل، استوری و پس‌زمینه:\n\n<b>1. چرخش گوشی</b>\n<code>A smartphone slowly rotating on a dark glossy surface, cyan and violet rim light, soft reflections, smooth orbit camera, 6 seconds, product commercial style</code>\n\n<b>2. ذرات و لوگو</b>\n<code>Glowing cyan particles flowing and forming a simple chip shape on a dark navy background, slow camera push-in, soft bloom, 5 seconds</code>\n\n<b>3. دست و صفحه‌کلید</b>\n<code>Close-up of hands typing on a laptop keyboard at night, soft screen glow on the face out of focus, slow rack focus, 5 seconds, cinematic</code>\n\n<b>4. رباتِ پرنده</b>\n<code>A small friendly white robot floating through a bright modern room, gentle handheld camera follow, soft daylight, 6 seconds, 3D animation style</code>\n\n<b>5. لوپ آرام</b>\n<code>Seamless loop: slow-moving gradient waves in navy, cyan and violet, smooth, minimal, calm, 6 seconds, no objects</code>\n\nبرای استوری در پایان عبارت vertical 9:16 را اضافه کنید. ابزارهای تولید ویدیو برای کاربران ایران بررسی نشده‌اند و ممکن است نیاز به فیلترشکن یا اشتراک داشته باشند."
-  },
-  "posted": false,
-  "hold": true,
-  "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-08T15:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/104962",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>اسم این گل چیه؟ اگه آیفون سازگار داری از خود عکس بپرس</b>\n\nدر Photos عکس واضح را باز کن. اگر دکمهٔ اطلاعات علامت درخشان یا نماد شناسایی داشت، Visual Look Up را امتحان کن. نتیجه فقط پیشنهاد است؛ برای تصمیم‌هایی مثل خوردن گیاه یا قارچ به تشخیص گوشی تکیه نکن.\n\n<a href=\"https://support.apple.com/en-ie/104962\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-08T15:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/accounts/answer/3024190?hl=en",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>گرفتن بک‌آپ گوگل یعنی فایل‌ها از حسابت پاک می‌شن؟ نه</b>\n\nدر Google Takeout می‌توانی فقط سرویس موردنظرت را انتخاب کنی و یک نسخه از داده‌ات بگیری. دانلود نسخهٔ پشتیبان داده را از سرور گوگل حذف نمی‌کند. از یک دستهٔ کوچک شروع کن، فایل خروجی را باز کن و جایی نگه دار که عمومی نباشد.\n\n<a href=\"https://support.google.com/accounts/answer/3024190?hl=en\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-08T16:20:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/windows/experience/snap-your-windows",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>دو پنجره رو کنار هم بچین، بدون اینکه اندازه‌شون رو با ماوس تنظیم کنی</b>\n\nدر ویندوز ۱۱، Win+Z را بزن، یکی از چیدمان‌های Snap را انتخاب کن و برای بخش دوم پنجرهٔ دیگر را بگذار. مثلاً سمت چپ مقاله، سمت راست یادداشت. چیدمان‌های قابل‌نمایش به اندازهٔ صفحه هم بستگی دارند.\n\n<a href=\"https://support.microsoft.com/en-us/windows/experience/snap-your-windows\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-08T17:00:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>روی ویندوز حرف بزن تا متن تایپ شه</b>\n\nدر یک کادر متن روی ویندوز، Win+H را بزن. برای Voice typing میکروفون و اینترنت لازم است. اول با جملهٔ غیرحساس تست کن و اگر زبان موردنظرت در تنظیمات پشتیبانی نمی‌شود، تصور نکن مشکل از میکروفون است.\n\n<a href=\"https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-08T17:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/android/answer/9286773?hl=en",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>یه فایل حجیم رو می‌خوای به گوشی کناری بدی؟ لازم نیست اول آپلود کنی</b>\n\nدر منوی Share دستگاه اندرویدی Quick Share را انتخاب کن. روی دستگاه سازگارِ گیرنده، قفل را باز کن و تأیید بگیر. فقط همان دستگاه درست را انتخاب کن؛ اگر برای دریافت، نمایش‌پذیری را گسترده کردی، بعدش دوباره محدودش کن.\n\n<a href=\"https://support.google.com/android/answer/9286773?hl=en\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T14:24:00Z",
   "cat": "free",
   "source": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history",
@@ -719,6 +597,88 @@
    "title": "فایرفاکس ۱۶۲ لینک را تمیزتر کپی می‌کند؛ کدام میان‌بر باید تنظیم شود؟",
    "body": "موزیلا در نسخهٔ ۱۶۲ که ۸ دسامبر عرضه شد، رفتار میان‌بر کپی نشانیِ برگهٔ فعلی را تغییر داده: هنگام کپی، پارامترهای رهگیریِ قابل‌تشخیص حذف می‌شوند. اگر زیاد لینکِ مقاله و آموزش می‌فرستی، نتیجه می‌تواند خواناتر باشد.\n\n<b>چطور امتحانش کنی؟</b> اول نسخه را در About Firefox ببین. در نوار آدرس about:keyboard را باز کن، مسیر مربوط به میان‌بر کپی URL برگهٔ فعلی را پیدا کن و کلید دلخواهت را تعیین کن. برای این کار میان‌بر پیش‌فرضی تعیین نشده.\n\n<b>آزمایش دو نسخه:</b> نشانی همان صفحه را یک بار مثل قبل از نوار آدرس کپی کن و یک بار با میان‌بر جدید. هر دو را در یک یادداشت ساده بچسبان و مقایسه کن. قبل از فرستادن، لینک جدید را باز کن و مطمئن شو همچنان همان صفحه و همان گزینه‌های لازم را نشان می‌دهد.\n\nهر چیزی بعد از علامت سؤال رهگیری نیست؛ بعضی پارامترها انتخاب محصول یا نتیجهٔ جست‌وجو را مشخص می‌کنند. لینک دعوت، پرداخت یا دسترسی خصوصی را برای امتحان پخش نکن. اگر این ترفند به دردت خورد، نکته‌های کوتاه مرورگر را هم از دکمهٔ عضویت در تلگرام دنبال کن."
   }
+ },
+ {
+  "at": "2026-12-08T15:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-ie/104962",
+  "posted": true,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>اسم این گل چیه؟ اگه آیفون سازگار داری از خود عکس بپرس</b>\n\nدر Photos عکس واضح را باز کن. اگر دکمهٔ اطلاعات علامت درخشان یا نماد شناسایی داشت، Visual Look Up را امتحان کن. نتیجه فقط پیشنهاد است؛ برای تصمیم‌هایی مثل خوردن گیاه یا قارچ به تشخیص گوشی تکیه نکن.\n\n<a href=\"https://support.apple.com/en-ie/104962\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-11-02T12:00:00Z",
+  "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
+  "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
+  "source": "https://www.engadget.com/2303446/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/",
+  "posted": false,
+  "hold": true,
+  "cat": "games"
+ },
+ {
+  "at": "2026-11-17T16:30:00Z",
+  "cat": "ai",
+  "photo": "",
+  "source": "",
+  "caption": "🎬 <b>۵ پرامپت برای ساخت ویدیوی ۴ تا ۶ ثانیه‌ای با هوش مصنوعی</b>\n\nفرمول ساده‌ی همه‌شون: سوژه + حرکت + حرکت دوربین + نور + سبک 👇\n\n1️⃣ <b>چای و باران</b>\n<code>Slow dolly-in on a steaming cup of tea on a wooden table beside a rainy window, warm soft light, shallow depth of field, calm mood, 5 seconds, cinematic</code>\n\n2️⃣ <b>خیابان شب</b>\n<code>A quiet city street at night after rain, neon reflections on the wet asphalt, a person with an umbrella walks away from the camera, slow tracking shot, cinematic, 6 seconds</code>\n\n3️⃣ <b>طبیعت و مه</b>\n<code>Aerial slow flight over a misty pine forest at sunrise, light rays through the fog, smooth drone movement, realistic, 6 seconds</code>\n\n4️⃣ <b>قهوه‌ریزی</b>\n<code>Macro shot of coffee being poured into a white cup, steam rising, slow motion, dark background with soft side light, 4 seconds</code>\n\n5️⃣ <b>گربه کنار پنجره</b>\n<code>A cat sitting on a windowsill watching snow fall outside, gentle camera push-in, soft daylight, cozy atmosphere, 5 seconds</code>\n\n💡 <b>نکته‌ها:</b>\n▪️ فقط یه حرکت اصلی توی هر پرامپت بنویس؛ چند حرکت همزمان معمولاً خراب می‌شه\n▪️ حرکت دوربین رو صریح بنویس (dolly-in، tracking، aerial)\n▪️ انتظار نداشته باش بار اول عالی باشه؛ ۲ تا ۳ بار امتحان کن\n\n⚠️ <b>صادقانه:</b> ابزارهای ساخت ویدیو (مثل Kling، Hailuo، Veo، Runway و...) رو ما برای ایران تست نکردیم. بیشترشون ممکنه نیاز به فیلترشکن یا اعتبار/اشتراک داشته باشن و نسخه‌ی رایگانشون محدودیت داره. پرامپت‌ها رو برای هر ابزاری می‌تونی استفاده کنی.\n\n💬 تو از کدوم ابزار ویدیو بدون مشکل استفاده می‌کنی؟ کامنت بذار تا بقیه هم بدونن.\n\n#پرامپت_ویدیو #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+  "site": {
+   "title": "پنج پرامپت ویدیوی سینمایی کوتاه",
+   "body": "فرمول پرامپت ویدیو: سوژه، حرکت، حرکت دوربین، نور و سبک. پنج نمونه:\n\n<b>1. چای و باران</b>\n<code>Slow dolly-in on a steaming cup of tea on a wooden table beside a rainy window, warm soft light, shallow depth of field, calm mood, 5 seconds, cinematic</code>\n\n<b>2. خیابان شب</b>\n<code>A quiet city street at night after rain, neon reflections on the wet asphalt, a person with an umbrella walks away from the camera, slow tracking shot, cinematic, 6 seconds</code>\n\n<b>3. طبیعت و مه</b>\n<code>Aerial slow flight over a misty pine forest at sunrise, light rays through the fog, smooth drone movement, realistic, 6 seconds</code>\n\n<b>4. قهوه‌ریزی</b>\n<code>Macro shot of coffee being poured into a white cup, steam rising, slow motion, dark background with soft side light, 4 seconds</code>\n\n<b>5. گربه کنار پنجره</b>\n<code>A cat sitting on a windowsill watching snow fall outside, gentle camera push-in, soft daylight, cozy atmosphere, 5 seconds</code>\n\nتوجه: ابزارهای تولید ویدیو را برای کاربران ایران بررسی نکرده‌ایم. بسیاری از آن‌ها ممکن است نیازمند فیلترشکن یا اعتبار پولی باشند."
+  },
+  "posted": false,
+  "hold": true,
+  "hold_reason": "video tool availability/names not verified"
+ },
+ {
+  "at": "2026-11-21T16:30:00Z",
+  "cat": "ai",
+  "photo": "",
+  "source": "",
+  "caption": "🎥 <b>۵ پرامپت ویدیو برای ریل، استوری و پس‌زمینه</b>\n\n\n1️⃣ <b>چرخش گوشی</b>\n<code>A smartphone slowly rotating on a dark glossy surface, cyan and violet rim light, soft reflections, smooth orbit camera, 6 seconds, product commercial style</code>\n\n2️⃣ <b>ذرات و لوگو</b>\n<code>Glowing cyan particles flowing and forming a simple chip shape on a dark navy background, slow camera push-in, soft bloom, 5 seconds</code>\n\n3️⃣ <b>دست و صفحه‌کلید</b>\n<code>Close-up of hands typing on a laptop keyboard at night, soft screen glow on the face out of focus, slow rack focus, 5 seconds, cinematic</code>\n\n4️⃣ <b>رباتِ پرنده</b>\n<code>A small friendly white robot floating through a bright modern room, gentle handheld camera follow, soft daylight, 6 seconds, 3D animation style</code>\n\n5️⃣ <b>لوپ آرام</b>\n<code>Seamless loop: slow-moving gradient waves in navy, cyan and violet, smooth, minimal, calm, 6 seconds, no objects</code>\n\n💡 برای استوری، آخرش اضافه کن <code>vertical 9:16</code>.\n\n⚠️ مثل پست قبلی: ابزارهای ویدیو رو ما برای ایران تست نکردیم و ممکنه فیلترشکن یا اشتراک بخوان.\n\n💬 این هفته چی ساختی؟ همین‌جا برامون بفرست.\n📌 برای دوستی که ریل می‌سازه بفرست 👀\n\n#پرامپت_ویدیو #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+  "site": {
+   "title": "پنج پرامپت ویدیو برای محتوا و تبلیغ",
+   "body": "پنج پرامپت ویدیوی کوتاه برای ریل، استوری و پس‌زمینه:\n\n<b>1. چرخش گوشی</b>\n<code>A smartphone slowly rotating on a dark glossy surface, cyan and violet rim light, soft reflections, smooth orbit camera, 6 seconds, product commercial style</code>\n\n<b>2. ذرات و لوگو</b>\n<code>Glowing cyan particles flowing and forming a simple chip shape on a dark navy background, slow camera push-in, soft bloom, 5 seconds</code>\n\n<b>3. دست و صفحه‌کلید</b>\n<code>Close-up of hands typing on a laptop keyboard at night, soft screen glow on the face out of focus, slow rack focus, 5 seconds, cinematic</code>\n\n<b>4. رباتِ پرنده</b>\n<code>A small friendly white robot floating through a bright modern room, gentle handheld camera follow, soft daylight, 6 seconds, 3D animation style</code>\n\n<b>5. لوپ آرام</b>\n<code>Seamless loop: slow-moving gradient waves in navy, cyan and violet, smooth, minimal, calm, 6 seconds, no objects</code>\n\nبرای استوری در پایان عبارت vertical 9:16 را اضافه کنید. ابزارهای تولید ویدیو برای کاربران ایران بررسی نشده‌اند و ممکن است نیاز به فیلترشکن یا اشتراک داشته باشند."
+  },
+  "posted": false,
+  "hold": true,
+  "hold_reason": "video tool availability/names not verified"
+ },
+ {
+  "at": "2026-12-08T15:40:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/accounts/answer/3024190?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>گرفتن بک‌آپ گوگل یعنی فایل‌ها از حسابت پاک می‌شن؟ نه</b>\n\nدر Google Takeout می‌توانی فقط سرویس موردنظرت را انتخاب کنی و یک نسخه از داده‌ات بگیری. دانلود نسخهٔ پشتیبان داده را از سرور گوگل حذف نمی‌کند. از یک دستهٔ کوچک شروع کن، فایل خروجی را باز کن و جایی نگه دار که عمومی نباشد.\n\n<a href=\"https://support.google.com/accounts/answer/3024190?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T16:20:00Z",
+  "cat": "free",
+  "source": "https://support.microsoft.com/en-us/windows/experience/snap-your-windows",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>دو پنجره رو کنار هم بچین، بدون اینکه اندازه‌شون رو با ماوس تنظیم کنی</b>\n\nدر ویندوز ۱۱، Win+Z را بزن، یکی از چیدمان‌های Snap را انتخاب کن و برای بخش دوم پنجرهٔ دیگر را بگذار. مثلاً سمت چپ مقاله، سمت راست یادداشت. چیدمان‌های قابل‌نمایش به اندازهٔ صفحه هم بستگی دارند.\n\n<a href=\"https://support.microsoft.com/en-us/windows/experience/snap-your-windows\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T17:00:00Z",
+  "cat": "free",
+  "source": "https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>روی ویندوز حرف بزن تا متن تایپ شه</b>\n\nدر یک کادر متن روی ویندوز، Win+H را بزن. برای Voice typing میکروفون و اینترنت لازم است. اول با جملهٔ غیرحساس تست کن و اگر زبان موردنظرت در تنظیمات پشتیبانی نمی‌شود، تصور نکن مشکل از میکروفون است.\n\n<a href=\"https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T17:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/android/answer/9286773?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>یه فایل حجیم رو می‌خوای به گوشی کناری بدی؟ لازم نیست اول آپلود کنی</b>\n\nدر منوی Share دستگاه اندرویدی Quick Share را انتخاب کن. روی دستگاه سازگارِ گیرنده، قفل را باز کن و تأیید بگیر. فقط همان دستگاه درست را انتخاب کن؛ اگر برای دریافت، نمایش‌پذیری را گسترده کردی، بعدش دوباره محدودش کن.\n\n<a href=\"https://support.google.com/android/answer/9286773?hl=en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-09T05:00:00Z",
