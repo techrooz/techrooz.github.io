@@ -1,23 +1,5 @@
 [
  {
-  "at": "2026-11-12T06:30:00Z",
-  "cat": "poll",
-  "photo": "",
-  "poll": {
-   "question": "توی کلمه‌ی «strawberry» چندتا حرف r هست؟",
-   "options": [
-    "۲ تا",
-    "۳ تا",
-    "۴ تا"
-   ],
-   "correct": 1,
-   "explanation": "سه تا. ولی بعضی چت‌بات‌ها گاهی غلط می‌گن؛ بعداً توضیحش می‌دیم."
-  },
-  "caption": "",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-11-12T08:30:00Z",
   "cat": "ai",
   "photo": "",
@@ -582,6 +564,15 @@
   "caption": "📱 <b>اندروید ۱۸ رسیده، ولی هنوز برای گوشی اصلی عجله نکن</b>\n\nگوگل ۴ دسامبر اولین بتای Android 18 را معرفی کرد؛ بتاست، نه نسخهٔ پایدار. اگر گوشی اصلی‌ات ابزار کارته، صبر منطقی‌تره. نکتهٔ مهم در یادداشت رسمی گوگل: کاربرهای Android 17 QPR3 Beta که می‌خواهند بدون پاک‌شدن داده به نسخهٔ پایدار همان شاخه بروند، نباید این بتا را نصب کنند.\n\n<a href=\"https://developer.android.com/blog/posts/the-first-beta-of-android-18/\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-08T05:00:00Z",
+  "cat": "ai",
+  "source": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+  "posted": true,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>چت موقت با حذف‌کردن چت معمولی یکی نیست</b>\n\nChatGPT در Temporary Chat گفت‌وگو را در تاریخچه نشان نمی‌دهد و تا وقتی موقت است، از آن برای بهبود مدل استفاده نمی‌کند. این به معنی حذف فوری از همهٔ سامانه‌ها نیست. برای سؤال ساده‌ای که نمی‌خواهی بین چت‌های قبلی‌ات بماند، همین حالت را انتخاب کن؛ اطلاعات حساس هم وارد نکن.\n\n<a href=\"https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -617,15 +608,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-08T05:00:00Z",
-  "cat": "ai",
-  "source": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>چت موقت با حذف‌کردن چت معمولی یکی نیست</b>\n\nChatGPT در Temporary Chat گفت‌وگو را در تاریخچه نشان نمی‌دهد و تا وقتی موقت است، از آن برای بهبود مدل استفاده نمی‌کند. این به معنی حذف فوری از همهٔ سامانه‌ها نیست. برای سؤال ساده‌ای که نمی‌خواهی بین چت‌های قبلی‌ات بماند، همین حالت را انتخاب کن؛ اطلاعات حساس هم وارد نکن.\n\n<a href=\"https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-08T05:40:00Z",
