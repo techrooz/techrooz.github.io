@@ -659,5 +659,245 @@
   "silent": true,
   "link": false,
   "caption": "⚡ <b>یه فایل حجیم رو می‌خوای به گوشی کناری بدی؟ لازم نیست اول آپلود کنی</b>\n\nدر منوی Share دستگاه اندرویدی Quick Share را انتخاب کن. روی دستگاه سازگارِ گیرنده، قفل را باز کن و تأیید بگیر. فقط همان دستگاه درست را انتخاب کن؛ اگر برای دریافت، نمایش‌پذیری را گسترده کردی، بعدش دوباره محدودش کن.\n\n<a href=\"https://support.google.com/android/answer/9286773?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-08T14:24:00Z",
+  "cat": "free",
+  "source": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history",
+  "posted": true,
+  "site_only": true,
+  "caption": "",
+  "site": {
+   "title": "فایل را اشتباهی ذخیره کردی؟ از نسخه‌های قبلی ویندوز کمک بگیر",
+   "body": "اگر برای فایل‌های کاری چند وقت یک‌بار نسخهٔ جدا می‌سازی، File History می‌تواند بخشی از این کار را انجام دهد. نکته این است که باید <b>پیش از خراب‌شدن فایل</b> راه افتاده باشد.\n\n<b>۱. مقصد را انتخاب کن.</b> یک حافظهٔ خارجی وصل کن. در Control Panel، بخش System and Security → File History را باز کن و در Select drive مقصد را انتخاب و قابلیت را روشن کن. مایکروسافت مقصد شبکه را هم پشتیبانی می‌کند.\n\n<b>۲. با فایل آزمایشی چک کن.</b> یک سند بی‌اهمیت در Documents بساز. بعد از اولین پشتیبان‌گیری، یک جمله را تغییر بده و چند دقیقه بعد از وضعیت بک‌آپ مطمئن شو. صرف روشن بودن گزینه، وجود نسخهٔ قبلی برای هر فایل را تضمین نمی‌کند.\n\n<b>۳. اول در جای دیگری برگردان.</b> روی پوشهٔ اصلی راست‌کلیک کن و Restore previous versions را باز کن. نسخه را مرور کن و در صورت امکان Restore to را بزن و یک پوشهٔ جدا بده. اول فایل بازیابی‌شده را باز کن، بعد دربارهٔ جایگزینی تصمیم بگیر.\n\nاین ابزار برای پوشه‌های تحت پوشش است، نه تصویر کامل سیستم. برای فایل مهم، یک نسخهٔ جدا هم نگه دار."
+  }
+ },
+ {
+  "at": "2026-12-08T14:25:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/photos/answer/10694388?co=GENIE.Platform%3DAndroid&hl=en",
+  "posted": true,
+  "site_only": true,
+  "caption": "",
+  "site": {
+   "title": "پوشهٔ قفل‌شدهٔ گوگل‌فوتوز؛ قبل از انتقال عکس، بک‌آپ را چک کن",
+   "body": "اگر یک عکس شخصی مدام در گالری کنار عکس‌های معمولی ظاهر می‌شود، Locked Folder می‌تواند آن را از نمای اصلی جدا کند. اما تصمیم اصلی این است: می‌خواهی نسخهٔ پشتیبان ابری داشته باشد یا فقط روی همین دستگاه بماند؟\n\n<b>انتقال را با نمونه امتحان کن.</b> در Google Photos به Collections → Locked برو، پوشه را راه‌اندازی کن و اول یک عکس غیرحساس را منتقل کن. در Photos و جست‌وجو بررسی کن که عکس از نمای عادی کنار رفته و هنوز داخل Locked باز می‌شود.\n\n<b>وضعیت Backup را خودت چک کن.</b> اگر پشتیبان‌گیری Locked Folder خاموش باشد، عکس‌های محلی ممکن است با بازنشانی کارخانه‌ای یا پاک‌کردن داده‌های برنامه از دست بروند. اگر روشن باشد، حریم حساب گوگل هم مهم است. این انتخاب را با توجه به نیازت انجام بده.\n\n<b>نسخه‌های دیگر را فراموش نکن.</b> منتقل کردن یک فایل به پوشهٔ قفل‌شده، کپی‌های قبلی، نسخهٔ ویرایش‌شده یا نسخه‌ای را که به کسی فرستاده‌ای یکجا حذف نمی‌کند. اگر هدفت حریم خصوصی است، محل آن نسخه‌ها را جدا بررسی کن."
+  }
+ },
+ {
+  "at": "2026-12-08T14:26:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/docs/answer/6388102?hl=en",
+  "posted": true,
+  "site_only": true,
+  "caption": "",
+  "site": {
+   "title": "اینترنت قطع می‌شود؟ فایل گوگل‌داکس را از قبل برای کار آفلاین آماده کن",
+   "body": "وقتی اینترنت قطع شده، تازه روشن‌کردن دسترسی آفلاین کمکی نمی‌کند. اگر قرار است فایل جلسه یا متن پروژه در مسیر همراهت باشد، پیش از حرکت یک بار همین آزمایش را انجام بده.\n\n<b>۱. با حساب و مرورگر درست وارد شو.</b> از Chrome یا Edge در حالت عادی استفاده کن، نه ناشناس. در نسخهٔ وب Drive، Settings → Offline را روشن کن. ممکن است لازم باشد افزونهٔ Google Docs Offline را فعال یا نصب کنی.\n\n<b>۲. خودِ فایل را مشخص کن.</b> در صفحهٔ اصلی Docs، Sheets یا Slides از منوی کنار فایل، Available offline را بزن. برای اسنادی که لازم داری به ذخیره‌شدن خودکار فایل‌های اخیر تکیه نکن.\n\n<b>۳. بی‌اینترنت تست کن.</b> روی یک سند آزمایشی، ارتباط را قطع کن، فایل را باز کن و یک جمله اضافه کن. بعد از وصل‌شدن، همگام‌شدن را بررسی کن. اگر فایل کاری مشترک است، نسخهٔ آنلاین را هم باز کن تا مطمئن شوی آخرین تغییر رسیده.\n\nاین مسیر برای فایل‌های بومی Docs، Sheets و Slides است. اگر فقط نسخهٔ خواندنی لازم داری، یک PDF از قبل ذخیره کن."
+  }
+ },
+ {
+  "at": "2026-12-08T14:27:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-euro/guide/personal-safety/-ips2aad835e1/web",
+  "posted": true,
+  "site_only": true,
+  "caption": "",
+  "site": {
+   "title": "چه کسی هنوز به اطلاعات آیفونت دسترسی دارد؟ مرور اشتراک‌گذاری با Safety Check",
+   "body": "اگر تنظیمات اشتراک‌گذاری را مدت‌ها پیش انجام داده‌ای و حالا یادت نیست چه چیزی با چه کسی مشترک است، قبل از خاموش‌کردن یک‌جای همه‌چیز، فهرست را مرور کن. در آیفون سازگار، Settings → Privacy & Security → Safety Check مسیر شروع است.\n\n<b>برای بررسی عادی:</b> Manage Sharing & Access را باز کن. اول افرادی را که می‌شناسی مرور کن و ببین چه اطلاعاتی مشترک است. بعد سراغ دسترسی برنامه‌ها و دستگاه‌های حساب برو. تصمیم به قطع دسترسی را موردی بگیر، نه صرفاً چون موردی در لیست دیده می‌شود.\n\n<b>برای موقعیت فوری:</b> Emergency Reset برای توقف سریع اشتراک‌گذاری‌های تحت پوشش طراحی شده. اگر تغییرات ممکن است طرف مقابل را متوجه کند و خطر بسازد، اول شرایط امن و شیوهٔ کمک گرفتن را در نظر بگیر.\n\n<b>بیرون از آیفون را هم چک کن.</b> Safety Check تنظیمات حساب‌های غیر اپل یا اشتراک‌گذاری در همهٔ سرویس‌های دیگر را مدیریت نمی‌کند. برای پیام‌رسان، شبکهٔ اجتماعی یا سرویس ابری جدا، سراغ تنظیمات همان سرویس برو."
+  }
+ },
+ {
+  "at": "2026-12-08T14:28:00Z",
+  "cat": "free",
+  "source": "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
+  "posted": true,
+  "site_only": true,
+  "caption": "",
+  "site": {
+   "title": "فایرفاکس ۱۶۲ لینک را تمیزتر کپی می‌کند؛ کدام میان‌بر باید تنظیم شود؟",
+   "body": "موزیلا در نسخهٔ ۱۶۲ که ۸ دسامبر عرضه شد، رفتار میان‌بر کپی نشانیِ برگهٔ فعلی را تغییر داده: هنگام کپی، پارامترهای رهگیریِ قابل‌تشخیص حذف می‌شوند. اگر زیاد لینکِ مقاله و آموزش می‌فرستی، نتیجه می‌تواند خواناتر باشد.\n\n<b>چطور امتحانش کنی؟</b> اول نسخه را در About Firefox ببین. در نوار آدرس about:keyboard را باز کن، مسیر مربوط به میان‌بر کپی URL برگهٔ فعلی را پیدا کن و کلید دلخواهت را تعیین کن. برای این کار میان‌بر پیش‌فرضی تعیین نشده.\n\n<b>آزمایش دو نسخه:</b> نشانی همان صفحه را یک بار مثل قبل از نوار آدرس کپی کن و یک بار با میان‌بر جدید. هر دو را در یک یادداشت ساده بچسبان و مقایسه کن. قبل از فرستادن، لینک جدید را باز کن و مطمئن شو همچنان همان صفحه و همان گزینه‌های لازم را نشان می‌دهد.\n\nهر چیزی بعد از علامت سؤال رهگیری نیست؛ بعضی پارامترها انتخاب محصول یا نتیجهٔ جست‌وجو را مشخص می‌کنند. لینک دعوت، پرداخت یا دسترسی خصوصی را برای امتحان پخش نکن. اگر این ترفند به دردت خورد، نکته‌های کوتاه مرورگر را هم از دکمهٔ عضویت در تلگرام دنبال کن."
+  }
+ },
+ {
+  "at": "2026-12-09T05:00:00Z",
+  "cat": "ai",
+  "source": "https://support.google.com/gemini/answer/16279220?hl=en-232",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>لینکِ داخل جواب هوش مصنوعی هم باید چک بشه</b>\n\nبرای یک خبر، مستقیم سراغ سند اصلی برو. اگر جواب نوشته «از امروز برای همه فعال شد»، دنبال همان تاریخ و عبارت «برای همه» در اطلاعیه بگرد. اگر فقط نوشته «عرضه به‌تدریج»، تیترت باید همین را بگوید.\n\n<a href=\"https://support.google.com/gemini/answer/16279220?hl=en-232\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T05:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/android/answer/9079661/android?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>اعلان رو پاک کردی و یادت نیست چی بود؟</b>\n\nدر گوشی‌های سازگار: تنظیمات ← اعلان‌ها ← تاریخچهٔ اعلان‌ها. اگر از قبل روشن بوده، اعلان‌های اخیر را آنجا پیدا می‌کنی. اگر تازه روشنش کنی، روی پیدا کردن اعلان‌های قبلی حساب نکن.\n\n<a href=\"https://support.google.com/android/answer/9079661/android?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T06:20:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/mail/answer/9214606?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>ایمیل رو الان بنویس، فردا صبح بفرست</b>\n\nدر Gmail روی فلش کنار Send یا منوی سه‌نقطهٔ موبایل بزن و Schedule send را انتخاب کن. قبل از تأیید، ساعت و منطقهٔ زمانی را بخوان. از پوشهٔ Scheduled هم می‌توانی ارسال را لغو کنی و متن را عوض کنی.\n\n<a href=\"https://support.google.com/mail/answer/9214606?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T07:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-gb/guide/iphone/iph1978d9c23/27/ios/27",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>عکس تکراری روی آیفون؟ دونه‌دونه انتخاب نکن</b>\n\nدر Photos بخش Collections و سپس Utilities را ببین. اگر Duplicates ظاهر شد، عکس‌ها را مرور کن و موارد مطمئن را Merge کن. نبودن این بخش الزاماً ارور نیست؛ اپل آن را وقتی مورد تکراری پیدا کند نشان می‌دهد.\n\n<a href=\"https://support.apple.com/en-gb/guide/iphone/iph1978d9c23/27/ios/27\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T07:40:00Z",
+  "cat": "ai",
+  "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "🎙️ <b>۱۱ دسامبر چه چیزی از صدای ChatGPT حذف می‌شه؟</b>\n\nطبق اعلام OpenAI، دو حالت قدیمی Advanced و Standard در ۱۱ دسامبر کنار می‌روند. این به معنی حذف گفت‌وگوی صوتی نیست؛ GPT‑Live مسیر ادامهٔ قابلیت صوتی است. اطلاعیه دربارهٔ حالت‌های صداست، نه حذف دکمهٔ میکروفون.\n\n<a href=\"https://help.openai.com/en/articles/6825453-chatgpt-release-notes\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T08:20:00Z",
+  "cat": "free",
+  "source": "https://support.mozilla.org/en-US/kb/about-picture-picture-firefox",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>آموزش رو ببین، هم‌زمان تمرینش کن</b>\n\nدر فایرفاکس روی آیکن Picture-in-Picture کنار ویدیو بزن تا ویدیو در پنجره‌ای شناور باز شود. برای تمرین نرم‌افزار لازم نیست هر بار بین پنجره‌ها جابه‌جا شوی. روی بعضی پخش‌کننده‌ها ممکن است دکمه ظاهر نشود.\n\n<a href=\"https://support.mozilla.org/en-US/kb/about-picture-picture-firefox\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T09:00:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/youtube/answer/9884579?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>برای ویدیوی آموزشی یوتیوب فصل بذار تا مخاطب گم نشه</b>\n\nدر توضیحات از 00:00 شروع کن؛ حداقل سه زمان پشت سر هم و برای هر فصل دست‌کم ۱۰ ثانیه. مثلاً 00:00 مشکل، 00:20 راه‌حل، 01:10 نتیجه. بعد از ذخیره روی نوار پخش بررسی کن که فصل‌ها واقعاً ظاهر شده‌اند.\n\n<a href=\"https://support.google.com/youtube/answer/9884579?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T09:40:00Z",
+  "cat": "mobile",
+  "source": "https://developer.apple.com/news/releases/release-20261207g/",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "📱 <b>اپل iOS 27.3 RC رو فهرست کرده؛ RC یعنی چی؟</b>\n\nاپل ۷ دسامبر بیلد 24C65 را با عنوان Release Candidate برای توسعه‌دهندگان فهرست کرد. RC یعنی نامزد نسخهٔ نهایی، نه اعلام انتشار عمومی. اگر عجله‌ای نداری، از همان Software Update دستگاه منتظر نسخهٔ عمومی بمان.\n\n<a href=\"https://developer.apple.com/news/releases/release-20261207g/\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T10:20:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/docs/answer/6325535?hl=en",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>لیست سفارش‌ها ردیف تکراری داره؟ اول مشخص کن چی تکراریه</b>\n\nیک کپی از برگه بگیر. در Google Sheets از Data → Data cleanup → Remove duplicates استفاده کن و فقط ستون‌هایی را انتخاب کن که تکراری بودن را تعریف می‌کنند. برای سفارش‌ها معمولاً شمارهٔ سفارش معیار بهتری از اسم مشتری است.\n\n<a href=\"https://support.google.com/docs/answer/6325535?hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T11:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-ie/109346",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>برای صدای بارون لازم نیست یه اپ جدید نصب کنی</b>\n\nروی آیفون Settings → Accessibility → Audio &amp; Visual → Background Sounds را ببین. صدای محیط را از خود سیستم پخش کن و ولومش را تنظیم کن؛ اگر گزینه در نسخهٔ تو فرق دارد، نام Background Sounds را در تنظیمات جست‌وجو کن.\n\n<a href=\"https://support.apple.com/en-ie/109346\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T11:40:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/websearch/answer/2466433?co=GENIE.PlatformDesktop&hl=en",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>یه جمله از مقاله یادت هست، ولی لینک نه؟</b>\n\nهمان چند کلمهٔ دقیق را داخل گیومه جست‌وجو کن. اگر فقط سایت رسمی را می‌خواهی، کنار عبارت بنویس site:example.com و دامنهٔ واقعی را جایگزین کن. اگر چیزی نیامد، به‌جای کل جمله فقط بخش خاص‌ترش را در گیومه بگذار.\n\n<a href=\"https://support.google.com/websearch/answer/2466433?co=GENIE.PlatformDesktop&amp;hl=en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T12:20:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=en-GB",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>چند رسید کاغذی رو با گوشی یک PDF کن</b>\n\nدر اپ Drive دوربین اسکن را باز کن، صفحهٔ اول را بگیر و صفحه‌های بعدی را به همان اسکن اضافه کن. قبل از ذخیره، لبه‌ها و ترتیب صفحه‌ها را چک کن. این فایل روی Drive ذخیره می‌شود؛ برای سند حساس اول مناسب بودن فضای ذخیره‌سازی را بسنج.\n\n<a href=\"https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&amp;hl=en-GB\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T13:00:00Z",
+  "cat": "free",
+  "source": "https://explore.microsoft.com/en-us/edge/features/vertical-tabs?form=MT0160",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>وقتی اسم تب‌ها جا نمی‌شه، ردیف تب رو عمودی کن</b>\n\nدر Edge گزینهٔ Vertical tabs را از منوی تب‌ها فعال کن. عنوان تب‌ها در ستون کناری خواناتر می‌شود؛ اگه صفحه‌ات کوچک است، ستون را جمع کن تا عرض بیشتری برای محتوا بماند.\n\n<a href=\"https://explore.microsoft.com/en-us/edge/features/vertical-tabs?form=MT0160\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T13:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/android/answer/15146908?hl=en-en",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>قفل ضدسرقت اندروید رو قبل از گم‌شدن گوشی پیدا کن</b>\n\nدر گوشی سازگار در تنظیمات عبارت Theft protection را جست‌وجو کن. Theft Detection Lock برای بعضی الگوهای سرقت صفحه را قفل می‌کند؛ تضمین تشخیص همهٔ موقعیت‌ها نیست. اول ببین کدام قابلیت‌ها واقعاً روی گوشی‌ات فعال‌اند.\n\n<a href=\"https://support.google.com/android/answer/15146908?hl=en-en\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T14:20:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/google-workspace-individual/answer/11608416",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>برای هماهنگی جلسه، چند بار «فلان ساعت خوبی؟» نفرست</b>\n\nاگر حساب گوگل تو Appointment schedules دارد، ساعت‌های آزاد را در تقویم تعریف کن و لینک رزرو را بده. اول خودت صفحهٔ رزرو را باز کن و منطقهٔ زمانی و مدت جلسه را چک کن. قابلیت‌های اضافی ممکن است به نوع حساب بستگی داشته باشند.\n\n<a href=\"https://support.google.com/google-workspace-individual/answer/11608416\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T15:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-ie/102188",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>یه اپ کی به دوربین یا مکان دست زده؟</b>\n\nدر Settings → Privacy &amp; Security گزینهٔ App Privacy Report را روشن کن. گزارش از زمان روشن‌شدن جمع می‌شود و می‌تواند زمان استفاده از بعضی حسگرها و دامنه‌های تماس‌گرفته‌شده را نشان دهد. دیدن یک دامنه به‌تنهایی دلیل جاسوسی نیست.\n\n<a href=\"https://support.apple.com/en-ie/102188\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T15:40:00Z",
+  "cat": "free",
+  "source": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>ویندوز شب‌ها رنگ صفحه رو گرم‌تر کنه؟</b>\n\nاز Settings → System → Display → Night light برنامهٔ شبانه بساز. برای مطالعه امتحانش کن؛ موقع اصلاح رنگ عکس یا ویدیو خاموشش کن تا رنگی را که واقعاً قرار است منتشر کنی بهتر ببینی.\n\n<a href=\"https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T16:20:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-us/111106",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>تماس ناشناس رو نمی‌خوای جواب بدی؟ حواست به تماس پیک هم باشه</b>\n\nدر تنظیمات Phone، گزینهٔ Screen Unknown Callers را ببین. اگر Silence را فعال کنی، تماس شماره‌های ذخیره‌نشده می‌تواند بی‌صدا به پیام‌گیر برود. قبل از فعال‌سازی، شماره‌هایی را که منتظرشان هستی ذخیره کن و روی گزینه‌های وابسته به منطقه حساب قطعی نکن.\n\n<a href=\"https://support.apple.com/en-us/111106\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T17:00:00Z",
+  "cat": "free",
+  "source": "https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>ایمیل رسیدها رو خودکار توی یه پوشه بریز</b>\n\nدر Thunderbird یک Message Filter بر اساس فرستنده یا عنوان بساز و مقصد را پوشهٔ «رسیدها» بگذار. اول با یک ایمیل معمولی امتحانش کن؛ شرط خیلی کلی ممکن است ایمیل نامربوط را هم از صندوق ورودی جابه‌جا کند.\n\n<a href=\"https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters\">منبع رسمی</a>"
+ },
+ {
+  "at": "2026-12-09T17:40:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/photos/answer/7378858?co=GENIE_PLATFORM%3DAndroid&hl=en",
+  "posted": false,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>همهٔ گالری رو برای یک نفر باز نکن</b>\n\nدر Google Photos، Partner Sharing برای اشتراک پیوسته است، نه فرستادن یک عکس. برای یک سفر یا مهمانی، یک آلبوم مشخص انتخاب بهتری است اگر نمی‌خواهی عکس‌های بعدی و نامربوط هم وارد اشتراک شوند. تنظیمات فعلی را پیش از تأیید مرور کن.\n\n<a href=\"https://support.google.com/photos/answer/7378858?co=GENIE_PLATFORM%3DAndroid&amp;hl=en\">منبع رسمی</a>"
  }
 ]
