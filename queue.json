@@ -84,25 +84,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-19T16:30:00Z",
-  "cat": "viral",
-  "silent": true,
-  "photo": "",
-  "source": "",
-  "caption": "نظرسنجی: هفته‌ی بعد چی بذاریم؟",
-  "poll": {
-   "question": "📊 هفته‌ی بعد بیشتر کدوم رو می‌خوای؟",
-   "options": [
-    "پرامپت ساخت عکس",
-    "پرامپت ساخت ویدیو",
-    "آموزش قدم‌به‌قدم",
-    "خبر کوتاه AI"
-   ],
-   "explanation": ""
-  },
-  "posted": true
- },
- {
   "at": "2026-11-20T06:30:00Z",
   "cat": "poll",
   "photo": "",
@@ -611,6 +592,15 @@
   "caption": "⚡ <b>روی ویندوز حرف بزن تا متن تایپ شه</b>\n\nدر یک کادر متن روی ویندوز، Win+H را بزن. برای Voice typing میکروفون و اینترنت لازم است. اول با جملهٔ غیرحساس تست کن و اگر زبان موردنظرت در تنظیمات پشتیبانی نمی‌شود، تصور نکن مشکل از میکروفون است.\n\n<a href=\"https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-08T17:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/android/answer/9286773?hl=en",
+  "posted": true,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>یه فایل حجیم رو می‌خوای به گوشی کناری بدی؟ لازم نیست اول آپلود کنی</b>\n\nدر منوی Share دستگاه اندرویدی Quick Share را انتخاب کن. روی دستگاه سازگارِ گیرنده، قفل را باز کن و تأیید بگیر. فقط همان دستگاه درست را انتخاب کن؛ اگر برای دریافت، نمایش‌پذیری را گسترده کردی، بعدش دوباره محدودش کن.\n\n<a href=\"https://support.google.com/android/answer/9286773?hl=en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -646,15 +636,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-08T17:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/android/answer/9286773?hl=en",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>یه فایل حجیم رو می‌خوای به گوشی کناری بدی؟ لازم نیست اول آپلود کنی</b>\n\nدر منوی Share دستگاه اندرویدی Quick Share را انتخاب کن. روی دستگاه سازگارِ گیرنده، قفل را باز کن و تأیید بگیر. فقط همان دستگاه درست را انتخاب کن؛ اگر برای دریافت، نمایش‌پذیری را گسترده کردی، بعدش دوباره محدودش کن.\n\n<a href=\"https://support.google.com/android/answer/9286773?hl=en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-09T05:00:00Z",
