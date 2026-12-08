@@ -36,24 +36,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-17T06:30:00Z",
-  "cat": "poll",
-  "photo": "",
-  "poll": {
-   "question": "اگه سرعت اینترنت دو برابر بشه، سایت‌ها هم دو برابر سریع باز می‌شن؟",
-   "options": [
-    "آره",
-    "نه، همیشه نه",
-    "نمی‌دونم"
-   ],
-   "correct": 1,
-   "explanation": "همیشه نه؛ تاخیر (ping) و تعداد درخواست‌ها هم اثر دارن."
-  },
-  "caption": "",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-11-17T08:30:00Z",
   "cat": "ai",
   "photo": "",
@@ -579,6 +561,15 @@
   "caption": "⚡ <b>گیت‌هاب جلوی فرستادن فایل رو گرفت؟ اول دنبال کلید API بگرد</b>\n\nPush protection می‌تواند قبل از انتشار بعضی رازهای شناخته‌شده، مثل توکن API، جلوی push را بگیرد. اگر اخطار دیدی، به‌جای رد کردن هشدار، مقدار را از فایل و تاریخچهٔ در حال ارسال پاک کن؛ اگر جایی در معرض دیگران قرار گرفته، کلید را هم عوض کن.\n\n<a href=\"https://docs.github.com/en/code-security/concepts/secret-security/push-protection\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-08T13:40:00Z",
+  "cat": "free",
+  "source": "https://learn.microsoft.com/en-us/windows/powertoys/image-resizer",
+  "posted": true,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>۱۰ عکس رو یکی‌یکی کوچیک نکن؛ این ابزار ویندوز دسته‌ای انجامش می‌ده</b>\n\nاگر PowerToys نصب و Image Resizer فعال باشد، در File Explorer چند عکس را انتخاب کن و از منوی راست‌کلیک Resize with Image Resizer را بزن. برای بار اول نسخه‌های کوچک‌شده را جدا بساز و دقت کن فایل‌های اصلی جایگزین نشوند.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/image-resizer\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -614,15 +605,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-08T13:40:00Z",
-  "cat": "free",
-  "source": "https://learn.microsoft.com/en-us/windows/powertoys/image-resizer",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>۱۰ عکس رو یکی‌یکی کوچیک نکن؛ این ابزار ویندوز دسته‌ای انجامش می‌ده</b>\n\nاگر PowerToys نصب و Image Resizer فعال باشد، در File Explorer چند عکس را انتخاب کن و از منوی راست‌کلیک Resize with Image Resizer را بزن. برای بار اول نسخه‌های کوچک‌شده را جدا بساز و دقت کن فایل‌های اصلی جایگزین نشوند.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/image-resizer\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-08T14:20:00Z",
