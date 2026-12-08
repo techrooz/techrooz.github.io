@@ -12,26 +12,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-15T16:30:00Z",
-  "cat": "viral",
-  "silent": true,
-  "photo": "",
-  "source": "",
-  "caption": "کوییز: GPT یعنی چی؟",
-  "poll": {
-   "question": "🧠 کوییز: حرف‌های GPT توی اسم ChatGPT مخفف چیه؟",
-   "options": [
-    "Generative Pre-trained Transformer",
-    "General Purpose Tool",
-    "Global Prompt Technology",
-    "Graphic Processing Tech"
-   ],
-   "correct": 0,
-   "explanation": "GPT یعنی Generative Pre-trained Transformer؛ مدل زبانی که از قبل روی حجم زیادی متن آموزش دیده."
-  },
-  "posted": true
- },
- {
   "at": "2026-11-16T08:30:00Z",
   "cat": "ai",
   "photo": "",
@@ -571,6 +551,15 @@
   "caption": "⚡ <b>ترجمهٔ صفحه، بدون فرستادن متنش به سرور؟</b>\n\nفایرفاکس برای زبان‌های پشتیبانی‌شده ترجمهٔ داخلی دارد و پردازش ترجمه را روی دستگاه انجام می‌دهد. اگر گزینهٔ ترجمه را کنار نوار آدرس می‌بینی، یک صفحهٔ آزمایشی را باز کن و زبان‌ها را بررسی کن. برای هر جفت‌زبانی در دسترس نیست.\n\n<a href=\"https://support.mozilla.org/en-US/kb/website-translation\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-08T11:00:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/docs/answer/190843?hl=en-en",
+  "posted": true,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>یه متن توی گوگل‌داکس پاک شد؟ قبل از بازنویسی اینجا رو نگاه کن</b>\n\nدر نسخهٔ کامپیوتر File ← Version history ← See version history را باز کن. قبل از برگرداندن کل سند، بخش لازم را از نسخهٔ قبلی پیدا کن. اگر فقط یک پاراگراف جا افتاده، همان را بردار تا اصلاح‌های تازهٔ بقیه از بین نرود. برای دیدن تاریخچه به دسترسی ویرایش نیاز داری.\n\n<a href=\"https://support.google.com/docs/answer/190843?hl=en-en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -606,15 +595,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-08T11:00:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/docs/answer/190843?hl=en-en",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>یه متن توی گوگل‌داکس پاک شد؟ قبل از بازنویسی اینجا رو نگاه کن</b>\n\nدر نسخهٔ کامپیوتر File ← Version history ← See version history را باز کن. قبل از برگرداندن کل سند، بخش لازم را از نسخهٔ قبلی پیدا کن. اگر فقط یک پاراگراف جا افتاده، همان را بردار تا اصلاح‌های تازهٔ بقیه از بین نرود. برای دیدن تاریخچه به دسترسی ویرایش نیاز داری.\n\n<a href=\"https://support.google.com/docs/answer/190843?hl=en-en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-08T11:40:00Z",
