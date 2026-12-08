@@ -1,13 +1,5 @@
 [
  {
-  "at": "2026-11-13T12:00:00Z",
-  "cat": "reel",
-  "photo": "https://techrooz.github.io/v/cover_waphoto.jpg",
-  "caption": "📷 <b>چرا عکسی که تو واتساپ می‌فرستی کیفیتش میاد پایین؟</b>\n\nراهش ساده‌ست: عکس رو به‌شکل «فایل/Document» بفرست. توضیح کاملش رو به‌زودی توی اینستاگرام می‌ذاریم.\n\n💬 تا حالا کیفیت یه عکس مهم رو با واتساپ خراب کردی؟\n\n⚡ تک‌روز | @techrooz_fa",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-11-14T14:40:00Z",
   "cat": "reel",
   "video_src": "https://techrooz.github.io/v/igclaude.mp4",
@@ -567,6 +559,15 @@
   "caption": "⚡ <b>متر نداری؟ آیفون برای یه اندازه‌گیری تقریبی به کارت میاد</b>\n\nبرنامهٔ Measure را باز کن، نقطهٔ شروع را انتخاب کن، گوشی را حرکت بده و نقطهٔ آخر را ثبت کن. برای تخمین عرض میز خوب است؛ برای برش، خریدی که میلی‌متر مهم است یا کار ساختمانی، با متر واقعی دوباره اندازه بگیر.\n\n<a href=\"https://support.apple.com/en-ca/guide/iphone/iphd8ac2cfea/27/ios/27\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-08T07:40:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/calendar/answer/11190973?hl=en",
+  "posted": true,
+  "silent": true,
+  "link": false,
+  "caption": "⚡ <b>جلسه وسط وقت تمرکزت افتاده؟ این گزینهٔ تقویم گوگل رو ببین</b>\n\nاگر حساب کاری یا آموزشی سازگاری داری، گزینهٔ Focus time را به‌عنوان یک رویداد امتحان کن. موقع ساخت می‌توانی مشخص کنی Google Calendar در آن بازه دعوت‌های جلسه را خودکار رد کند یا نه. قبل از فعال‌کردن رد خودکار، محدوده را چک کن که جلسهٔ لازم رد نشود.\n\n<a href=\"https://support.google.com/calendar/answer/11190973?hl=en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -602,15 +603,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-08T07:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/calendar/answer/11190973?hl=en",
-  "posted": false,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>جلسه وسط وقت تمرکزت افتاده؟ این گزینهٔ تقویم گوگل رو ببین</b>\n\nاگر حساب کاری یا آموزشی سازگاری داری، گزینهٔ Focus time را به‌عنوان یک رویداد امتحان کن. موقع ساخت می‌توانی مشخص کنی Google Calendar در آن بازه دعوت‌های جلسه را خودکار رد کند یا نه. قبل از فعال‌کردن رد خودکار، محدوده را چک کن که جلسهٔ لازم رد نشود.\n\n<a href=\"https://support.google.com/calendar/answer/11190973?hl=en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-08T08:20:00Z",
