@@ -108,14 +108,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-21T15:40:00Z",
-  "cat": "reel",
-  "video_src": "https://techrooz.github.io/v/tokens.mp4",
-  "caption": "🍓 <b>چرا هوش مصنوعی توی شمردن حرف‌ها اشتباه می‌کنه؟</b>\n\nریلش همین الان توی اینستاگرام اومد 👇\n\n💬 کلمه‌ی «توکن» رو کامنت کن تا راهنما رو بفرستیم.\n\n📲 اینستاگرام: instagram.com/techrooz.fa\n⚡ تک‌روز | @techrooz_fa",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-11-22T06:30:00Z",
   "cat": "poll",
   "photo": "",
@@ -606,6 +598,15 @@
   "caption": "🎙️ <b>۱۱ دسامبر چه چیزی از صدای ChatGPT حذف می‌شه؟</b>\n\nطبق اعلام OpenAI، دو حالت قدیمی Advanced و Standard در ۱۱ دسامبر کنار می‌روند. این به معنی حذف گفت‌وگوی صوتی نیست؛ GPT‑Live مسیر ادامهٔ قابلیت صوتی است. اطلاعیه دربارهٔ حالت‌های صداست، نه حذف دکمهٔ میکروفون.\n\n<a href=\"https://help.openai.com/en/articles/6825453-chatgpt-release-notes\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-09T08:20:00Z",
+  "cat": "free",
+  "source": "https://support.mozilla.org/en-US/kb/about-picture-picture-firefox",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>آموزش رو ببین، هم‌زمان تمرینش کن</b>\n\nدر فایرفاکس روی آیکن Picture-in-Picture کنار ویدیو بزن تا ویدیو در پنجره‌ای شناور باز شود. برای تمرین نرم‌افزار لازم نیست هر بار بین پنجره‌ها جابه‌جا شوی. روی بعضی پخش‌کننده‌ها ممکن است دکمه ظاهر نشود.\n\n<a href=\"https://support.mozilla.org/en-US/kb/about-picture-picture-firefox\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -641,15 +642,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-09T08:20:00Z",
-  "cat": "free",
-  "source": "https://support.mozilla.org/en-US/kb/about-picture-picture-firefox",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>آموزش رو ببین، هم‌زمان تمرینش کن</b>\n\nدر فایرفاکس روی آیکن Picture-in-Picture کنار ویدیو بزن تا ویدیو در پنجره‌ای شناور باز شود. برای تمرین نرم‌افزار لازم نیست هر بار بین پنجره‌ها جابه‌جا شوی. روی بعضی پخش‌کننده‌ها ممکن است دکمه ظاهر نشود.\n\n<a href=\"https://support.mozilla.org/en-US/kb/about-picture-picture-firefox\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-09T09:00:00Z",
