@@ -642,8 +642,8 @@
   "source": "https://support.apple.com/en-ie/102188",
   "posted": false,
   "silent": true,
-  "link": true,
-  "caption": "⚡ <b>یه اپ کی به دوربین یا مکان دست زده؟</b>\n\nدر Settings → Privacy &amp; Security گزینهٔ App Privacy Report را روشن کن. گزارش از زمان روشن‌شدن جمع می‌شود و می‌تواند زمان استفاده از بعضی حسگرها و دامنه‌های تماس‌گرفته‌شده را نشان دهد. دیدن یک دامنه به‌تنهایی دلیل جاسوسی نیست.\n\n<a href=\"https://support.apple.com/en-ie/102188\">منبع رسمی</a>"
+  "caption": "⚡ <b>یه اپ کی به دوربین یا مکان دست زده؟</b>\n\nدر Settings → Privacy &amp; Security گزینهٔ App Privacy Report را روشن کن. گزارش از زمان روشن‌شدن جمع می‌شود و می‌تواند زمان استفاده از بعضی حسگرها و دامنه‌های تماس‌گرفته‌شده را نشان دهد. دیدن یک دامنه به‌تنهایی دلیل جاسوسی نیست.\n\n<a href=\"https://support.apple.com/en-ie/102188\">منبع رسمی</a>",
+  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/privacy.jpg"
  },
  {
   "at": "2026-12-09T15:40:00Z",
@@ -651,8 +651,9 @@
   "source": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows",
   "posted": false,
   "silent": true,
-  "link": true,
-  "caption": "⚡ <b>ویندوز شب‌ها رنگ صفحه رو گرم‌تر کنه؟</b>\n\nاز Settings → System → Display → Night light برنامهٔ شبانه بساز. برای مطالعه امتحانش کن؛ موقع اصلاح رنگ عکس یا ویدیو خاموشش کن تا رنگی را که واقعاً قرار است منتشر کنی بهتر ببینی.\n\n<a href=\"https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows\">منبع رسمی</a>"
+  "caption": "⚡ <b>ویندوز شب‌ها رنگ صفحه رو گرم‌تر کنه؟</b>\n\nاز Settings → System → Display → Night light برنامهٔ شبانه بساز. برای مطالعه امتحانش کن؛ موقع اصلاح رنگ عکس یا ویدیو خاموشش کن تا رنگی را که واقعاً قرار است منتشر کنی بهتر ببینی.\n\n<a href=\"https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows\">منبع رسمی</a>",
+  "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/night.mp4",
+  "video_max": 8
  },
  {
   "at": "2026-12-09T16:20:00Z",
@@ -669,8 +670,8 @@
   "source": "https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters",
   "posted": false,
   "silent": true,
-  "link": true,
-  "caption": "⚡ <b>ایمیل رسیدها رو خودکار توی یه پوشه بریز</b>\n\nدر Thunderbird یک Message Filter بر اساس فرستنده یا عنوان بساز و مقصد را پوشهٔ «رسیدها» بگذار. اول با یک ایمیل معمولی امتحانش کن؛ شرط خیلی کلی ممکن است ایمیل نامربوط را هم از صندوق ورودی جابه‌جا کند.\n\n<a href=\"https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters\">منبع رسمی</a>"
+  "caption": "⚡ <b>ایمیل رسیدها رو خودکار توی یه پوشه بریز</b>\n\nدر Thunderbird یک Message Filter بر اساس فرستنده یا عنوان بساز و مقصد را پوشهٔ «رسیدها» بگذار. اول با یک ایمیل معمولی امتحانش کن؛ شرط خیلی کلی ممکن است ایمیل نامربوط را هم از صندوق ورودی جابه‌جا کند.\n\n<a href=\"https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters\">منبع رسمی</a>",
+  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/mail.jpg"
  },
  {
   "at": "2026-12-09T17:40:00Z",
@@ -765,8 +766,9 @@
   "source": "https://learn.microsoft.com/en-us/windows/powertoys/always-on-top",
   "posted": false,
   "silent": true,
-  "link": true,
-  "caption": "⚡ <b>ماشین‌حساب پشت پنجره‌ها گم می‌شه؟ بالای همه نگهش دار</b>\n\nاگر PowerToys نصب داری، Always On Top را فعال کن. وقتی ماشین‌حساب پنجرهٔ فعال است Win+Ctrl+T بزن. برای آزاد کردن دوباره همان کلیدها را بزن. لازم نیست برنامه‌ات حالت خاصی برای این کار داشته باشد.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/always-on-top\">منبع رسمی</a>"
+  "caption": "⚡ <b>ماشین‌حساب پشت پنجره‌ها گم می‌شه؟ بالای همه نگهش دار</b>\n\nاگر PowerToys نصب داری، Always On Top را فعال کن. وقتی ماشین‌حساب پنجرهٔ فعال است Win+Ctrl+T بزن. برای آزاد کردن دوباره همان کلیدها را بزن. لازم نیست برنامه‌ات حالت خاصی برای این کار داشته باشد.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/always-on-top\">منبع رسمی</a>",
+  "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/top.mp4",
+  "video_max": 8
  },
  {
   "at": "2026-12-10T07:00:00Z",
@@ -819,8 +821,8 @@
   "source": "https://support.google.com/chrome/answer/2391819",
   "posted": false,
   "silent": true,
-  "link": true,
-  "caption": "⚡ <b>تب‌های یک پروژه رو با یک کلیک جمع کن</b>\n\nروی تب راست‌کلیک کن و Add tab to group را بزن. به گروه اسم بده و تب‌های همان پروژه را داخلش بکش. کلیک روی اسم گروه فقط آن را جمع می‌کند؛ با Delete group اشتباه نگیر.\n\n<a href=\"https://support.google.com/chrome/answer/2391819\">منبع رسمی</a>"
+  "caption": "⚡ <b>تب‌های یک پروژه رو با یک کلیک جمع کن</b>\n\nروی تب راست‌کلیک کن و Add tab to group را بزن. به گروه اسم بده و تب‌های همان پروژه را داخلش بکش. کلیک روی اسم گروه فقط آن را جمع می‌کند؛ با Delete group اشتباه نگیر.\n\n<a href=\"https://support.google.com/chrome/answer/2391819\">منبع رسمی</a>",
+  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/chrome.jpg"
  },
  {
   "at": "2026-12-10T11:00:00Z",
@@ -846,8 +848,8 @@
   "source": "https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames",
   "posted": false,
   "silent": true,
-  "link": true,
-  "caption": "⚡ <b>برای شروع چت در Signal لازم نیست شماره‌ات رو به طرف بدی</b>\n\nنام کاربری دقیق یا لینک آن را بده و در Settings → Privacy → Phone Number مشخص کن چه کسی شماره‌ات را می‌بیند یا با شماره پیدایت می‌کند. نام کاربری جای شمارهٔ لازم برای ثبت‌نام را نمی‌گیرد.\n\n<a href=\"https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames\">منبع رسمی</a>"
+  "caption": "⚡ <b>برای شروع چت در Signal لازم نیست شماره‌ات رو به طرف بدی</b>\n\nنام کاربری دقیق یا لینک آن را بده و در Settings → Privacy → Phone Number مشخص کن چه کسی شماره‌ات را می‌بیند یا با شماره پیدایت می‌کند. نام کاربری جای شمارهٔ لازم برای ثبت‌نام را نمی‌گیرد.\n\n<a href=\"https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames\">منبع رسمی</a>",
+  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/signal.jpg"
  },
  {
   "at": "2026-12-10T13:00:00Z",
@@ -873,8 +875,8 @@
   "source": "https://support.google.com/youtube/answer/14106294?co=GENIE.Platform%3DAndroid&hl=en-80",
   "posted": false,
   "silent": true,
-  "link": true,
-  "caption": "⚡ <b>صدای یوتیوب یهو بلند می‌شه؟ این گزینه رو چک کن</b>\n\nدر تنظیمات همان ویدیو Stable volume را پیدا کن. اختلاف بخش‌های آرام و بلند را کم می‌کند. روی بعضی ویدیوها گزینه قابل‌استفاده نیست؛ برای موسیقی می‌توانی روشن و خاموش بودنش را مقایسه کنی.\n\n<a href=\"https://support.google.com/youtube/answer/14106294?co=GENIE.Platform%3DAndroid&amp;hl=en-80\">منبع رسمی</a>"
+  "caption": "⚡ <b>صدای یوتیوب یهو بلند می‌شه؟ این گزینه رو چک کن</b>\n\nدر تنظیمات همان ویدیو Stable volume را پیدا کن. اختلاف بخش‌های آرام و بلند را کم می‌کند. روی بعضی ویدیوها گزینه قابل‌استفاده نیست؛ برای موسیقی می‌توانی روشن و خاموش بودنش را مقایسه کنی.\n\n<a href=\"https://support.google.com/youtube/answer/14106294?co=GENIE.Platform%3DAndroid&amp;hl=en-80\">منبع رسمی</a>",
+  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/volume.jpg"
  },
  {
   "at": "2026-12-10T15:00:00Z",
