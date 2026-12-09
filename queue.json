@@ -108,22 +108,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-23T06:30:00Z",
-  "cat": "poll",
-  "photo": "",
-  "poll": {
-   "question": "قیمت تاکسی اینترنتی بالاست، چیکار می‌کنی؟",
-   "options": [
-    "صبر می‌کنم",
-    "همون موقع می‌گیرم",
-    "راه دیگه‌ای می‌رم"
-   ]
-  },
-  "caption": "",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-11-23T15:10:00Z",
   "cat": "reel",
   "video_src": "https://techrooz.github.io/v/battery.mp4",
@@ -601,6 +585,15 @@
   "caption": "📱 <b>اپل iOS 27.3 RC رو فهرست کرده؛ RC یعنی چی؟</b>\n\nاپل ۷ دسامبر بیلد 24C65 را با عنوان Release Candidate برای توسعه‌دهندگان فهرست کرد. RC یعنی نامزد نسخهٔ نهایی، نه اعلام انتشار عمومی. اگر عجله‌ای نداری، از همان Software Update دستگاه منتظر نسخهٔ عمومی بمان.\n\n<a href=\"https://developer.apple.com/news/releases/release-20261207g/\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-09T10:20:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/docs/answer/6325535?hl=en",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>لیست سفارش‌ها ردیف تکراری داره؟ اول مشخص کن چی تکراریه</b>\n\nیک کپی از برگه بگیر. در Google Sheets از Data → Data cleanup → Remove duplicates استفاده کن و فقط ستون‌هایی را انتخاب کن که تکراری بودن را تعریف می‌کنند. برای سفارش‌ها معمولاً شمارهٔ سفارش معیار بهتری از اسم مشتری است.\n\n<a href=\"https://support.google.com/docs/answer/6325535?hl=en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -636,15 +629,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-09T10:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/docs/answer/6325535?hl=en",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>لیست سفارش‌ها ردیف تکراری داره؟ اول مشخص کن چی تکراریه</b>\n\nیک کپی از برگه بگیر. در Google Sheets از Data → Data cleanup → Remove duplicates استفاده کن و فقط ستون‌هایی را انتخاب کن که تکراری بودن را تعریف می‌کنند. برای سفارش‌ها معمولاً شمارهٔ سفارش معیار بهتری از اسم مشتری است.\n\n<a href=\"https://support.google.com/docs/answer/6325535?hl=en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-09T11:00:00Z",
