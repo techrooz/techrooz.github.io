@@ -108,22 +108,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-22T06:30:00Z",
-  "cat": "poll",
-  "photo": "",
-  "poll": {
-   "question": "روزی چند ساعت صفحه‌ی گوشیت روشنه؟",
-   "options": [
-    "کمتر از ۳ ساعت",
-    "۳ تا ۶ ساعت",
-    "بیشتر از ۶ ساعت 😬"
-   ]
-  },
-  "caption": "",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-11-22T12:00:00Z",
   "cat": "reel",
   "photo": "https://techrooz.github.io/v/cover_taxi.jpg",
@@ -607,6 +591,15 @@
   "caption": "⚡ <b>آموزش رو ببین، هم‌زمان تمرینش کن</b>\n\nدر فایرفاکس روی آیکن Picture-in-Picture کنار ویدیو بزن تا ویدیو در پنجره‌ای شناور باز شود. برای تمرین نرم‌افزار لازم نیست هر بار بین پنجره‌ها جابه‌جا شوی. روی بعضی پخش‌کننده‌ها ممکن است دکمه ظاهر نشود.\n\n<a href=\"https://support.mozilla.org/en-US/kb/about-picture-picture-firefox\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-09T09:00:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/youtube/answer/9884579?hl=en",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>برای ویدیوی آموزشی یوتیوب فصل بذار تا مخاطب گم نشه</b>\n\nدر توضیحات از 00:00 شروع کن؛ حداقل سه زمان پشت سر هم و برای هر فصل دست‌کم ۱۰ ثانیه. مثلاً 00:00 مشکل، 00:20 راه‌حل، 01:10 نتیجه. بعد از ذخیره روی نوار پخش بررسی کن که فصل‌ها واقعاً ظاهر شده‌اند.\n\n<a href=\"https://support.google.com/youtube/answer/9884579?hl=en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -642,15 +635,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-09T09:00:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/youtube/answer/9884579?hl=en",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>برای ویدیوی آموزشی یوتیوب فصل بذار تا مخاطب گم نشه</b>\n\nدر توضیحات از 00:00 شروع کن؛ حداقل سه زمان پشت سر هم و برای هر فصل دست‌کم ۱۰ ثانیه. مثلاً 00:00 مشکل، 00:20 راه‌حل، 01:10 نتیجه. بعد از ذخیره روی نوار پخش بررسی کن که فصل‌ها واقعاً ظاهر شده‌اند.\n\n<a href=\"https://support.google.com/youtube/answer/9884579?hl=en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-09T09:40:00Z",
