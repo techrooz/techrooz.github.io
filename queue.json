@@ -96,14 +96,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-20T12:00:00Z",
-  "cat": "reel",
-  "photo": "https://techrooz.github.io/v/cover_battery.jpg",
-  "caption": "🔋 <b>باتری گوشی بعد از یه سال: خراب نشده، پیر شده!</b>\n\nدوشنبه ریلش توی اینستاگرام میاد. فرقش چیه؟ 👀\n\n⚡ تک‌روز | @techrooz_fa",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-11-21T06:30:00Z",
   "cat": "poll",
   "photo": "",
@@ -603,6 +595,15 @@
   "caption": "⚡ <b>اعلان رو پاک کردی و یادت نیست چی بود؟</b>\n\nدر گوشی‌های سازگار: تنظیمات ← اعلان‌ها ← تاریخچهٔ اعلان‌ها. اگر از قبل روشن بوده، اعلان‌های اخیر را آنجا پیدا می‌کنی. اگر تازه روشنش کنی، روی پیدا کردن اعلان‌های قبلی حساب نکن.\n\n<a href=\"https://support.google.com/android/answer/9079661/android?hl=en\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-09T06:20:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/mail/answer/9214606?hl=en",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>ایمیل رو الان بنویس، فردا صبح بفرست</b>\n\nدر Gmail روی فلش کنار Send یا منوی سه‌نقطهٔ موبایل بزن و Schedule send را انتخاب کن. قبل از تأیید، ساعت و منطقهٔ زمانی را بخوان. از پوشهٔ Scheduled هم می‌توانی ارسال را لغو کنی و متن را عوض کنی.\n\n<a href=\"https://support.google.com/mail/answer/9214606?hl=en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -638,15 +639,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-09T06:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/mail/answer/9214606?hl=en",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>ایمیل رو الان بنویس، فردا صبح بفرست</b>\n\nدر Gmail روی فلش کنار Send یا منوی سه‌نقطهٔ موبایل بزن و Schedule send را انتخاب کن. قبل از تأیید، ساعت و منطقهٔ زمانی را بخوان. از پوشهٔ Scheduled هم می‌توانی ارسال را لغو کنی و متن را عوض کنی.\n\n<a href=\"https://support.google.com/mail/answer/9214606?hl=en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-09T07:00:00Z",
