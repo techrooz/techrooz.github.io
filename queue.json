@@ -108,14 +108,6 @@
   "posted": true
  },
  {
-  "at": "2026-11-25T14:40:00Z",
-  "cat": "reel",
-  "video_src": "https://techrooz.github.io/v/charger.mp4",
-  "caption": "⚡ <b>شارژ سریع واقعاً به باتری گوشی آسیب می‌زنه؟</b>\n\nریلش همین الان توی اینستاگرام اومد 👇\n\n💬 کلمه‌ی «شارژر» رو کامنت کن تا راهنما رو بفرستیم.\n\n📲 اینستاگرام: instagram.com/techrooz.fa\n⚡ تک‌روز | @techrooz_fa",
-  "source": "",
-  "posted": true
- },
- {
   "at": "2026-12-06T16:18:32Z",
   "cat": "news",
   "photo": "",
@@ -590,6 +582,15 @@
   "caption": "⚡ <b>وقتی اسم تب‌ها جا نمی‌شه، ردیف تب رو عمودی کن</b>\n\nدر Edge گزینهٔ Vertical tabs را از منوی تب‌ها فعال کن. عنوان تب‌ها در ستون کناری خواناتر می‌شود؛ اگه صفحه‌ات کوچک است، ستون را جمع کن تا عرض بیشتری برای محتوا بماند.\n\n<a href=\"https://explore.microsoft.com/en-us/edge/features/vertical-tabs?form=MT0160\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-09T13:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/android/answer/15146908?hl=en-en",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>قفل ضدسرقت اندروید رو قبل از گم‌شدن گوشی پیدا کن</b>\n\nدر گوشی سازگار در تنظیمات عبارت Theft protection را جست‌وجو کن. Theft Detection Lock برای بعضی الگوهای سرقت صفحه را قفل می‌کند؛ تضمین تشخیص همهٔ موقعیت‌ها نیست. اول ببین کدام قابلیت‌ها واقعاً روی گوشی‌ات فعال‌اند.\n\n<a href=\"https://support.google.com/android/answer/15146908?hl=en-en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -625,15 +626,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-09T13:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/android/answer/15146908?hl=en-en",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>قفل ضدسرقت اندروید رو قبل از گم‌شدن گوشی پیدا کن</b>\n\nدر گوشی سازگار در تنظیمات عبارت Theft protection را جست‌وجو کن. Theft Detection Lock برای بعضی الگوهای سرقت صفحه را قفل می‌کند؛ تضمین تشخیص همهٔ موقعیت‌ها نیست. اول ببین کدام قابلیت‌ها واقعاً روی گوشی‌ات فعال‌اند.\n\n<a href=\"https://support.google.com/android/answer/15146908?hl=en-en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-09T14:20:00Z",
