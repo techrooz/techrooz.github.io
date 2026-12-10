@@ -181,15 +181,6 @@
   }
  },
  {
-  "at": "2026-12-08T09:00:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/chrome/answer/12929150?hl=en",
-  "posted": true,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>با ۳۰ تب باز، کروم کند شده؟ تب‌ها رو لازم نیست ببندی</b>\n\nدر کروم کامپیوتر، Settings ← Performance ← Memory Saver را ببین. کروم برای آزاد کردن حافظه تب‌های غیرفعال را موقتاً از کار می‌اندازد و وقتی برگردی دوباره بارشان می‌کند. اگر سایتی باید همیشه فعال بماند، آن را به فهرست استثناها اضافه کن.\n\n<a href=\"https://support.google.com/chrome/answer/12929150?hl=en\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T09:40:00Z",
   "cat": "mobile",
   "source": "https://support.apple.com/en-us/118570",
@@ -663,6 +654,15 @@
   "caption": "⚡ <b>کارهای عقب‌افتاده توی جدول گم نشن</b>\n\nدر Google Sheets ستون وضعیت را انتخاب کن، Format → Conditional formatting را باز کن و برای متن دقیق «عقب‌افتاده» یک رنگ بگذار. این قانون فقط ظاهر سلول را عوض می‌کند؛ اگر متن غلط باشد رنگ هم ظاهر نمی‌شود.\n\n<a href=\"https://support.google.com/docs/answer/78413?hl=en\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-10T09:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-ie/111795",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>می‌خوای یه عکس نشون بدی و گوشی توی همون برنامه بمونه؟</b>\n\nدر Accessibility قابلیت Guided Access و رمز خروجش را تنظیم کن. برنامهٔ مدنظر را باز کن و از میان‌بر دسترسی‌پذیری برای شروع استفاده کن. اول ورود و خروج را خودت امتحان کن؛ قفل یک برنامه لزوماً جلوی دیدن محتوای دیگر داخل همان برنامه را نمی‌گیرد.\n\n<a href=\"https://support.apple.com/en-ie/111795\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -698,15 +698,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-10T09:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/111795",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>می‌خوای یه عکس نشون بدی و گوشی توی همون برنامه بمونه؟</b>\n\nدر Accessibility قابلیت Guided Access و رمز خروجش را تنظیم کن. برنامهٔ مدنظر را باز کن و از میان‌بر دسترسی‌پذیری برای شروع استفاده کن. اول ورود و خروج را خودت امتحان کن؛ قفل یک برنامه لزوماً جلوی دیدن محتوای دیگر داخل همان برنامه را نمی‌گیرد.\n\n<a href=\"https://support.apple.com/en-ie/111795\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-10T09:40:00Z",
