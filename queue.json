@@ -181,15 +181,6 @@
   }
  },
  {
-  "at": "2026-12-08T13:40:00Z",
-  "cat": "free",
-  "source": "https://learn.microsoft.com/en-us/windows/powertoys/image-resizer",
-  "posted": true,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>۱۰ عکس رو یکی‌یکی کوچیک نکن؛ این ابزار ویندوز دسته‌ای انجامش می‌ده</b>\n\nاگر PowerToys نصب و Image Resizer فعال باشد، در File Explorer چند عکس را انتخاب کن و از منوی راست‌کلیک Resize with Image Resizer را بزن. برای بار اول نسخه‌های کوچک‌شده را جدا بساز و دقت کن فایل‌های اصلی جایگزین نشوند.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/image-resizer\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T14:20:00Z",
   "cat": "ai",
   "source": "https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/",
@@ -663,6 +654,15 @@
   "caption": "⚡ <b>جدول عریض توی داکس جا نمی‌شه؟ حالت بدون صفحه رو ببین</b>\n\nاگر سند برای خواندن روی صفحه است، File → Page setup → Pageless را امتحان کن. قبل از تحویل نسخهٔ چاپی دوباره Pages را مرور کن، چون صفحه‌بندی صحنهٔ چاپ با نمای پیوسته فرق دارد.\n\n<a href=\"https://support.google.com/docs/answer/11528737?co=GENIE.Platform%3DDesktop&amp;hl=en\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-10T13:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-euro/guide/iphone/iph80ba26e1f/ios",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>لیست خرید آیفون رو بر اساس بخش فروشگاه مرتب کن</b>\n\nدر Reminders یک فهرست از نوع Groceries بساز و چند قلم اضافه کن تا دسته‌بندی خودکار را ببینی. اگر یک جنس جای اشتباهی رفت جابه‌جایش کن. عملکرد دسته‌بندی ممکن است با زبان دستگاه متفاوت باشد.\n\n<a href=\"https://support.apple.com/en-euro/guide/iphone/iph80ba26e1f/ios\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -698,15 +698,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-10T13:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-euro/guide/iphone/iph80ba26e1f/ios",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>لیست خرید آیفون رو بر اساس بخش فروشگاه مرتب کن</b>\n\nدر Reminders یک فهرست از نوع Groceries بساز و چند قلم اضافه کن تا دسته‌بندی خودکار را ببینی. اگر یک جنس جای اشتباهی رفت جابه‌جایش کن. عملکرد دسته‌بندی ممکن است با زبان دستگاه متفاوت باشد.\n\n<a href=\"https://support.apple.com/en-euro/guide/iphone/iph80ba26e1f/ios\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-10T14:20:00Z",
