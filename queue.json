@@ -181,15 +181,6 @@
   }
  },
  {
-  "at": "2026-12-08T11:40:00Z",
-  "cat": "free",
-  "source": "https://support.apple.com/en-euro/guide/mac-help/mh26782/mac",
-  "posted": true,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>روی مک فقط از یک تکهٔ صفحه فیلم بگیر</b>\n\nShift+Command+5 را بزن و گزینهٔ ضبط بخشی از صفحه را انتخاب کن. کادر را روی همان پنجره یا نمودار بگیر، نه کل دسکتاپ. برای فرستادن یک باگ، این روش کمک می‌کند تب‌ها و اعلان‌های شخصی بی‌دلیل توی ویدیو نیفتند.\n\n<a href=\"https://support.apple.com/en-euro/guide/mac-help/mh26782/mac\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T12:20:00Z",
   "cat": "mobile",
   "source": "https://support.apple.com/en-gb/102635",
@@ -663,6 +654,15 @@
   "caption": "⚡ <b>ترجمهٔ بدون اینترنت؛ قبل از بیرون رفتن تستش کن</b>\n\nدر Google Translate برای زبان‌هایی که علامت دانلود دارند، بستهٔ زبان لازم را با اینترنت بگیر. یک جمله را در حالت پرواز امتحان کن. پشتیبانی آفلاین همهٔ زبان‌ها و همهٔ حالت‌ها یکسان نیست.\n\n<a href=\"https://support.google.com/translate/answer/6142473?hl=en-YT\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-10T11:40:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/accounts/answer/1187538?hl=en-GB",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>اگر گوشیِ تأیید دومرحله‌ای دستت نبود چی؟</b>\n\nاگر Google 2-Step Verification فعاله، Backup codes را از قسمت امنیت بگیر و یک نسخهٔ امن خارج از همان گوشی نگه دار. هر کد برای یک‌بار استفاده است؛ اسکرین‌شاتش را برای کسی نفرست.\n\n<a href=\"https://support.google.com/accounts/answer/1187538?hl=en-GB\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -698,15 +698,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-10T11:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/accounts/answer/1187538?hl=en-GB",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>اگر گوشیِ تأیید دومرحله‌ای دستت نبود چی؟</b>\n\nاگر Google 2-Step Verification فعاله، Backup codes را از قسمت امنیت بگیر و یک نسخهٔ امن خارج از همان گوشی نگه دار. هر کد برای یک‌بار استفاده است؛ اسکرین‌شاتش را برای کسی نفرست.\n\n<a href=\"https://support.google.com/accounts/answer/1187538?hl=en-GB\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-10T12:20:00Z",
