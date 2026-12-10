@@ -181,15 +181,6 @@
   }
  },
  {
-  "at": "2026-12-08T07:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/calendar/answer/11190973?hl=en",
-  "posted": true,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>جلسه وسط وقت تمرکزت افتاده؟ این گزینهٔ تقویم گوگل رو ببین</b>\n\nاگر حساب کاری یا آموزشی سازگاری داری، گزینهٔ Focus time را به‌عنوان یک رویداد امتحان کن. موقع ساخت می‌توانی مشخص کنی Google Calendar در آن بازه دعوت‌های جلسه را خودکار رد کند یا نه. قبل از فعال‌کردن رد خودکار، محدوده را چک کن که جلسهٔ لازم رد نشود.\n\n<a href=\"https://support.google.com/calendar/answer/11190973?hl=en\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T08:20:00Z",
   "cat": "mobile",
   "source": "https://support.google.com/accounts/answer/13548313?hl=en-8",
@@ -663,6 +654,15 @@
   "caption": "⚡ <b>روی پیکسل آدرس رو ببین و هم‌زمان پیام بنویس</b>\n\nدر صفحهٔ برنامه‌های اخیر، آیکن برنامهٔ اول و بعد Split screen را بزن؛ برنامهٔ دوم را انتخاب کن. اگر گزینه نمی‌آید، ممکن است برنامه یا نسخهٔ دستگاهت از آن پشتیبانی نکند.\n\n<a href=\"https://support.google.com/pixelphone/answer/7444033?hl=en-AS\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-10T07:40:00Z",
+  "cat": "games",
+  "source": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "🎮 <b>ساسکواچ تنها نمی‌مونه؛ آپدیت Apple Arcade چه روزی میاد؟</b>\n\nاپل ۸ دسامبر اعلام کرد قابلیت Imaginary Friends برای Sneaky Sasquatch در ۱۵ دسامبر اضافه می‌شود تا بتوانی در Sasquatch Valley با دوستان بازی کنی. این تاریخ اعلام‌شدهٔ آپدیت است، نه خبر فعال‌شدنش امروز.\n\n<a href=\"https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -698,15 +698,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-10T07:40:00Z",
-  "cat": "games",
-  "source": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "🎮 <b>ساسکواچ تنها نمی‌مونه؛ آپدیت Apple Arcade چه روزی میاد؟</b>\n\nاپل ۸ دسامبر اعلام کرد قابلیت Imaginary Friends برای Sneaky Sasquatch در ۱۵ دسامبر اضافه می‌شود تا بتوانی در Sasquatch Valley با دوستان بازی کنی. این تاریخ اعلام‌شدهٔ آپدیت است، نه خبر فعال‌شدنش امروز.\n\n<a href=\"https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-10T08:20:00Z",
