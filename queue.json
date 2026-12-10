@@ -181,15 +181,6 @@
   }
  },
  {
-  "at": "2026-12-08T07:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ca/guide/iphone/iphd8ac2cfea/27/ios/27",
-  "posted": true,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>متر نداری؟ آیفون برای یه اندازه‌گیری تقریبی به کارت میاد</b>\n\nبرنامهٔ Measure را باز کن، نقطهٔ شروع را انتخاب کن، گوشی را حرکت بده و نقطهٔ آخر را ثبت کن. برای تخمین عرض میز خوب است؛ برای برش، خریدی که میلی‌متر مهم است یا کار ساختمانی، با متر واقعی دوباره اندازه بگیر.\n\n<a href=\"https://support.apple.com/en-ca/guide/iphone/iphd8ac2cfea/27/ios/27\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T07:40:00Z",
   "cat": "free",
   "source": "https://support.google.com/calendar/answer/11190973?hl=en",
@@ -663,6 +654,15 @@
   "video_max": 8
  },
  {
+  "at": "2026-12-10T07:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/pixelphone/answer/7444033?hl=en-AS",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>روی پیکسل آدرس رو ببین و هم‌زمان پیام بنویس</b>\n\nدر صفحهٔ برنامه‌های اخیر، آیکن برنامهٔ اول و بعد Split screen را بزن؛ برنامهٔ دوم را انتخاب کن. اگر گزینه نمی‌آید، ممکن است برنامه یا نسخهٔ دستگاهت از آن پشتیبانی نکند.\n\n<a href=\"https://support.google.com/pixelphone/answer/7444033?hl=en-AS\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -698,15 +698,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-10T07:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/pixelphone/answer/7444033?hl=en-AS",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>روی پیکسل آدرس رو ببین و هم‌زمان پیام بنویس</b>\n\nدر صفحهٔ برنامه‌های اخیر، آیکن برنامهٔ اول و بعد Split screen را بزن؛ برنامهٔ دوم را انتخاب کن. اگر گزینه نمی‌آید، ممکن است برنامه یا نسخهٔ دستگاهت از آن پشتیبانی نکند.\n\n<a href=\"https://support.google.com/pixelphone/answer/7444033?hl=en-AS\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-10T07:40:00Z",
