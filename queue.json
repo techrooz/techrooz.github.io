@@ -796,21 +796,21 @@
  },
  {
   "at": "2026-12-11T05:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/guide/iphone/iph489b9313f/ios",
-  "caption": "<b>۳۰ تا تب سافاری بازه؟ لازم نیست یکی‌یکی ببندیشون</b>\n\nروی آیفون وارد نمای تب‌ها شو، دکمهٔ Done رو نگه دار و گزینهٔ بستن همهٔ تب‌ها رو بزن. این کار تب‌های همون گروه رو می‌بنده. صفحه‌های مهم رو اول بوکمارک کن.\n\n<a href=\"https://support.apple.com/en-ie/guide/iphone/iph489b9313f/ios\">منبع و راهنما</a>",
+  "cat": "news",
+  "source": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+  "caption": "<b>ریویان از تاکسی بدون‌رانندهٔ D2 رونمایی کرد</b>\n\nاین مدل از پلتفرم R2 استفاده می‌کنه و ریویان می‌گه قرار است سال ۲۰۲۸ در شبکهٔ اوبر راه بیفته. در شیشه‌های جانبی می‌شه اطلاعاتی مثل حروف اول اسم مسافر رو دید؛ چیزی که موقع پیدا کردن ماشین به درد می‌خوره. عکس، <b>R2 معمولی</b>ه، نه خود D2.\n\n<a href=\"https://rivian.com/stories/rivian-autonomy-and-ai-day-2026\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:RivianR2.jpg\">عکس: Lcaa9</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · بدون تغییر",
   "posted": false,
   "silent": true,
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/f50e0184874142604c0db09f5bd53cb3666646c0/v/20261211-techrooz/safari.jpg"
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/17/RivianR2.jpg"
  },
  {
   "at": "2026-12-11T06:20:00Z",
-  "cat": "free",
-  "source": "https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities",
-  "caption": "<b>نشانگر ماوس روی مانیتور دوم گم شد؟</b>\n\nدر PowerToys ویندوز، Find My Mouse رو فعال کن. با میان‌بر پیش‌فرض، دو بار Ctrl چپ رو بزن تا دور نشانگر روشن بشه. ویدیو شماتیکه و فقط نتیجه رو نشون می‌ده.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities\">منبع و راهنما</a>",
+  "cat": "news",
+  "source": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+  "caption": "<b>این نقطهٔ تندرو توی آسمون، فضاپیمای ناساست</b>\n\nوسط کادر رو نگاه کن: نقطه‌ای که سریع‌تر جابه‌جا می‌شه «اروپا کلیپر»ه. تلسکوپ پالومار موقع گذر ۳ دسامبر از نزدیک زمین، فضاپیما رو دید. نقطهٔ کم‌نور و کندتر بالای اون یه سیارکه که اتفاقی وارد قاب شده. ویدیو از کنار هم گذاشتن رصدهای واقعی به‌دست اومده. برای کسی که اهل نجومه بفرست.\n\n<a href=\"https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/\">منبع اصلی</a>\nویدیو: R. DeColibus / B. Buratti, NASA/JPL-Caltech/Palomar Observatory",
   "posted": false,
   "silent": true,
-  "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/f50e0184874142604c0db09f5bd53cb3666646c0/v/20261211-techrooz/mouse.mp4"
+  "video_src": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26825/animations/PIA26825.mp4"
  },
  {
   "at": "2026-12-11T07:00:00Z",
@@ -830,12 +830,11 @@
  },
  {
   "at": "2026-12-11T08:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/mail/answer/2819488?co=GENIE.Platform%3DDesktop",
-  "caption": "<b>برای پس گرفتن ایمیلِ اشتباهی چند ثانیه وقت داری؟</b>\n\nنسخهٔ وب جیمیل: Settings ← See all settings ← General ← Undo Send. زمان رو روی ۳۰ ثانیه بذار و ذخیره کن. بعد از ارسال باید توی همین فرصت Undo رو بزنی؛ بعد از تموم شدن مهلت، این گزینه ایمیل رو از صندوق گیرنده برنمی‌گردونه.\n\n<a href=\"https://support.google.com/mail/answer/2819488?co=GENIE.Platform%3DDesktop\">منبع و راهنما</a>",
+  "cat": "mobile",
+  "source": "https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen",
+  "caption": "<b>SSD مغناطیسی سامسونگ؛ عدد ۴۰۰۰ دقیقاً برای چیه؟</b>\n\nسامسونگ P7 Wanderer رو برای کار با گوشی و تولید محتوا معرفی کرده. ۴۰۰۰ مگابایت‌برثانیه سقف سرعت <b>خواندن ترتیبی</b> در شرایط سازنده و با USB4 سازگاره، نه سرعت قطعی ضبط روی هر گوشی. قبل از خرید، اول پشتیبانی گوشی از ضبط روی حافظهٔ خارجی و بعد سرعت درگاه و کابل رو چک کن.\n\n<a href=\"https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen\">منبع اصلی</a>",
   "posted": false,
-  "silent": true,
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/f50e0184874142604c0db09f5bd53cb3666646c0/v/20261211-techrooz/gmail.jpg"
+  "silent": true
  },
  {
   "at": "2026-12-11T09:00:00Z",
@@ -847,12 +846,12 @@
  },
  {
   "at": "2026-12-11T09:40:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/accessibility/windows/make-windows-easier-to-hear",
-  "caption": "<b>با یک گوشی هدفون گوش می‌دی و بخشی از صدا گم می‌شه؟</b>\n\nدر ویندوز: Settings ← Accessibility ← Audio ← Mono audio. با روشن کردنش صدای چپ و راست ترکیب می‌شه. برای تست، همون آهنگی رو دوباره پخش کن که یک سازش فقط از یه طرف شنیده می‌شد.\n\n<a href=\"https://support.microsoft.com/en-us/accessibility/windows/make-windows-easier-to-hear\">منبع و راهنما</a>",
+  "cat": "games",
+  "source": "https://store.steampowered.com/gamerecording",
+  "caption": "<b>لحظهٔ خوب بازی از دست رفت؟ استیم می‌تونه از قبل ضبط کرده باشه</b>\n\nدر Steam Game Recording، ضبط پس‌زمینه رو برای بازی موردنظر روشن کن. بعد از بازی روی تایم‌لاین برو، فقط همون صحنه رو برش بزن و MP4 بگیر. عکس، نمای واقعی Steam Machine است؛ برای استفاده از این قابلیت لازم نیست خودِ این دستگاه رو بخری. برای هم‌تیمی‌ای که همیشه می‌گه «کاش ضبط کرده بودم» بفرست.\n\n<a href=\"https://store.steampowered.com/gamerecording\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:Steam_machine_front.jpg\">عکس: Masem</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · بدون تغییر",
   "posted": false,
   "silent": true,
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/f50e0184874142604c0db09f5bd53cb3666646c0/v/20261211-techrooz/mono.jpg"
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Steam_machine_front.jpg"
  },
  {
   "at": "2026-12-11T10:20:00Z",
@@ -880,12 +879,12 @@
  },
  {
   "at": "2026-12-11T12:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/docs/answer/7684717?hl=en-en-4",
-  "caption": "<b>کنار هر سفارش یه تیک واقعی بذار، نه ایموجی</b>\n\nتوی گوگل‌شیتس دسکتاپ، سلول‌های ستون «تحویل شد» رو انتخاب کن و Insert ← Checkbox رو بزن. حالا با یک کلیک وضعیت سفارش تغییر می‌کنه. برای شروع، اول روی چند ردیف آزمایشی امتحانش کن.\n\n<a href=\"https://support.google.com/docs/answer/7684717?hl=en-en-4\">منبع و راهنما</a>",
+  "cat": "news",
+  "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "caption": "<b>اولین عکس‌های تلسکوپ رومن چه فرقی دارن؟</b>\n\nناسا ۷ دسامبر هفت تصویر از تلسکوپ رومن منتشر کرد. یکی از آن‌ها نمای سحابی جبار است که از کنار هم گذاشتن هشت میدان دید ساخته شده. عکسِ این پست از مراسم رونماییه: نیکی فاکس دارد تصویر دیگری از مجموعه، یعنی ابر ماژلانی بزرگ، را معرفی می‌کند.\n\n<a href=\"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-030).jpg\">عکس مراسم: NASA Ames / Brandon Torres Navarrete</a>",
   "posted": false,
   "silent": true,
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/f50e0184874142604c0db09f5bd53cb3666646c0/v/20261211-techrooz/sheets.jpg"
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg/1280px-NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg"
  },
  {
   "at": "2026-12-11T13:00:00Z",
@@ -905,21 +904,19 @@
  },
  {
   "at": "2026-12-11T14:20:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/android/answer/9346420/manage-how-you-spend-time-on-your-phone-with-digital-wellbeing",
-  "caption": "<b>گوشی شب‌ها زیادی رنگارنگه؟ صفحه رو سیاه‌وسفید کن</b>\n\nدر اندروید سازگار، Digital Wellbeing ← Bedtime mode رو باز کن و زیر تنظیمات نمایش زمان خواب Grayscale رو فعال کن. روی بعضی گوشی‌ها اسم منو فرق می‌کنه؛ «سیاه‌وسفید» یا Grayscale رو توی تنظیمات جست‌وجو کن. ویدیو نمای شماتیکه.\n\n<a href=\"https://support.google.com/android/answer/9346420/manage-how-you-spend-time-on-your-phone-with-digital-wellbeing\">منبع و راهنما</a>",
+  "cat": "news",
+  "source": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+  "caption": "<b>«ترند جست‌وجو» با «بیشترین سرچ» فرق داره</b>\n\nگوگل گزارش Year in Search 2026 رو منتشر کرده. این فهرست کمک می‌کنه ببینی چه موضوعی نسبت به قبل بیشتر توجه گرفته؛ رتبهٔ یک لزوماً به این معنی نیست که در کل سال از همه بیشتر سرچ شده. موقع دیدن رتبه‌ها، کشور و دستهٔ گزارش رو هم چک کن.\n\n<a href=\"https://blog.google/products-and-platforms/products/search/year-in-search-2026/\">منبع اصلی</a>",
   "posted": false,
-  "silent": true,
-  "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/f50e0184874142604c0db09f5bd53cb3666646c0/v/20261211-techrooz/gray.mp4"
+  "silent": true
  },
  {
   "at": "2026-12-11T15:00:00Z",
-  "cat": "free",
-  "source": "https://telegram.org/blog/silent-messages-slow-mode",
-  "caption": "<b>تو ویدیوی تلگرام بگو بخش مهم از کجا شروع می‌شه</b>\n\nاگه قسمت مهم از ثانیهٔ ۴۵ شروع می‌شه، توی کپشن با اعداد انگلیسی بنویس <code>0:45</code>. مخاطب می‌تونه روی زمان بزنه و مستقیم همون‌جا رو ببینه. برای کلیپ آموزشی، تست کن لینک به زمان درست می‌پره.\n\n<a href=\"https://telegram.org/blog/silent-messages-slow-mode\">منبع و راهنما</a>",
+  "cat": "news",
+  "source": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+  "caption": "<b>فایرفاکس برای رمزنگاریِ بعد از کوانتوم چه کار می‌کنه؟</b>\n\nموزیلا در گزارش تازه‌اش از جلو انداختن برنامهٔ مهاجرت به رمزنگاری پساکوانتومی گفته. این یه تغییر تدریجی در زیرساخت مرورگره، نه علامت اینکه رمز همهٔ سایت‌ها همین حالا شکسته. برای کاربر عادی، قدم عملی همون به‌روز نگه‌داشتن مرورگره.\n\n<a href=\"https://blog.mozilla.org/en/mozilla/post-quantum-transition/\">منبع اصلی</a>",
   "posted": false,
-  "silent": true,
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/f50e0184874142604c0db09f5bd53cb3666646c0/v/20261211-techrooz/tg.jpg"
+  "silent": true
  },
  {
   "at": "2026-12-11T15:40:00Z",
