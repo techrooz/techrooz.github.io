@@ -181,15 +181,6 @@
   }
  },
  {
-  "at": "2026-12-08T10:20:00Z",
-  "cat": "free",
-  "source": "https://support.mozilla.org/en-US/kb/website-translation",
-  "posted": true,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>ترجمهٔ صفحه، بدون فرستادن متنش به سرور؟</b>\n\nفایرفاکس برای زبان‌های پشتیبانی‌شده ترجمهٔ داخلی دارد و پردازش ترجمه را روی دستگاه انجام می‌دهد. اگر گزینهٔ ترجمه را کنار نوار آدرس می‌بینی، یک صفحهٔ آزمایشی را باز کن و زبان‌ها را بررسی کن. برای هر جفت‌زبانی در دسترس نیست.\n\n<a href=\"https://support.mozilla.org/en-US/kb/website-translation\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T11:00:00Z",
   "cat": "free",
   "source": "https://support.google.com/docs/answer/190843?hl=en-en",
@@ -663,6 +654,15 @@
   "caption": "🤖 <b>پیش‌نویس Gemini رو برای اصلاح به داکس ببر</b>\n\nبرای متن ساخته‌شده در Canvas نسخهٔ وب، گزینهٔ Export to Docs را بزن تا ادامهٔ اصلاح در یک سند انجام شود. برای متن گروهی، قبل از اشتراک‌گذاری بررسی کن چه اطلاعاتی داخلش مانده و چه کسی به سند دسترسی دارد.\n\n<a href=\"https://support.google.com/gemini/answer/16047321?hl=en-6\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-10T10:20:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/chrome/answer/2391819",
+  "posted": true,
+  "silent": true,
+  "caption": "⚡ <b>تب‌های یک پروژه رو با یک کلیک جمع کن</b>\n\nروی تب راست‌کلیک کن و Add tab to group را بزن. به گروه اسم بده و تب‌های همان پروژه را داخلش بکش. کلیک روی اسم گروه فقط آن را جمع می‌کند؛ با Delete group اشتباه نگیر.\n\n<a href=\"https://support.google.com/chrome/answer/2391819\">منبع رسمی</a>",
+  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/chrome.jpg"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -698,15 +698,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-10T10:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/chrome/answer/2391819",
-  "posted": false,
-  "silent": true,
-  "caption": "⚡ <b>تب‌های یک پروژه رو با یک کلیک جمع کن</b>\n\nروی تب راست‌کلیک کن و Add tab to group را بزن. به گروه اسم بده و تب‌های همان پروژه را داخلش بکش. کلیک روی اسم گروه فقط آن را جمع می‌کند؛ با Delete group اشتباه نگیر.\n\n<a href=\"https://support.google.com/chrome/answer/2391819\">منبع رسمی</a>",
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/chrome.jpg"
  },
  {
   "at": "2026-12-10T11:00:00Z",
