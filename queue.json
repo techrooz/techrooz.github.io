@@ -181,15 +181,6 @@
   }
  },
  {
-  "at": "2026-12-08T08:20:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/accounts/answer/13548313?hl=en-8",
-  "posted": true,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>Passkey یعنی گوشی رمز اثر انگشتت رو می‌فرسته؟ نه</b>\n\nاثر انگشت، تشخیص چهره یا پین برای بازکردن قفل روی دستگاه استفاده می‌شود. حساب گوگل برای تأیید ورود از سازوکار کلید دیجیتال استفاده می‌کند، نه ارسال اثر انگشت به سایت. فقط روی دستگاه شخصی که خودت قفلش را کنترل می‌کنی Passkey بساز.\n\n<a href=\"https://support.google.com/accounts/answer/13548313?hl=en-8\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T09:00:00Z",
   "cat": "free",
   "source": "https://support.google.com/chrome/answer/12929150?hl=en",
@@ -663,6 +654,15 @@
   "caption": "🎮 <b>ساسکواچ تنها نمی‌مونه؛ آپدیت Apple Arcade چه روزی میاد؟</b>\n\nاپل ۸ دسامبر اعلام کرد قابلیت Imaginary Friends برای Sneaky Sasquatch در ۱۵ دسامبر اضافه می‌شود تا بتوانی در Sasquatch Valley با دوستان بازی کنی. این تاریخ اعلام‌شدهٔ آپدیت است، نه خبر فعال‌شدنش امروز.\n\n<a href=\"https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-10T08:20:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/docs/answer/78413?hl=en",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>کارهای عقب‌افتاده توی جدول گم نشن</b>\n\nدر Google Sheets ستون وضعیت را انتخاب کن، Format → Conditional formatting را باز کن و برای متن دقیق «عقب‌افتاده» یک رنگ بگذار. این قانون فقط ظاهر سلول را عوض می‌کند؛ اگر متن غلط باشد رنگ هم ظاهر نمی‌شود.\n\n<a href=\"https://support.google.com/docs/answer/78413?hl=en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -698,15 +698,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-10T08:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/docs/answer/78413?hl=en",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>کارهای عقب‌افتاده توی جدول گم نشن</b>\n\nدر Google Sheets ستون وضعیت را انتخاب کن، Format → Conditional formatting را باز کن و برای متن دقیق «عقب‌افتاده» یک رنگ بگذار. این قانون فقط ظاهر سلول را عوض می‌کند؛ اگر متن غلط باشد رنگ هم ظاهر نمی‌شود.\n\n<a href=\"https://support.google.com/docs/answer/78413?hl=en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-10T09:00:00Z",
