@@ -241,15 +241,6 @@
   }
  },
  {
-  "at": "2026-12-08T15:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/accounts/answer/3024190?hl=en",
-  "posted": true,
-  "silent": true,
-  "link": false,
-  "caption": "⚡ <b>گرفتن بک‌آپ گوگل یعنی فایل‌ها از حسابت پاک می‌شن؟ نه</b>\n\nدر Google Takeout می‌توانی فقط سرویس موردنظرت را انتخاب کنی و یک نسخه از داده‌ات بگیری. دانلود نسخهٔ پشتیبان داده را از سرور گوگل حذف نمی‌کند. از یک دستهٔ کوچک شروع کن، فایل خروجی را باز کن و جایی نگه دار که عمومی نباشد.\n\n<a href=\"https://support.google.com/accounts/answer/3024190?hl=en\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-08T16:20:00Z",
   "cat": "free",
   "source": "https://support.microsoft.com/en-us/windows/experience/snap-your-windows",
@@ -723,6 +714,15 @@
   "caption": "⚡ <b>برای یک ثبت‌نام، ایمیل اصلی‌ت رو منتشر نکن</b>\n\nدر فایرفاکس اندروید سازگار، با حساب موزیلا که Relay روی آن فعال است، ببین هنگام وارد کردن ایمیل گزینهٔ ماسک داری یا نه. ماسک ایمیل را به صندوق خودت هدایت می‌کند. برای حساب مهم، مطمئن شو دسترسی به ماسک را از دست نمی‌دهی.\n\n<a href=\"https://support.mozilla.org/en-US/kb/relay-masks-android\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-10T15:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/maps/answer/1628031?co=GENIE.Platform%3DAndroid&hl=en",
+  "posted": true,
+  "silent": true,
+  "link": true,
+  "caption": "⚡ <b>گوگل‌مپ فاصلهٔ مستقیم دو نقطه رو هم می‌گه</b>\n\nدر اندروید روی نقطهٔ شروع نگه دار، Measure distance را بزن و نقطهٔ دوم را مشخص کن. این عدد مسیر رانندگی نیست؛ برای اندازه‌گیری یک مسیر شکسته چند نقطه اضافه کن.\n\n<a href=\"https://support.google.com/maps/answer/1628031?co=GENIE.Platform%3DAndroid&amp;hl=en\">منبع رسمی</a>"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -758,15 +758,6 @@
   "posted": false,
   "hold": true,
   "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-10T15:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/maps/answer/1628031?co=GENIE.Platform%3DAndroid&hl=en",
-  "posted": false,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>گوگل‌مپ فاصلهٔ مستقیم دو نقطه رو هم می‌گه</b>\n\nدر اندروید روی نقطهٔ شروع نگه دار، Measure distance را بزن و نقطهٔ دوم را مشخص کن. این عدد مسیر رانندگی نیست؛ برای اندازه‌گیری یک مسیر شکسته چند نقطه اضافه کن.\n\n<a href=\"https://support.google.com/maps/answer/1628031?co=GENIE.Platform%3DAndroid&amp;hl=en\">منبع رسمی</a>"
  },
  {
   "at": "2026-12-10T16:20:00Z",
