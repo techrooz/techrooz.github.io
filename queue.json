@@ -241,15 +241,6 @@
   }
  },
  {
-  "at": "2026-12-09T12:20:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=en-GB",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>چند رسید کاغذی رو با گوشی یک PDF کن</b>\n\nدر اپ Drive دوربین اسکن را باز کن، صفحهٔ اول را بگیر و صفحه‌های بعدی را به همان اسکن اضافه کن. قبل از ذخیره، لبه‌ها و ترتیب صفحه‌ها را چک کن. این فایل روی Drive ذخیره می‌شود؛ برای سند حساس اول مناسب بودن فضای ذخیره‌سازی را بسنج.\n\n<a href=\"https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&amp;hl=en-GB\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-09T13:00:00Z",
   "cat": "free",
   "source": "https://explore.microsoft.com/en-us/edge/features/vertical-tabs?form=MT0160",
@@ -743,6 +734,15 @@
   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/92/Doorbell_button.jpg"
  },
  {
+  "at": "2026-12-11T14:20:00Z",
+  "cat": "news",
+  "source": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/",
+  "caption": "<b>آخر هفته دنبال شهاب می‌گردی؟ لازم نیست صورت فلکی رو بلد باشی</b>\n\nناسا اوج بارش جوزایی رو شب ۱۳ تا ۱۴ دسامبر، برابر با شب ۲۲ به ۲۳ آذر، پیش‌بینی کرده. رد شهاب‌ها می‌تونه تو بخش‌های مختلف آسمون دیده بشه؛ لازم نیست مستقیم به صورت فلکی جوزا زل بزنی. دنبال افق باز و نور مصنوعی کمتر باش و قبل از رفتن، ابرناکی محل رو چک کن.\n\nعکس واقعی از کویر مرکزی ایران، آرشیو ۲۰۱۵: <a href=\"https://commons.wikimedia.org/wiki/File:Geminid_meteor_shower.jpg\">Amir shahcheraghian</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.\n<a href=\"https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/\">راهنمای رصد ناسا</a>",
+  "posted": true,
+  "silent": true,
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Geminid_meteor_shower.jpg"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -850,15 +850,6 @@
   "posted": false,
   "silent": true,
   "hold": true
- },
- {
-  "at": "2026-12-11T14:20:00Z",
-  "cat": "news",
-  "source": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/",
-  "caption": "<b>آخر هفته دنبال شهاب می‌گردی؟ لازم نیست صورت فلکی رو بلد باشی</b>\n\nناسا اوج بارش جوزایی رو شب ۱۳ تا ۱۴ دسامبر، برابر با شب ۲۲ به ۲۳ آذر، پیش‌بینی کرده. رد شهاب‌ها می‌تونه تو بخش‌های مختلف آسمون دیده بشه؛ لازم نیست مستقیم به صورت فلکی جوزا زل بزنی. دنبال افق باز و نور مصنوعی کمتر باش و قبل از رفتن، ابرناکی محل رو چک کن.\n\nعکس واقعی از کویر مرکزی ایران، آرشیو ۲۰۱۵: <a href=\"https://commons.wikimedia.org/wiki/File:Geminid_meteor_shower.jpg\">Amir shahcheraghian</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.\n<a href=\"https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/\">راهنمای رصد ناسا</a>",
-  "posted": false,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Geminid_meteor_shower.jpg"
  },
  {
   "at": "2026-12-11T15:00:00Z",
