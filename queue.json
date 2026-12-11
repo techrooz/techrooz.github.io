@@ -241,51 +241,6 @@
   }
  },
  {
-  "at": "2026-12-09T05:00:00Z",
-  "cat": "ai",
-  "source": "https://support.google.com/gemini/answer/16279220?hl=en-232",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>لینکِ داخل جواب هوش مصنوعی هم باید چک بشه</b>\n\nبرای یک خبر، مستقیم سراغ سند اصلی برو. اگر جواب نوشته «از امروز برای همه فعال شد»، دنبال همان تاریخ و عبارت «برای همه» در اطلاعیه بگرد. اگر فقط نوشته «عرضه به‌تدریج»، تیترت باید همین را بگوید.\n\n<a href=\"https://support.google.com/gemini/answer/16279220?hl=en-232\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-09T05:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/android/answer/9079661/android?hl=en",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>اعلان رو پاک کردی و یادت نیست چی بود؟</b>\n\nدر گوشی‌های سازگار: تنظیمات ← اعلان‌ها ← تاریخچهٔ اعلان‌ها. اگر از قبل روشن بوده، اعلان‌های اخیر را آنجا پیدا می‌کنی. اگر تازه روشنش کنی، روی پیدا کردن اعلان‌های قبلی حساب نکن.\n\n<a href=\"https://support.google.com/android/answer/9079661/android?hl=en\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-09T06:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/mail/answer/9214606?hl=en",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>ایمیل رو الان بنویس، فردا صبح بفرست</b>\n\nدر Gmail روی فلش کنار Send یا منوی سه‌نقطهٔ موبایل بزن و Schedule send را انتخاب کن. قبل از تأیید، ساعت و منطقهٔ زمانی را بخوان. از پوشهٔ Scheduled هم می‌توانی ارسال را لغو کنی و متن را عوض کنی.\n\n<a href=\"https://support.google.com/mail/answer/9214606?hl=en\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-09T07:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-gb/guide/iphone/iph1978d9c23/27/ios/27",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>عکس تکراری روی آیفون؟ دونه‌دونه انتخاب نکن</b>\n\nدر Photos بخش Collections و سپس Utilities را ببین. اگر Duplicates ظاهر شد، عکس‌ها را مرور کن و موارد مطمئن را Merge کن. نبودن این بخش الزاماً ارور نیست؛ اپل آن را وقتی مورد تکراری پیدا کند نشان می‌دهد.\n\n<a href=\"https://support.apple.com/en-gb/guide/iphone/iph1978d9c23/27/ios/27\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-09T07:40:00Z",
-  "cat": "ai",
-  "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "🎙️ <b>۱۱ دسامبر چه چیزی از صدای ChatGPT حذف می‌شه؟</b>\n\nطبق اعلام OpenAI، دو حالت قدیمی Advanced و Standard در ۱۱ دسامبر کنار می‌روند. این به معنی حذف گفت‌وگوی صوتی نیست؛ GPT‑Live مسیر ادامهٔ قابلیت صوتی است. اطلاعیه دربارهٔ حالت‌های صداست، نه حذف دکمهٔ میکروفون.\n\n<a href=\"https://help.openai.com/en/articles/6825453-chatgpt-release-notes\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-09T08:20:00Z",
   "cat": "free",
   "source": "https://support.mozilla.org/en-US/kb/about-picture-picture-firefox",
@@ -723,6 +678,71 @@
   "caption": "🎮 <b>برنده‌های اپ‌استور یه دستهٔ مشترک ندارن</b>\n\nدر فهرست جوایز ۲۰۲۶ اپل، برنده‌ها بر اساس دستگاه و دسته معرفی شده‌اند. اگر دنبال بازی گوشی هستی، مستقیم سراغ دستهٔ بازی آیفون برو؛ همهٔ گزینه‌های فهرست برای یک دستگاه یا با قیمت یکسان نیستند.\n\n<a href=\"https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/\">منبع رسمی</a>"
  },
  {
+  "at": "2026-12-11T05:25:00Z",
+  "cat": "free",
+  "source": "https://metto.ir/map?lang=fa",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Tehran%2C_Subway_station.jpg",
+  "caption": "",
+  "posted": true,
+  "site_only": true,
+  "site": {
+   "title": "نقشهٔ آنلاین متروی تهران؛ قبل از حرکت ایستگاه تعویض خط را پیدا کن",
+   "body": "وقتی دو خط مترو روی نقشه از کنار هم رد می‌شوند، الزاماً ایستگاه مشترک ندارند. برای سفری که باید وسط راه خط عوض کنی، اول در نقشهٔ آنلاین ایستگاه مبدأ و مقصد را پیدا کن. شماره و رنگ هر دو خط را یادداشت کن و محل تعویض خط را روی نقشه بررسی کن.\n\nاگر مقصدت یک انشعاب است، نام ایستگاه انتهایی جهت حرکت را با تابلوی سکو مقایسه کن. برای مسیرهای جدید یا تغییر ساعت، اطلاعیهٔ بهره‌بردار و تابلوهای ایستگاه را ملاک بگیر؛ نقشهٔ آنلاین به‌خودی‌خود گزارش زندهٔ اختلال نیست.\n\nعکس آرشیوی ایستگاه حسین‌آباد: <a href=\"https://commons.wikimedia.org/wiki/File:Tehran%2C_Subway_station.jpg\">Mehrraz</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>."
+  }
+ },
+ {
+  "at": "2026-12-11T05:26:00Z",
+  "cat": "free",
+  "source": "https://air.tehran.ir/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tehran_Clean_Air_21_%282025_-_Tehran_Picture_Agency%29.jpg",
+  "caption": "",
+  "posted": true,
+  "site_only": true,
+  "site": {
+   "title": "شاخص هوای تهران را با عدد محله اشتباه نگیر",
+   "body": "یک عدد برای کل تهران، شرایط تک‌تک خیابان‌ها را نشان نمی‌دهد. اگر می‌خواهی دادهٔ آنلاین را مقایسه کنی، در درگاه شرکت کنترل کیفیت هوا علاوه بر شاخص کلی، نام ایستگاه و زمان ثبت را ببین. ایستگاه نزدیک‌تر معمولاً برای بررسی محلی نقطهٔ شروع بهتری است، ولی لزوماً شرایط دقیق خیابان تو را اندازه نمی‌گیرد.\n\nاعداد را فقط با بازهٔ یکسان مقایسه کن: یک عدد برخط و شاخص ۲۴ ساعته پاسخ یک سؤال نیستند. اگر برای ایستگاهی داده‌ای ثبت نشده، جای خالی را به معنی هوای پاک نگیر. عکس بالای مطلب آرشیوی است و وضعیت امروز را نشان نمی‌دهد.\n\nعکس آرشیوی تهران، ۲۰۲۵: <a href=\"https://commons.wikimedia.org/wiki/File:Tehran_Clean_Air_21_%282025_-_Tehran_Picture_Agency%29.jpg\">شایان مهرابی، آرش نجاری و محسن ابوالقاسم / آژانس عکس تهران</a>، <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
+  }
+ },
+ {
+  "at": "2026-12-11T05:27:00Z",
+  "cat": "free",
+  "source": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_ThinkPad_USB_TrackPoint_keyboard.jpg",
+  "caption": "",
+  "posted": true,
+  "site_only": true,
+  "site": {
+   "title": "Win + Z؛ به‌جای جابه‌جایی پنجره‌ها، برایشان جا تعیین کن",
+   "body": "برای اینکه هم‌زمان متن و منبعش را ببینی، پنجرهٔ متن را فعال کن و در ویندوز ۱۱ کلید Windows و Z را بزن. از چیدمان‌ها یکی را انتخاب کن، پنجره را در بخش مناسب بگذار و برای بخش دیگر، مرورگر یا فایل مرجع را انتخاب کن.\n\nبرای وارد کردن عددها یک چیدمان نصف‌به‌نصف معمولاً کفایت می‌کند. اگر گزارش یا PDF فضای بیشتری می‌خواهد، طرح نامتقارن را امتحان کن. تعداد طرح‌هایی که می‌بینی به اندازهٔ صفحه و پنجره بستگی دارد. اگر فقط چپ و راست می‌خواهی، Windows + فلش چپ یا راست راه مستقیم‌تری است.\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_USB_TrackPoint_keyboard.jpg\">Takeshi Kuboki</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>."
+  }
+ },
+ {
+  "at": "2026-12-11T05:28:00Z",
+  "cat": "free",
+  "source": "https://www.usb.org/cable_connector",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/90/P059724-370222.jpg",
+  "caption": "",
+  "posted": true,
+  "site_only": true,
+  "site": {
+   "title": "روی کابل USB-C فقط وات را نبین؛ سرعت داده سؤال جداگانه‌ای است",
+   "body": "کابلی که با آن گوشی را شارژ می‌کنی ممکن است برای انتقال یک آرشیو بزرگ انتخاب خوبی نباشد. پشتیبانی از توان شارژ و نرخ انتقال داده دو مشخصهٔ جداگانه‌اند. برای خرید یا عیب‌یابی، مشخصات کابل را جدا از درگاه کامپیوتر و حافظهٔ خارجی بخوان؛ کابل سریع‌تر نمی‌تواند درگاه یا حافظهٔ کندتر را سریع کند.\n\nروی بسته یا صفحهٔ سازنده دنبال نرخ داده با واحد Gbps بگرد و برای شارژ هم عدد وات را جدا بخوان. اگر سرعت مطمئن نیست، به‌جای اعتماد به شکل فیش، یک فایل بزرگ و غیرحساس را با دو کابل روی همان دستگاه و همان درگاه مقایسه کن.\n\nعکس کابل USB‑C: <a href=\"https://commons.wikimedia.org/wiki/File:P059724-370222.jpg\">Łukasz Kobus / European Commission</a>، <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
+  }
+ },
+ {
+  "at": "2026-12-11T05:29:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-us/102658",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Back_of_iPhone_8_and_iPhone_14_Pro_%2852818642919%29.jpg",
+  "caption": "",
+  "posted": true,
+  "site_only": true,
+  "site": {
+   "title": "در آیفون کارکرده، «قطعهٔ اصلی» با «بدون تعمیر» یکی نیست",
+   "body": "پیش از خرید آیفون کارکرده، در مدل و نسخهٔ سازگار به Settings → General → About برو و بخش Parts and Service History را بررسی کن. اگر کنار قطعه Genuine می‌بینی، یعنی در تعمیر از قطعه و فرایند اصلی اپل استفاده شده؛ نه اینکه هیچ قطعه‌ای عوض نشده است. Unknown هم همیشه مترادف تقلبی نیست: ممکن است قطعه درست کار نکند یا پس از تعمیر تأیید نشده باشد.\n\nقطعاتی که در این بخش دیده می‌شوند به مدل دستگاه بستگی دارند و اپل فقط آخرین سرویس هر قطعه را نشان می‌دهد. نبودن بخش را تضمین سلامت ندان. دوربین، تاچ و امکاناتی را که واقعاً برایت مهم‌اند روی خود دستگاه تست کن.\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Back_of_iPhone_8_and_iPhone_14_Pro_%2852818642919%29.jpg\">Alan Levine</a>، <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>."
+  }
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -938,70 +958,5 @@
   "posted": false,
   "silent": true,
   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/QR_Code_use.jpg"
- },
- {
-  "at": "2026-12-11T05:25:00Z",
-  "cat": "free",
-  "source": "https://metto.ir/map?lang=fa",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Tehran%2C_Subway_station.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "نقشهٔ آنلاین متروی تهران؛ قبل از حرکت ایستگاه تعویض خط را پیدا کن",
-   "body": "وقتی دو خط مترو روی نقشه از کنار هم رد می‌شوند، الزاماً ایستگاه مشترک ندارند. برای سفری که باید وسط راه خط عوض کنی، اول در نقشهٔ آنلاین ایستگاه مبدأ و مقصد را پیدا کن. شماره و رنگ هر دو خط را یادداشت کن و محل تعویض خط را روی نقشه بررسی کن.\n\nاگر مقصدت یک انشعاب است، نام ایستگاه انتهایی جهت حرکت را با تابلوی سکو مقایسه کن. برای مسیرهای جدید یا تغییر ساعت، اطلاعیهٔ بهره‌بردار و تابلوهای ایستگاه را ملاک بگیر؛ نقشهٔ آنلاین به‌خودی‌خود گزارش زندهٔ اختلال نیست.\n\nعکس آرشیوی ایستگاه حسین‌آباد: <a href=\"https://commons.wikimedia.org/wiki/File:Tehran%2C_Subway_station.jpg\">Mehrraz</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:26:00Z",
-  "cat": "free",
-  "source": "https://air.tehran.ir/",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tehran_Clean_Air_21_%282025_-_Tehran_Picture_Agency%29.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "شاخص هوای تهران را با عدد محله اشتباه نگیر",
-   "body": "یک عدد برای کل تهران، شرایط تک‌تک خیابان‌ها را نشان نمی‌دهد. اگر می‌خواهی دادهٔ آنلاین را مقایسه کنی، در درگاه شرکت کنترل کیفیت هوا علاوه بر شاخص کلی، نام ایستگاه و زمان ثبت را ببین. ایستگاه نزدیک‌تر معمولاً برای بررسی محلی نقطهٔ شروع بهتری است، ولی لزوماً شرایط دقیق خیابان تو را اندازه نمی‌گیرد.\n\nاعداد را فقط با بازهٔ یکسان مقایسه کن: یک عدد برخط و شاخص ۲۴ ساعته پاسخ یک سؤال نیستند. اگر برای ایستگاهی داده‌ای ثبت نشده، جای خالی را به معنی هوای پاک نگیر. عکس بالای مطلب آرشیوی است و وضعیت امروز را نشان نمی‌دهد.\n\nعکس آرشیوی تهران، ۲۰۲۵: <a href=\"https://commons.wikimedia.org/wiki/File:Tehran_Clean_Air_21_%282025_-_Tehran_Picture_Agency%29.jpg\">شایان مهرابی، آرش نجاری و محسن ابوالقاسم / آژانس عکس تهران</a>، <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:27:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_ThinkPad_USB_TrackPoint_keyboard.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "Win + Z؛ به‌جای جابه‌جایی پنجره‌ها، برایشان جا تعیین کن",
-   "body": "برای اینکه هم‌زمان متن و منبعش را ببینی، پنجرهٔ متن را فعال کن و در ویندوز ۱۱ کلید Windows و Z را بزن. از چیدمان‌ها یکی را انتخاب کن، پنجره را در بخش مناسب بگذار و برای بخش دیگر، مرورگر یا فایل مرجع را انتخاب کن.\n\nبرای وارد کردن عددها یک چیدمان نصف‌به‌نصف معمولاً کفایت می‌کند. اگر گزارش یا PDF فضای بیشتری می‌خواهد، طرح نامتقارن را امتحان کن. تعداد طرح‌هایی که می‌بینی به اندازهٔ صفحه و پنجره بستگی دارد. اگر فقط چپ و راست می‌خواهی، Windows + فلش چپ یا راست راه مستقیم‌تری است.\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_USB_TrackPoint_keyboard.jpg\">Takeshi Kuboki</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:28:00Z",
-  "cat": "free",
-  "source": "https://www.usb.org/cable_connector",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/90/P059724-370222.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "روی کابل USB-C فقط وات را نبین؛ سرعت داده سؤال جداگانه‌ای است",
-   "body": "کابلی که با آن گوشی را شارژ می‌کنی ممکن است برای انتقال یک آرشیو بزرگ انتخاب خوبی نباشد. پشتیبانی از توان شارژ و نرخ انتقال داده دو مشخصهٔ جداگانه‌اند. برای خرید یا عیب‌یابی، مشخصات کابل را جدا از درگاه کامپیوتر و حافظهٔ خارجی بخوان؛ کابل سریع‌تر نمی‌تواند درگاه یا حافظهٔ کندتر را سریع کند.\n\nروی بسته یا صفحهٔ سازنده دنبال نرخ داده با واحد Gbps بگرد و برای شارژ هم عدد وات را جدا بخوان. اگر سرعت مطمئن نیست، به‌جای اعتماد به شکل فیش، یک فایل بزرگ و غیرحساس را با دو کابل روی همان دستگاه و همان درگاه مقایسه کن.\n\nعکس کابل USB‑C: <a href=\"https://commons.wikimedia.org/wiki/File:P059724-370222.jpg\">Łukasz Kobus / European Commission</a>، <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:29:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-us/102658",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Back_of_iPhone_8_and_iPhone_14_Pro_%2852818642919%29.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "در آیفون کارکرده، «قطعهٔ اصلی» با «بدون تعمیر» یکی نیست",
-   "body": "پیش از خرید آیفون کارکرده، در مدل و نسخهٔ سازگار به Settings → General → About برو و بخش Parts and Service History را بررسی کن. اگر کنار قطعه Genuine می‌بینی، یعنی در تعمیر از قطعه و فرایند اصلی اپل استفاده شده؛ نه اینکه هیچ قطعه‌ای عوض نشده است. Unknown هم همیشه مترادف تقلبی نیست: ممکن است قطعه درست کار نکند یا پس از تعمیر تأیید نشده باشد.\n\nقطعاتی که در این بخش دیده می‌شوند به مدل دستگاه بستگی دارند و اپل فقط آخرین سرویس هر قطعه را نشان می‌دهد. نبودن بخش را تضمین سلامت ندان. دوربین، تاچ و امکاناتی را که واقعاً برایت مهم‌اند روی خود دستگاه تست کن.\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Back_of_iPhone_8_and_iPhone_14_Pro_%2852818642919%29.jpg\">Alan Levine</a>، <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>."
-  }
  }
 ]
