@@ -241,15 +241,6 @@
   }
  },
  {
-  "at": "2026-12-09T13:00:00Z",
-  "cat": "free",
-  "source": "https://explore.microsoft.com/en-us/edge/features/vertical-tabs?form=MT0160",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>وقتی اسم تب‌ها جا نمی‌شه، ردیف تب رو عمودی کن</b>\n\nدر Edge گزینهٔ Vertical tabs را از منوی تب‌ها فعال کن. عنوان تب‌ها در ستون کناری خواناتر می‌شود؛ اگه صفحه‌ات کوچک است، ستون را جمع کن تا عرض بیشتری برای محتوا بماند.\n\n<a href=\"https://explore.microsoft.com/en-us/edge/features/vertical-tabs?form=MT0160\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-09T13:40:00Z",
   "cat": "mobile",
   "source": "https://support.google.com/android/answer/15146908?hl=en-en",
@@ -743,6 +734,15 @@
   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Geminid_meteor_shower.jpg"
  },
  {
+  "at": "2026-12-11T15:40:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-gb/111772",
+  "caption": "<b>با دو ضربه به پشت آیفون یه کار تکراری رو انجام بده</b>\n\nدر آیفون سازگار از Settings ← Accessibility ← Touch ← Back Tap، برای Double Tap یا Triple Tap یه عمل مثل Screenshot انتخاب کن. روی قاب فعلی‌ات امتحان کن؛ اگر ناخواسته اجرا می‌شه، سه‌ضربه رو امتحان کن.\n\n<a href=\"https://support.apple.com/en-gb/111772\">منبع و راهنما</a>\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_14_Blue.jpg\">メイド理世</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.",
+  "posted": true,
+  "silent": true,
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Back_view_of_iPhone_14_Blue.jpg"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -859,15 +859,6 @@
   "posted": false,
   "silent": true,
   "hold": true
- },
- {
-  "at": "2026-12-11T15:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-gb/111772",
-  "caption": "<b>با دو ضربه به پشت آیفون یه کار تکراری رو انجام بده</b>\n\nدر آیفون سازگار از Settings ← Accessibility ← Touch ← Back Tap، برای Double Tap یا Triple Tap یه عمل مثل Screenshot انتخاب کن. روی قاب فعلی‌ات امتحان کن؛ اگر ناخواسته اجرا می‌شه، سه‌ضربه رو امتحان کن.\n\n<a href=\"https://support.apple.com/en-gb/111772\">منبع و راهنما</a>\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_14_Blue.jpg\">メイド理世</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.",
-  "posted": false,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Back_view_of_iPhone_14_Blue.jpg"
  },
  {
   "at": "2026-12-11T16:20:00Z",
