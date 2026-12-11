@@ -241,15 +241,6 @@
   }
  },
  {
-  "at": "2026-12-09T11:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/109346",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>برای صدای بارون لازم نیست یه اپ جدید نصب کنی</b>\n\nروی آیفون Settings → Accessibility → Audio &amp; Visual → Background Sounds را ببین. صدای محیط را از خود سیستم پخش کن و ولومش را تنظیم کن؛ اگر گزینه در نسخهٔ تو فرق دارد، نام Background Sounds را در تنظیمات جست‌وجو کن.\n\n<a href=\"https://support.apple.com/en-ie/109346\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-09T11:40:00Z",
   "cat": "free",
   "source": "https://support.google.com/websearch/answer/2466433?co=GENIE.PlatformDesktop&hl=en",
@@ -743,6 +734,15 @@
   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Steam_machine_front.jpg"
  },
  {
+  "at": "2026-12-11T12:20:00Z",
+  "cat": "news",
+  "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "caption": "<b>اولین عکس‌های تلسکوپ رومن چه فرقی دارن؟</b>\n\nناسا ۷ دسامبر هفت تصویر از تلسکوپ رومن منتشر کرد. یکی از آن‌ها نمای سحابی جبار است که از کنار هم گذاشتن هشت میدان دید ساخته شده. عکسِ این پست از مراسم رونماییه: نیکی فاکس دارد تصویر دیگری از مجموعه، یعنی ابر ماژلانی بزرگ، را معرفی می‌کند.\n\n<a href=\"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-030).jpg\">عکس مراسم: NASA Ames / Brandon Torres Navarrete</a>",
+  "posted": true,
+  "silent": true,
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg/1280px-NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -841,15 +841,6 @@
   "posted": false,
   "silent": true,
   "hold": true
- },
- {
-  "at": "2026-12-11T12:20:00Z",
-  "cat": "news",
-  "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-  "caption": "<b>اولین عکس‌های تلسکوپ رومن چه فرقی دارن؟</b>\n\nناسا ۷ دسامبر هفت تصویر از تلسکوپ رومن منتشر کرد. یکی از آن‌ها نمای سحابی جبار است که از کنار هم گذاشتن هشت میدان دید ساخته شده. عکسِ این پست از مراسم رونماییه: نیکی فاکس دارد تصویر دیگری از مجموعه، یعنی ابر ماژلانی بزرگ، را معرفی می‌کند.\n\n<a href=\"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-030).jpg\">عکس مراسم: NASA Ames / Brandon Torres Navarrete</a>",
-  "posted": false,
-  "silent": true,
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg/1280px-NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg"
  },
  {
   "at": "2026-12-11T13:00:00Z",
