@@ -2,7 +2,7 @@
 
 Runs in GitHub Actions. Needs the TELEGRAM_BOT_TOKEN secret.
 Each queue item: {"at": "2026-11-02T08:30:00Z", "photo": "<url or empty>", "caption": "<HTML>", "source": "<url>", "posted": false}
-Optional: "photos" (list of 2-10 image URLs = album), "poll" ({"question", "options"}), "silent" (no notification sound), "video" (direct mp4 URL, posted with sendVideo) and "link" (text post shows its preview, e.g. YouTube).
+Optional media: "photos" (2-10 image URLs), "video" (direct MP4), or "video_src" (source video for upload). "silent" suppresses notifications. Without native photo or video, no channel post is sent.
 """
 import json, os, re, subprocess, sys, time, uuid, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
@@ -17,7 +17,12 @@ BUTTONS = {"inline_keyboard": [[
 ]]}
 
 
+MEDIA_SEND_METHODS = frozenset({"sendPhoto", "sendVideo", "sendMediaGroup"})
+
+
 def call(method, payload):
+    if method.startswith("send") and method not in MEDIA_SEND_METHODS:
+        return {"ok": False, "description": "Blocked: native photo or video required"}
     if method.startswith("send"):
         if method != "sendMediaGroup":  # albums can't carry buttons
             payload = {**payload, "reply_markup": BUTTONS}
@@ -74,13 +79,6 @@ WAIT_LIMIT = 30  # seconds; the daemon loop checks every 20s, then waits for the
 def send(item):
     global SILENT
     SILENT = bool(item.get("silent"))
-    if item.get("poll"):  # {"question", "options", optional "correct" (index) + "explanation" = quiz}
-        pl = item["poll"]
-        payload = {"chat_id": CHAT, "question": pl["question"][:300],
-                   "options": [{"text": o[:100]} for o in pl["options"][:10]], "is_anonymous": True}
-        if "correct" in pl:
-            payload.update(type="quiz", correct_option_id=pl["correct"], explanation=pl.get("explanation", "")[:200])
-        return call("sendPoll", payload)
     if item.get("video_src"):
         path = VIDEO_CACHE.get(item["at"]) or prepare_video(item)
         if path:
@@ -105,10 +103,8 @@ def send(item):
         r = call("sendPhoto", {"chat_id": CHAT, "photo": item["photo"], "caption": item["caption"], "parse_mode": "HTML"})
         if r.get("ok"):
             return r
-        print("sendPhoto failed, sending text only:", r.get("description"))
-    # a text post with a "link" (e.g. a YouTube video) shows that link's preview
-    return call("sendMessage", {"chat_id": CHAT, "text": item["caption"], "parse_mode": "HTML",
-                                "disable_web_page_preview": not item.get("link")})
+        print("sendPhoto failed:", r.get("description"))
+    return {"ok": False, "description": "Not sent: no native photo or video was accepted"}
 
 
 def one_pass():
