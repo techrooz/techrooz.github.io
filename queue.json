@@ -241,15 +241,6 @@
   }
  },
  {
-  "at": "2026-12-09T09:40:00Z",
-  "cat": "mobile",
-  "source": "https://developer.apple.com/news/releases/release-20261207g/",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "📱 <b>اپل iOS 27.3 RC رو فهرست کرده؛ RC یعنی چی؟</b>\n\nاپل ۷ دسامبر بیلد 24C65 را با عنوان Release Candidate برای توسعه‌دهندگان فهرست کرد. RC یعنی نامزد نسخهٔ نهایی، نه اعلام انتشار عمومی. اگر عجله‌ای نداری، از همان Software Update دستگاه منتظر نسخهٔ عمومی بمان.\n\n<a href=\"https://developer.apple.com/news/releases/release-20261207g/\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-09T10:20:00Z",
   "cat": "free",
   "source": "https://support.google.com/docs/answer/6325535?hl=en",
@@ -743,6 +734,15 @@
   "video_src": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26825/animations/PIA26825.mp4"
  },
  {
+  "at": "2026-12-11T08:20:00Z",
+  "cat": "mobile",
+  "source": "https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen",
+  "caption": "<b>SSD مغناطیسی سامسونگ؛ عدد ۴۰۰۰ دقیقاً برای چیه؟</b>\n\nسامسونگ P7 Wanderer رو برای کار با گوشی و تولید محتوا معرفی کرده. ۴۰۰۰ مگابایت‌برثانیه سقف سرعت <b>خواندن ترتیبی</b> در شرایط سازنده و با USB4 سازگاره، نه سرعت قطعی ضبط روی هر گوشی. قبل از خرید، اول پشتیبانی گوشی از ضبط روی حافظهٔ خارجی و بعد سرعت درگاه و کابل رو چک کن.\n\n<a href=\"https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen\">منبع اصلی</a>\n\nعکس آرشیوی مدل T5؛ نه P7: <a href=\"https://commons.wikimedia.org/wiki/File:Samsung_T5_Portable_External_SSD_%28Solid_State_Drive%29_%2843544308485%29.jpg\">Tony Webster</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>.",
+  "posted": true,
+  "silent": true,
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Samsung_T5_Portable_External_SSD_%28Solid_State_Drive%29_%2843544308485%29.jpg"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -805,15 +805,6 @@
   "posted": false,
   "silent": true,
   "hold": true
- },
- {
-  "at": "2026-12-11T08:20:00Z",
-  "cat": "mobile",
-  "source": "https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen",
-  "caption": "<b>SSD مغناطیسی سامسونگ؛ عدد ۴۰۰۰ دقیقاً برای چیه؟</b>\n\nسامسونگ P7 Wanderer رو برای کار با گوشی و تولید محتوا معرفی کرده. ۴۰۰۰ مگابایت‌برثانیه سقف سرعت <b>خواندن ترتیبی</b> در شرایط سازنده و با USB4 سازگاره، نه سرعت قطعی ضبط روی هر گوشی. قبل از خرید، اول پشتیبانی گوشی از ضبط روی حافظهٔ خارجی و بعد سرعت درگاه و کابل رو چک کن.\n\n<a href=\"https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen\">منبع اصلی</a>\n\nعکس آرشیوی مدل T5؛ نه P7: <a href=\"https://commons.wikimedia.org/wiki/File:Samsung_T5_Portable_External_SSD_%28Solid_State_Drive%29_%2843544308485%29.jpg\">Tony Webster</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>.",
-  "posted": false,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Samsung_T5_Portable_External_SSD_%28Solid_State_Drive%29_%2843544308485%29.jpg"
  },
  {
   "at": "2026-12-11T09:00:00Z",
