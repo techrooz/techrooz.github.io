@@ -241,15 +241,6 @@
   }
  },
  {
-  "at": "2026-12-09T13:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/android/answer/15146908?hl=en-en",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>قفل ضدسرقت اندروید رو قبل از گم‌شدن گوشی پیدا کن</b>\n\nدر گوشی سازگار در تنظیمات عبارت Theft protection را جست‌وجو کن. Theft Detection Lock برای بعضی الگوهای سرقت صفحه را قفل می‌کند؛ تضمین تشخیص همهٔ موقعیت‌ها نیست. اول ببین کدام قابلیت‌ها واقعاً روی گوشی‌ات فعال‌اند.\n\n<a href=\"https://support.google.com/android/answer/15146908?hl=en-en\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-09T13:52:00Z",
   "cat": "news",
   "source": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
@@ -743,6 +734,15 @@
   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Back_view_of_iPhone_14_Blue.jpg"
  },
  {
+  "at": "2026-12-11T17:40:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/chrome/answer/10051760?co=GENIE.Platform%3DDesktop&hl=en",
+  "caption": "<b>لینک بلند رو از نمایشگر کامپیوتر مستقیم به گوشی ببر</b>\n\nدر کروم دسکتاپ برای صفحهٔ باز، گزینهٔ Create QR code رو از منوی Cast, save, and share انتخاب کن. گوشی با دوربین کد رو می‌خونه. برای صفحهٔ خصوصی، مجوز ورود همچنان لازمه.\n\n<a href=\"https://support.google.com/chrome/answer/10051760?co=GENIE.Platform%3DDesktop&amp;hl=en\">منبع و راهنما</a>\n\nعکس نمونهٔ اسکن QR: <a href=\"https://commons.wikimedia.org/wiki/File:QR_Code_use.jpg\">Frank Edens</a>، <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>.",
+  "posted": true,
+  "silent": true,
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/QR_Code_use.jpg"
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -877,14 +877,5 @@
   "posted": false,
   "silent": true,
   "hold": true
- },
- {
-  "at": "2026-12-11T17:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/chrome/answer/10051760?co=GENIE.Platform%3DDesktop&hl=en",
-  "caption": "<b>لینک بلند رو از نمایشگر کامپیوتر مستقیم به گوشی ببر</b>\n\nدر کروم دسکتاپ برای صفحهٔ باز، گزینهٔ Create QR code رو از منوی Cast, save, and share انتخاب کن. گوشی با دوربین کد رو می‌خونه. برای صفحهٔ خصوصی، مجوز ورود همچنان لازمه.\n\n<a href=\"https://support.google.com/chrome/answer/10051760?co=GENIE.Platform%3DDesktop&amp;hl=en\">منبع و راهنما</a>\n\nعکس نمونهٔ اسکن QR: <a href=\"https://commons.wikimedia.org/wiki/File:QR_Code_use.jpg\">Frank Edens</a>، <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>.",
-  "posted": false,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/QR_Code_use.jpg"
  }
 ]
