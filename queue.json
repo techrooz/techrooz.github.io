@@ -1,881 +1,933 @@
 [
- {
-  "at": "2026-11-15T08:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🖼 <b>۵ پرامپت برای عکس پروفایل که شبیه عکاسی استودیویه</b>\n\nهر کدوم رو لمس کن تا کپی بشه، جاهای داخل [ ] رو با مشخصات خودت عوض کن 👇\n\n1️⃣ <b>استودیویی تمیز</b>\n<code>Professional studio headshot of [a man/a woman, age, hair], soft key light, neutral light-gray background, shallow depth of field, natural skin texture, sharp eyes, slight smile, photorealistic, 85mm lens</code>\n\n2️⃣ <b>نور غروب بیرون</b>\n<code>Outdoor portrait of [subject] at golden hour, warm backlight with soft rim light on hair, blurred city street background, natural skin texture, candid half-smile, photorealistic, 50mm lens</code>\n\n3️⃣ <b>محیط کار مدرن</b>\n<code>[Subject] sitting at a modern office desk, large window on the side giving soft daylight, laptop in front, relaxed confident posture, shallow depth of field, clean cinematic look, hands out of frame</code>\n\n4️⃣ <b>سیاه‌وسفید مجله‌ای</b>\n<code>Black and white editorial portrait of [subject], dramatic side lighting, deep shadows, film grain, high contrast, plain dark background, serious calm expression</code>\n\n5️⃣ <b>آواتار تصویرسازی</b>\n<code>Flat vector avatar of [subject description], simple shapes, limited palette of navy, cyan and violet, clean outline, centered on a plain background, square format, no text</code>\n\n💡 <b>۳ نکته‌ی کوچیک:</b>\n▪️ «natural skin texture» باعث می‌شه پوست پلاستیکی نشه\n▪️ دست‌ها معمولاً خراب درمیان؛ «hands out of frame» بنویس\n▪️ اگه ابزارت عکس ورودی قبول می‌کنه، می‌تونی عکس خودت رو بدی؛ فقط از عکس خودت یا کسی که اجازه داده استفاده کن\n\n🛠 ابزار: Microsoft Copilot (نسخه‌ی رایگان داره؛ دسترسی بسته به منطقه و زمان فرق می‌کنه). اگه روی اینترنت تو باز نشد، ممکنه نیاز به فیلترشکن داشته باشه. این پرامپت‌ها روی بقیه‌ی ابزارهای ساخت تصویر هم جواب می‌دن.\n\n💬 کدوم‌شون بهتر درومد؟ بنویس تا هفته‌ی بعد از همون سبک بذارم.\n📌 برای دوستی که دنبال عکس پروفایل خوبه بفرست 👀\n\n#پرامپت #هوش_مصنوعی #عکس_پروفایل\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "پنج پرامپت برای ساخت عکس پروفایل",
-   "body": "برای ساخت عکس پروفایل با هوش مصنوعی، پرامپت‌های زیر را می‌توان بدون تغییر در بیشتر ابزارهای تصویرساز استفاده کرد. بخش‌های داخل [ ] را با مشخصات خودتان جایگزین کنید.\n\n<b>1. استودیویی تمیز</b>\n<code>Professional studio headshot of [a man/a woman, age, hair], soft key light, neutral light-gray background, shallow depth of field, natural skin texture, sharp eyes, slight smile, photorealistic, 85mm lens</code>\n\n<b>2. نور غروب بیرون</b>\n<code>Outdoor portrait of [subject] at golden hour, warm backlight with soft rim light on hair, blurred city street background, natural skin texture, candid half-smile, photorealistic, 50mm lens</code>\n\n<b>3. محیط کار مدرن</b>\n<code>[Subject] sitting at a modern office desk, large window on the side giving soft daylight, laptop in front, relaxed confident posture, shallow depth of field, clean cinematic look, hands out of frame</code>\n\n<b>4. سیاه‌وسفید مجله‌ای</b>\n<code>Black and white editorial portrait of [subject], dramatic side lighting, deep shadows, film grain, high contrast, plain dark background, serious calm expression</code>\n\n<b>5. آواتار تصویرسازی</b>\n<code>Flat vector avatar of [subject description], simple shapes, limited palette of navy, cyan and violet, clean outline, centered on a plain background, square format, no text</code>\n\n<b>نکته‌ها:</b> عبارت natural skin texture از پلاستیکی‌شدن پوست جلوگیری می‌کند، و برای پرهیز از خطای دست‌ها بنویسید hands out of frame. ابزار پیشنهادی Microsoft Copilot است؛ اگر در شبکه‌ی شما باز نشد، ممکن است نیاز به فیلترشکن باشد."
+  {
+    "at": "2026-11-15T08:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "",
+    "caption": "🖼 <b>۵ پرامپت برای عکس پروفایل که شبیه عکاسی استودیویه</b>\n\nهر کدوم رو لمس کن تا کپی بشه، جاهای داخل [ ] رو با مشخصات خودت عوض کن 👇\n\n1️⃣ <b>استودیویی تمیز</b>\n<code>Professional studio headshot of [a man/a woman, age, hair], soft key light, neutral light-gray background, shallow depth of field, natural skin texture, sharp eyes, slight smile, photorealistic, 85mm lens</code>\n\n2️⃣ <b>نور غروب بیرون</b>\n<code>Outdoor portrait of [subject] at golden hour, warm backlight with soft rim light on hair, blurred city street background, natural skin texture, candid half-smile, photorealistic, 50mm lens</code>\n\n3️⃣ <b>محیط کار مدرن</b>\n<code>[Subject] sitting at a modern office desk, large window on the side giving soft daylight, laptop in front, relaxed confident posture, shallow depth of field, clean cinematic look, hands out of frame</code>\n\n4️⃣ <b>سیاه‌وسفید مجله‌ای</b>\n<code>Black and white editorial portrait of [subject], dramatic side lighting, deep shadows, film grain, high contrast, plain dark background, serious calm expression</code>\n\n5️⃣ <b>آواتار تصویرسازی</b>\n<code>Flat vector avatar of [subject description], simple shapes, limited palette of navy, cyan and violet, clean outline, centered on a plain background, square format, no text</code>\n\n💡 <b>۳ نکته‌ی کوچیک:</b>\n▪️ «natural skin texture» باعث می‌شه پوست پلاستیکی نشه\n▪️ دست‌ها معمولاً خراب درمیان؛ «hands out of frame» بنویس\n▪️ اگه ابزارت عکس ورودی قبول می‌کنه، می‌تونی عکس خودت رو بدی؛ فقط از عکس خودت یا کسی که اجازه داده استفاده کن\n\n🛠 ابزار: Microsoft Copilot (نسخه‌ی رایگان داره؛ دسترسی بسته به منطقه و زمان فرق می‌کنه). اگه روی اینترنت تو باز نشد، ممکنه نیاز به فیلترشکن داشته باشه. این پرامپت‌ها روی بقیه‌ی ابزارهای ساخت تصویر هم جواب می‌دن.\n\n💬 کدوم‌شون بهتر درومد؟ بنویس تا هفته‌ی بعد از همون سبک بذارم.\n📌 برای دوستی که دنبال عکس پروفایل خوبه بفرست 👀\n\n#پرامپت #هوش_مصنوعی #عکس_پروفایل\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "پنج پرامپت برای ساخت عکس پروفایل",
+      "body": "برای ساخت عکس پروفایل با هوش مصنوعی، پرامپت‌های زیر را می‌توان بدون تغییر در بیشتر ابزارهای تصویرساز استفاده کرد. بخش‌های داخل [ ] را با مشخصات خودتان جایگزین کنید.\n\n<b>1. استودیویی تمیز</b>\n<code>Professional studio headshot of [a man/a woman, age, hair], soft key light, neutral light-gray background, shallow depth of field, natural skin texture, sharp eyes, slight smile, photorealistic, 85mm lens</code>\n\n<b>2. نور غروب بیرون</b>\n<code>Outdoor portrait of [subject] at golden hour, warm backlight with soft rim light on hair, blurred city street background, natural skin texture, candid half-smile, photorealistic, 50mm lens</code>\n\n<b>3. محیط کار مدرن</b>\n<code>[Subject] sitting at a modern office desk, large window on the side giving soft daylight, laptop in front, relaxed confident posture, shallow depth of field, clean cinematic look, hands out of frame</code>\n\n<b>4. سیاه‌وسفید مجله‌ای</b>\n<code>Black and white editorial portrait of [subject], dramatic side lighting, deep shadows, film grain, high contrast, plain dark background, serious calm expression</code>\n\n<b>5. آواتار تصویرسازی</b>\n<code>Flat vector avatar of [subject description], simple shapes, limited palette of navy, cyan and violet, clean outline, centered on a plain background, square format, no text</code>\n\n<b>نکته‌ها:</b> عبارت natural skin texture از پلاستیکی‌شدن پوست جلوگیری می‌کند، و برای پرهیز از خطای دست‌ها بنویسید hands out of frame. ابزار پیشنهادی Microsoft Copilot است؛ اگر در شبکه‌ی شما باز نشد، ممکن است نیاز به فیلترشکن باشد."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-11-16T08:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎓 <b>آموزش ساخت عکس با هوش مصنوعی | قسمت 1 از ۴: نصب و اولین عکس</b>\n\nقدم‌به‌قدم 👇\n\n1️⃣ <b>ابزار رو باز کن:</b> اپ یا سایت Microsoft Copilot رو باز کن و گزینه‌ی ساخت تصویر رو بزن (بسته به نسخه‌ی اپ ممکنه فقط بنویسی «یه عکس بساز»).\n2️⃣ <b>این پرامپت رو بنویس:</b>\n<code>A steaming cup of tea on a wooden table next to a rainy window, soft warm light, photorealistic</code>\n3️⃣ <b>نتیجه رو ببین:</b> معمولاً چند تا نسخه می‌ده. بهترین رو ذخیره کن.\n4️⃣ <b>یه چیز عوضش کن:</b> مثلاً «rainy» رو بذار «snowy» و دوباره بساز. همین‌طوری می‌فهمی هر کلمه چه تأثیری داره.\n\n🧠 قاعده‌ی اول: هر بار فقط یه چیز رو عوض کن تا بفهمی چی اثر داشت.\n\nاگه اپ یا سایت روی اینترنتت باز نشد، ممکنه نیاز به فیلترشکن داشته باشه.\n\n➡️ قدم‌های بعدی: فرمول ۵ تکه‌ی پرامپت 👇 (قسمت ۲، فردا ۱۲:۰۰)\n\n💬 سؤالی داشتی همین‌جا بپرس.\n\n#آموزش #پرامپت #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "ساخت تصویر با هوش مصنوعی (قسمت 1 از ۴): نصب و اولین عکس",
-   "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\n1️⃣ <b>ابزار رو باز کن:</b> اپ یا سایت Microsoft Copilot رو باز کن و گزینه‌ی ساخت تصویر رو بزن (بسته به نسخه‌ی اپ ممکنه فقط بنویسی «یه عکس بساز»).\n2️⃣ <b>این پرامپت رو بنویس:</b>\n<code>A steaming cup of tea on a wooden table next to a rainy window, soft warm light, photorealistic</code>\n3️⃣ <b>نتیجه رو ببین:</b> معمولاً چند تا نسخه می‌ده. بهترین رو ذخیره کن.\n4️⃣ <b>یه چیز عوضش کن:</b> مثلاً «rainy» رو بذار «snowy» و دوباره بساز. همین‌طوری می‌فهمی هر کلمه چه تأثیری داره.\n\n🧠 قاعده‌ی اول: هر بار فقط یه چیز رو عوض کن تا بفهمی چی اثر داشت.\n\nاگه اپ یا سایت روی اینترنتت باز نشد، ممکنه نیاز به فیلترشکن داشته باشه."
+  {
+    "at": "2026-11-16T08:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "",
+    "caption": "🎓 <b>آموزش ساخت عکس با هوش مصنوعی | قسمت 1 از ۴: نصب و اولین عکس</b>\n\nقدم‌به‌قدم 👇\n\n1️⃣ <b>ابزار رو باز کن:</b> اپ یا سایت Microsoft Copilot رو باز کن و گزینه‌ی ساخت تصویر رو بزن (بسته به نسخه‌ی اپ ممکنه فقط بنویسی «یه عکس بساز»).\n2️⃣ <b>این پرامپت رو بنویس:</b>\n<code>A steaming cup of tea on a wooden table next to a rainy window, soft warm light, photorealistic</code>\n3️⃣ <b>نتیجه رو ببین:</b> معمولاً چند تا نسخه می‌ده. بهترین رو ذخیره کن.\n4️⃣ <b>یه چیز عوضش کن:</b> مثلاً «rainy» رو بذار «snowy» و دوباره بساز. همین‌طوری می‌فهمی هر کلمه چه تأثیری داره.\n\n🧠 قاعده‌ی اول: هر بار فقط یه چیز رو عوض کن تا بفهمی چی اثر داشت.\n\nاگه اپ یا سایت روی اینترنتت باز نشد، ممکنه نیاز به فیلترشکن داشته باشه.\n\n➡️ قدم‌های بعدی: فرمول ۵ تکه‌ی پرامپت 👇 (قسمت ۲، فردا ۱۲:۰۰)\n\n💬 سؤالی داشتی همین‌جا بپرس.\n\n#آموزش #پرامپت #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "ساخت تصویر با هوش مصنوعی (قسمت 1 از ۴): نصب و اولین عکس",
+      "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\n1️⃣ <b>ابزار رو باز کن:</b> اپ یا سایت Microsoft Copilot رو باز کن و گزینه‌ی ساخت تصویر رو بزن (بسته به نسخه‌ی اپ ممکنه فقط بنویسی «یه عکس بساز»).\n2️⃣ <b>این پرامپت رو بنویس:</b>\n<code>A steaming cup of tea on a wooden table next to a rainy window, soft warm light, photorealistic</code>\n3️⃣ <b>نتیجه رو ببین:</b> معمولاً چند تا نسخه می‌ده. بهترین رو ذخیره کن.\n4️⃣ <b>یه چیز عوضش کن:</b> مثلاً «rainy» رو بذار «snowy» و دوباره بساز. همین‌طوری می‌فهمی هر کلمه چه تأثیری داره.\n\n🧠 قاعده‌ی اول: هر بار فقط یه چیز رو عوض کن تا بفهمی چی اثر داشت.\n\nاگه اپ یا سایت روی اینترنتت باز نشد، ممکنه نیاز به فیلترشکن داشته باشه."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-11-16T16:30:00Z",
-  "cat": "ai",
-  "photo": "https://techrooz.github.io/v/cover_igclaude.jpg",
-  "source": "",
-  "caption": "📱 <b>ریلِ «Claude رو به اینستاگرامت وصل کن» رو دیدی؟ این هم پرامپت‌های آماده‌ش</b>\n\nبدون هیچ اتصال و ابزار اضافه، همین پنج تا رو توی چت هوش مصنوعی‌ات بذار و شبیه یه دستیار پیج ازش کار بکش 👇\n\n1️⃣ <b>ایده‌ی محتوا</b>\n<code>Act as a social media manager for a page about [topic] for Persian speakers. Give me 10 post ideas for this week, each with a one-line hook. Keep them practical and honest, no exaggerated claims.</code>\n\n2️⃣ <b>بازنویسی کپشن</b>\n<code>Rewrite this caption to be shorter and clearer. Keep my voice, put the key line first, add one question at the end. Caption: [paste caption]</code>\n\n3️⃣ <b>جواب کامنت</b>\n<code>Reply to this comment on my page in a friendly, short and honest way, in Persian, max 2 sentences: [paste comment]</code>\n\n4️⃣ <b>۵ هوک برای ریل</b>\n<code>Write 5 different opening lines (max 8 words each) for a short video about [topic]. Make each one use a different style: question, surprising fact, mistake, promise, story.</code>\n\n5️⃣ <b>برنامه‌ی هفته</b>\n<code>Make a 7-day posting plan for [topic] with one post per day: format (reel, carousel, story), topic, and best time. Explain in one line why each day has that format.</code>\n\n💡 جاهای [ ] رو خودت پر کن. اول خروجی رو بخون و ویرایش کن، بعد منتشر کن؛ این‌ها پیش‌نویس هستن.\n\n🛠 Claude و ChatGPT برای ایران ممکنه نیاز به فیلترشکن داشته باشن؛ ما دسترسی رو برای همه تضمین نمی‌کنیم. پرامپت‌ها روی هر چت هوش مصنوعی دیگه‌ای هم جواب می‌دن (مثلاً Copilot).\n\n💬 کدوم یکی بیشتر به دردت می‌خوره؟ بنویس.\n📌 برای دوستی که پیج داره بفرست 👀\n\n#پرامپت #اینستاگرام #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "پنج پرامپت برای مدیریت پیج با هوش مصنوعی",
-   "body": "این پنج پرامپت را می‌توانید در هر چت هوش مصنوعی استفاده کنید و بخش‌های داخل [ ] را خودتان پر کنید. خروجی را پیش از انتشار بخوانید و ویرایش کنید.\n\n<b>1. ایده‌ی محتوا</b>\n<code>Act as a social media manager for a page about [topic] for Persian speakers. Give me 10 post ideas for this week, each with a one-line hook. Keep them practical and honest, no exaggerated claims.</code>\n\n<b>2. بازنویسی کپشن</b>\n<code>Rewrite this caption to be shorter and clearer. Keep my voice, put the key line first, add one question at the end. Caption: [paste caption]</code>\n\n<b>3. جواب کامنت</b>\n<code>Reply to this comment on my page in a friendly, short and honest way, in Persian, max 2 sentences: [paste comment]</code>\n\n<b>4. ۵ هوک برای ریل</b>\n<code>Write 5 different opening lines (max 8 words each) for a short video about [topic]. Make each one use a different style: question, surprising fact, mistake, promise, story.</code>\n\n<b>5. برنامه‌ی هفته</b>\n<code>Make a 7-day posting plan for [topic] with one post per day: format (reel, carousel, story), topic, and best time. Explain in one line why each day has that format.</code>\n\nدسترسی به Claude و ChatGPT از ایران ممکن است نیاز به فیلترشکن داشته باشد."
+  {
+    "at": "2026-11-16T16:30:00Z",
+    "cat": "ai",
+    "photo": "https://techrooz.github.io/v/cover_igclaude.jpg",
+    "source": "",
+    "caption": "📱 <b>ریلِ «Claude رو به اینستاگرامت وصل کن» رو دیدی؟ این هم پرامپت‌های آماده‌ش</b>\n\nبدون هیچ اتصال و ابزار اضافه، همین پنج تا رو توی چت هوش مصنوعی‌ات بذار و شبیه یه دستیار پیج ازش کار بکش 👇\n\n1️⃣ <b>ایده‌ی محتوا</b>\n<code>Act as a social media manager for a page about [topic] for Persian speakers. Give me 10 post ideas for this week, each with a one-line hook. Keep them practical and honest, no exaggerated claims.</code>\n\n2️⃣ <b>بازنویسی کپشن</b>\n<code>Rewrite this caption to be shorter and clearer. Keep my voice, put the key line first, add one question at the end. Caption: [paste caption]</code>\n\n3️⃣ <b>جواب کامنت</b>\n<code>Reply to this comment on my page in a friendly, short and honest way, in Persian, max 2 sentences: [paste comment]</code>\n\n4️⃣ <b>۵ هوک برای ریل</b>\n<code>Write 5 different opening lines (max 8 words each) for a short video about [topic]. Make each one use a different style: question, surprising fact, mistake, promise, story.</code>\n\n5️⃣ <b>برنامه‌ی هفته</b>\n<code>Make a 7-day posting plan for [topic] with one post per day: format (reel, carousel, story), topic, and best time. Explain in one line why each day has that format.</code>\n\n💡 جاهای [ ] رو خودت پر کن. اول خروجی رو بخون و ویرایش کن، بعد منتشر کن؛ این‌ها پیش‌نویس هستن.\n\n🛠 Claude و ChatGPT برای ایران ممکنه نیاز به فیلترشکن داشته باشن؛ ما دسترسی رو برای همه تضمین نمی‌کنیم. پرامپت‌ها روی هر چت هوش مصنوعی دیگه‌ای هم جواب می‌دن (مثلاً Copilot).\n\n💬 کدوم یکی بیشتر به دردت می‌خوره؟ بنویس.\n📌 برای دوستی که پیج داره بفرست 👀\n\n#پرامپت #اینستاگرام #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "پنج پرامپت برای مدیریت پیج با هوش مصنوعی",
+      "body": "این پنج پرامپت را می‌توانید در هر چت هوش مصنوعی استفاده کنید و بخش‌های داخل [ ] را خودتان پر کنید. خروجی را پیش از انتشار بخوانید و ویرایش کنید.\n\n<b>1. ایده‌ی محتوا</b>\n<code>Act as a social media manager for a page about [topic] for Persian speakers. Give me 10 post ideas for this week, each with a one-line hook. Keep them practical and honest, no exaggerated claims.</code>\n\n<b>2. بازنویسی کپشن</b>\n<code>Rewrite this caption to be shorter and clearer. Keep my voice, put the key line first, add one question at the end. Caption: [paste caption]</code>\n\n<b>3. جواب کامنت</b>\n<code>Reply to this comment on my page in a friendly, short and honest way, in Persian, max 2 sentences: [paste comment]</code>\n\n<b>4. ۵ هوک برای ریل</b>\n<code>Write 5 different opening lines (max 8 words each) for a short video about [topic]. Make each one use a different style: question, surprising fact, mistake, promise, story.</code>\n\n<b>5. برنامه‌ی هفته</b>\n<code>Make a 7-day posting plan for [topic] with one post per day: format (reel, carousel, story), topic, and best time. Explain in one line why each day has that format.</code>\n\nدسترسی به Claude و ChatGPT از ایران ممکن است نیاز به فیلترشکن داشته باشد."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-11-17T08:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎓 <b>آموزش ساخت عکس با هوش مصنوعی | قسمت 2 از ۴: فرمول پرامپت ۵ تکه</b>\n\nقدم‌به‌قدم 👇\n\nپرامپت خوب معمولاً ۵ تکه داره:\n▪️ <b>سوژه:</b> چی یا کی؟\n▪️ <b>صحنه:</b> کجا؟\n▪️ <b>نور:</b> نرم، غروب، نئون...\n▪️ <b>دوربین:</b> close-up، 85mm، از بالا...\n▪️ <b>سبک:</b> photorealistic، flat vector، فیلم قدیمی...\n\n1️⃣ <b>قالب آماده (کپی کن):</b>\n<code>[subject], [scene], [lighting], [camera], [style]</code>\n2️⃣ <b>نمونه‌ی پر شده:</b>\n<code>A young woman reading a book, cozy library, warm lamp light, close-up 85mm, photorealistic</code>\n3️⃣ <b>تمرین:</b> همین قالب رو با موضوع خودت پر کن و نتیجه رو با نمونه مقایسه کن.\n\n➡️ قسمت ۳: درست کردن خروجی خراب (فردا ۱۲:۰۰)\n\n💬 سؤالی داشتی همین‌جا بپرس.\n\n#آموزش #پرامپت #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "ساخت تصویر با هوش مصنوعی (قسمت 2 از ۴): فرمول پرامپت ۵ تکه",
-   "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\nپرامپت خوب معمولاً ۵ تکه داره:\n▪️ <b>سوژه:</b> چی یا کی؟\n▪️ <b>صحنه:</b> کجا؟\n▪️ <b>نور:</b> نرم، غروب، نئون...\n▪️ <b>دوربین:</b> close-up، 85mm، از بالا...\n▪️ <b>سبک:</b> photorealistic، flat vector، فیلم قدیمی...\n\n1️⃣ <b>قالب آماده (کپی کن):</b>\n<code>[subject], [scene], [lighting], [camera], [style]</code>\n2️⃣ <b>نمونه‌ی پر شده:</b>\n<code>A young woman reading a book, cozy library, warm lamp light, close-up 85mm, photorealistic</code>\n3️⃣ <b>تمرین:</b> همین قالب رو با موضوع خودت پر کن و نتیجه رو با نمونه مقایسه کن."
+  {
+    "at": "2026-11-17T08:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "",
+    "caption": "🎓 <b>آموزش ساخت عکس با هوش مصنوعی | قسمت 2 از ۴: فرمول پرامپت ۵ تکه</b>\n\nقدم‌به‌قدم 👇\n\nپرامپت خوب معمولاً ۵ تکه داره:\n▪️ <b>سوژه:</b> چی یا کی؟\n▪️ <b>صحنه:</b> کجا؟\n▪️ <b>نور:</b> نرم، غروب، نئون...\n▪️ <b>دوربین:</b> close-up، 85mm، از بالا...\n▪️ <b>سبک:</b> photorealistic، flat vector، فیلم قدیمی...\n\n1️⃣ <b>قالب آماده (کپی کن):</b>\n<code>[subject], [scene], [lighting], [camera], [style]</code>\n2️⃣ <b>نمونه‌ی پر شده:</b>\n<code>A young woman reading a book, cozy library, warm lamp light, close-up 85mm, photorealistic</code>\n3️⃣ <b>تمرین:</b> همین قالب رو با موضوع خودت پر کن و نتیجه رو با نمونه مقایسه کن.\n\n➡️ قسمت ۳: درست کردن خروجی خراب (فردا ۱۲:۰۰)\n\n💬 سؤالی داشتی همین‌جا بپرس.\n\n#آموزش #پرامپت #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "ساخت تصویر با هوش مصنوعی (قسمت 2 از ۴): فرمول پرامپت ۵ تکه",
+      "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\nپرامپت خوب معمولاً ۵ تکه داره:\n▪️ <b>سوژه:</b> چی یا کی؟\n▪️ <b>صحنه:</b> کجا؟\n▪️ <b>نور:</b> نرم، غروب، نئون...\n▪️ <b>دوربین:</b> close-up، 85mm، از بالا...\n▪️ <b>سبک:</b> photorealistic، flat vector، فیلم قدیمی...\n\n1️⃣ <b>قالب آماده (کپی کن):</b>\n<code>[subject], [scene], [lighting], [camera], [style]</code>\n2️⃣ <b>نمونه‌ی پر شده:</b>\n<code>A young woman reading a book, cozy library, warm lamp light, close-up 85mm, photorealistic</code>\n3️⃣ <b>تمرین:</b> همین قالب رو با موضوع خودت پر کن و نتیجه رو با نمونه مقایسه کن."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-11-18T08:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎓 <b>آموزش ساخت عکس با هوش مصنوعی | قسمت 3 از ۴: درست کردن خروجی خراب</b>\n\nقدم‌به‌قدم 👇\n\nعکس اولت خوب نشد؟ طبیعیه. این ۴ تا ترفند رو بزن:\n1️⃣ <b>دست خراب؟</b> بنویس <code>hands out of frame</code>\n2️⃣ <b>متن توی عکس غلطه؟</b> بنویس <code>no text</code> و متن رو بعداً با خود گوشی اضافه کن.\n3️⃣ <b>خیلی ساختگیه؟</b> اضافه کن <code>natural skin texture, candid, slight film grain</code>\n4️⃣ <b>ترکیب‌بندی بده؟</b> بنویس <code>subject centered, plenty of empty space on the right</code>\n\n▪️ از «نه» و «بدون» طولانی استفاده نکن؛ کوتاه و مشخص بنویس.\n▪️ بعد از ۳ تا ۴ بار تلاش، پرامپت رو از صفر بنویس؛ ادامه‌دادن روی پرامپت خراب معمولاً وقت تلف کردنه.\n\n➡️ قسمت ۴ (آخر): پرامپت اصلی آماده + چک‌لیست (فردا ۱۲:۰۰)\n\n💬 سؤالی داشتی همین‌جا بپرس.\n\n#آموزش #پرامپت #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "ساخت تصویر با هوش مصنوعی (قسمت 3 از ۴): درست کردن خروجی خراب",
-   "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\nعکس اولت خوب نشد؟ طبیعیه. این ۴ تا ترفند رو بزن:\n1️⃣ <b>دست خراب؟</b> بنویس <code>hands out of frame</code>\n2️⃣ <b>متن توی عکس غلطه؟</b> بنویس <code>no text</code> و متن رو بعداً با خود گوشی اضافه کن.\n3️⃣ <b>خیلی ساختگیه؟</b> اضافه کن <code>natural skin texture, candid, slight film grain</code>\n4️⃣ <b>ترکیب‌بندی بده؟</b> بنویس <code>subject centered, plenty of empty space on the right</code>\n\n▪️ از «نه» و «بدون» طولانی استفاده نکن؛ کوتاه و مشخص بنویس.\n▪️ بعد از ۳ تا ۴ بار تلاش، پرامپت رو از صفر بنویس؛ ادامه‌دادن روی پرامپت خراب معمولاً وقت تلف کردنه."
+  {
+    "at": "2026-11-18T08:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "",
+    "caption": "🎓 <b>آموزش ساخت عکس با هوش مصنوعی | قسمت 3 از ۴: درست کردن خروجی خراب</b>\n\nقدم‌به‌قدم 👇\n\nعکس اولت خوب نشد؟ طبیعیه. این ۴ تا ترفند رو بزن:\n1️⃣ <b>دست خراب؟</b> بنویس <code>hands out of frame</code>\n2️⃣ <b>متن توی عکس غلطه؟</b> بنویس <code>no text</code> و متن رو بعداً با خود گوشی اضافه کن.\n3️⃣ <b>خیلی ساختگیه؟</b> اضافه کن <code>natural skin texture, candid, slight film grain</code>\n4️⃣ <b>ترکیب‌بندی بده؟</b> بنویس <code>subject centered, plenty of empty space on the right</code>\n\n▪️ از «نه» و «بدون» طولانی استفاده نکن؛ کوتاه و مشخص بنویس.\n▪️ بعد از ۳ تا ۴ بار تلاش، پرامپت رو از صفر بنویس؛ ادامه‌دادن روی پرامپت خراب معمولاً وقت تلف کردنه.\n\n➡️ قسمت ۴ (آخر): پرامپت اصلی آماده + چک‌لیست (فردا ۱۲:۰۰)\n\n💬 سؤالی داشتی همین‌جا بپرس.\n\n#آموزش #پرامپت #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "ساخت تصویر با هوش مصنوعی (قسمت 3 از ۴): درست کردن خروجی خراب",
+      "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\nعکس اولت خوب نشد؟ طبیعیه. این ۴ تا ترفند رو بزن:\n1️⃣ <b>دست خراب؟</b> بنویس <code>hands out of frame</code>\n2️⃣ <b>متن توی عکس غلطه؟</b> بنویس <code>no text</code> و متن رو بعداً با خود گوشی اضافه کن.\n3️⃣ <b>خیلی ساختگیه؟</b> اضافه کن <code>natural skin texture, candid, slight film grain</code>\n4️⃣ <b>ترکیب‌بندی بده؟</b> بنویس <code>subject centered, plenty of empty space on the right</code>\n\n▪️ از «نه» و «بدون» طولانی استفاده نکن؛ کوتاه و مشخص بنویس.\n▪️ بعد از ۳ تا ۴ بار تلاش، پرامپت رو از صفر بنویس؛ ادامه‌دادن روی پرامپت خراب معمولاً وقت تلف کردنه."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-11-18T16:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
-  "caption": "🔐 <b>NCSC بریتانیا: هوش مصنوعی بیشتر حمله‌های قدیمی رو سریع‌تر می‌کنه</b>\n\nمرکز ملی امنیت سایبری بریتانیا (NCSC) توی ارزیابی‌ای که ۷ می ۲۰۲۵ (۱۷ اردیبهشت ۱۴۰۴) منتشر کرد، درباره‌ی تأثیر AI تا سال ۲۰۲۷ می‌گه هوش مصنوعی عملیات نفوذ رو کارآمدتر می‌کنه و تعداد و شدت حمله‌ها بالا می‌ره. تأکیدش اینه که بزرگ‌ترین اثر، سریع‌تر و گسترده‌تر شدنِ روش‌های موجوده، نه ساخته شدن نوع کاملاً جدیدی از حمله.\n\n🔹 رمز یکتا برای هر سایت (مدیر رمز استفاده کن)\n🔹 تأیید دو مرحله‌ای رو روشن کن\n🔹 پیام عجله‌ای با لینک رو قبل از کلیک بررسی کن\n🔹 آپدیت‌ها رو عقب نندازی\n\n💡 <b>نظر تک‌روز:</b> ابزار مهاجم‌ها هوشمندتر می‌شه، ولی عادت‌های پایه‌ی امنیتی هنوز بیشترین جلوی خطر رو می‌گیره.\n\n❓ تأیید دو مرحله‌ای حساب‌هات روشنه؟ بله/نه بنویس.\n\n#خبر #امنیت\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "ارزیابی NCSC: هوش مصنوعی حمله‌های سایبری موجود را سریع‌تر می‌کند",
-   "body": "مرکز ملی امنیت سایبری بریتانیا (NCSC) در ارزیابی منتشرشده در ۷ می ۲۰۲۵ (۱۷ اردیبهشت ۱۴۰۴) پیش‌بینی کرده هوش مصنوعی تا ۲۰۲۷ عملیات نفوذ را کارآمدتر می‌کند و بر دفعات و شدت حمله‌ها می‌افزاید. به گفته‌ی این نهاد، مهم‌ترین اثر، تسریع و گسترش روش‌های موجود است و نه پیدایش نوع تازه‌ای از حمله.\n\n<b>چه کنیم؟</b>\nاز رمز یکتا و مدیر رمز استفاده کنید، تأیید دو مرحله‌ای را فعال کنید، پیش از کلیک روی پیام‌های عجله‌ای دقت کنید و نرم‌افزارها را به‌روز نگه دارید."
+  {
+    "at": "2026-11-18T16:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
+    "caption": "🔐 <b>NCSC بریتانیا: هوش مصنوعی بیشتر حمله‌های قدیمی رو سریع‌تر می‌کنه</b>\n\nمرکز ملی امنیت سایبری بریتانیا (NCSC) توی ارزیابی‌ای که ۷ می ۲۰۲۵ (۱۷ اردیبهشت ۱۴۰۴) منتشر کرد، درباره‌ی تأثیر AI تا سال ۲۰۲۷ می‌گه هوش مصنوعی عملیات نفوذ رو کارآمدتر می‌کنه و تعداد و شدت حمله‌ها بالا می‌ره. تأکیدش اینه که بزرگ‌ترین اثر، سریع‌تر و گسترده‌تر شدنِ روش‌های موجوده، نه ساخته شدن نوع کاملاً جدیدی از حمله.\n\n🔹 رمز یکتا برای هر سایت (مدیر رمز استفاده کن)\n🔹 تأیید دو مرحله‌ای رو روشن کن\n🔹 پیام عجله‌ای با لینک رو قبل از کلیک بررسی کن\n🔹 آپدیت‌ها رو عقب نندازی\n\n💡 <b>نظر تک‌روز:</b> ابزار مهاجم‌ها هوشمندتر می‌شه، ولی عادت‌های پایه‌ی امنیتی هنوز بیشترین جلوی خطر رو می‌گیره.\n\n❓ تأیید دو مرحله‌ای حساب‌هات روشنه؟ بله/نه بنویس.\n\n#خبر #امنیت\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "ارزیابی NCSC: هوش مصنوعی حمله‌های سایبری موجود را سریع‌تر می‌کند",
+      "body": "مرکز ملی امنیت سایبری بریتانیا (NCSC) در ارزیابی منتشرشده در ۷ می ۲۰۲۵ (۱۷ اردیبهشت ۱۴۰۴) پیش‌بینی کرده هوش مصنوعی تا ۲۰۲۷ عملیات نفوذ را کارآمدتر می‌کند و بر دفعات و شدت حمله‌ها می‌افزاید. به گفته‌ی این نهاد، مهم‌ترین اثر، تسریع و گسترش روش‌های موجود است و نه پیدایش نوع تازه‌ای از حمله.\n\n<b>چه کنیم؟</b>\nاز رمز یکتا و مدیر رمز استفاده کنید، تأیید دو مرحله‌ای را فعال کنید، پیش از کلیک روی پیام‌های عجله‌ای دقت کنید و نرم‌افزارها را به‌روز نگه دارید."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-11-19T08:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎓 <b>آموزش ساخت عکس با هوش مصنوعی | قسمت 4 از ۴: پرامپت اصلیِ آماده + چک‌لیست</b>\n\nقدم‌به‌قدم 👇\n\nآخرین قدم: یه قالب اصلی بساز که همیشه ازش شروع کنی 👇\n<code>[subject], [scene], [lighting], [camera], [style], natural skin texture, hands out of frame, no text, high detail</code>\n\n✅ <b>چک‌لیست قبل از ذخیره:</b>\n▪️ دست‌ها و چشم‌ها سالمن؟\n▪️ متن ناخواسته نداره؟\n▪️ نور با صحنه جوره؟\n▪️ کیفیت اصلی رو ذخیره کردی (نه اسکرین‌شات)؟\n\nپرامپت‌های هر روزت رو یه جا (مثلاً Saved Messages تلگرام) نگه دار؛ بعد از یه مدت کتابخونه‌ی خودت رو داری.\n\n🙌 تموم شد. اگه این سری به دردت خورد، برای دوستی که دنبال ساخت تصویره بفرستش.\n\n💬 سؤالی داشتی همین‌جا بپرس.\n\n#آموزش #پرامپت #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "ساخت تصویر با هوش مصنوعی (قسمت 4 از ۴): پرامپت اصلیِ آماده + چک‌لیست",
-   "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\nآخرین قدم: یه قالب اصلی بساز که همیشه ازش شروع کنی 👇\n<code>[subject], [scene], [lighting], [camera], [style], natural skin texture, hands out of frame, no text, high detail</code>\n\n✅ <b>چک‌لیست قبل از ذخیره:</b>\n▪️ دست‌ها و چشم‌ها سالمن؟\n▪️ متن ناخواسته نداره؟\n▪️ نور با صحنه جوره؟\n▪️ کیفیت اصلی رو ذخیره کردی (نه اسکرین‌شات)؟\n\nپرامپت‌های هر روزت رو یه جا (مثلاً Saved Messages تلگرام) نگه دار؛ بعد از یه مدت کتابخونه‌ی خودت رو داری.\n\n🙌 تموم شد. اگه این سری به دردت خورد، برای دوستی که دنبال ساخت تصویره بفرستش."
+  {
+    "at": "2026-11-19T08:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "",
+    "caption": "🎓 <b>آموزش ساخت عکس با هوش مصنوعی | قسمت 4 از ۴: پرامپت اصلیِ آماده + چک‌لیست</b>\n\nقدم‌به‌قدم 👇\n\nآخرین قدم: یه قالب اصلی بساز که همیشه ازش شروع کنی 👇\n<code>[subject], [scene], [lighting], [camera], [style], natural skin texture, hands out of frame, no text, high detail</code>\n\n✅ <b>چک‌لیست قبل از ذخیره:</b>\n▪️ دست‌ها و چشم‌ها سالمن؟\n▪️ متن ناخواسته نداره؟\n▪️ نور با صحنه جوره؟\n▪️ کیفیت اصلی رو ذخیره کردی (نه اسکرین‌شات)؟\n\nپرامپت‌های هر روزت رو یه جا (مثلاً Saved Messages تلگرام) نگه دار؛ بعد از یه مدت کتابخونه‌ی خودت رو داری.\n\n🙌 تموم شد. اگه این سری به دردت خورد، برای دوستی که دنبال ساخت تصویره بفرستش.\n\n💬 سؤالی داشتی همین‌جا بپرس.\n\n#آموزش #پرامپت #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "ساخت تصویر با هوش مصنوعی (قسمت 4 از ۴): پرامپت اصلیِ آماده + چک‌لیست",
+      "body": "در این قسمت از سری آموزشی، مراحل را به ترتیب انجام دهید.\n\nآخرین قدم: یه قالب اصلی بساز که همیشه ازش شروع کنی 👇\n<code>[subject], [scene], [lighting], [camera], [style], natural skin texture, hands out of frame, no text, high detail</code>\n\n✅ <b>چک‌لیست قبل از ذخیره:</b>\n▪️ دست‌ها و چشم‌ها سالمن؟\n▪️ متن ناخواسته نداره؟\n▪️ نور با صحنه جوره؟\n▪️ کیفیت اصلی رو ذخیره کردی (نه اسکرین‌شات)؟\n\nپرامپت‌های هر روزت رو یه جا (مثلاً Saved Messages تلگرام) نگه دار؛ بعد از یه مدت کتابخونه‌ی خودت رو داری.\n\n🙌 تموم شد. اگه این سری به دردت خورد، برای دوستی که دنبال ساخت تصویره بفرستش."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-11-20T08:30:00Z",
-  "cat": "ai",
-  "photo": "https://techrooz.github.io/v/cover_bmw.jpg",
-  "source": "",
-  "caption": "🚗 <b>ریل چراغ لیزری BMW رو دیدی؟ این هم نسخه‌ی کاربردیش برای خرید ماشین</b>\n\nتوی ریل گفتیم BMW با چراغ لیزری (گزینه‌ی اختیاری روی i8، ۲۰۱۴) بُرد نور رو تا حدود ۶۰۰ متر می‌رسوند (این عدد ادعای خود BMW است)، ولی ال‌ایدی ماتریسی هم قوی شد و خیلی جاها جاش رو گرفت. اگه می‌خوای ماشینی بخری، قبل از هر چیز این ۴ سؤال رو بپرس:\n\n1️⃣ <b>ماتریسی (Matrix/Adaptive) هست؟</b> یعنی نور بالا تکه‌تکه خاموش می‌شه تا چشم راننده‌ی روبه‌رو اذیت نشه.\n2️⃣ <b>تنظیم خودکار ارتفاع (auto-leveling) داره؟</b>\n3️⃣ <b>قیمت تعویض یه چراغ چقدره؟</b> توی ماشین‌های پیشرفته می‌تونه خیلی بالا باشه (عدد دقیق بین مدل‌ها فرق می‌کنه؛ از فروشنده بپرس).\n4️⃣ <b>قوانین کشور مقصد چیه؟</b> ممکنه بعضی نسخه‌ها همه‌جا مجاز نباشن.\n\n🤖 <b>پرامپت آماده برای مقایسه (به هر چت هوش مصنوعی بده):</b>\n<code>Compare the headlight systems of [car A] and [car B]: type (LED, Matrix LED, Laser), claimed range, adaptive features, and typical replacement cost. Separate official claims from reviews, and tell me what you are unsure about.</code>\n\n⚠️ اعداد بالا ادعای سازنده یا گزارش رسانه‌هاست و برای مدل مشخص باید از فروشنده بپرسی.\n\n❓ تو کدوم رو انتخاب می‌کنی؟\n🔵 چراغ ۶۰۰ متری\n🟢 ماتریسی هوشمند\n\n#ماشین #BMW #تکنولوژی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "چراغ لیزری یا ال‌ایدی ماتریسی؛ چهار سؤال قبل از خرید خودرو",
-   "body": "چراغ لیزری از ۲۰۱۴ روی BMW i8 عرضه شد و طبق ادعای BMW بُردی تا حدود ۶۰۰ متر دارد؛ اما ال‌ایدی ماتریسی هم پیشرفت کرده است. پیش از خرید خودرو چهار پرسش را بررسی کنید:\n\n<b>۱.</b> آیا چراغ ماتریسی/تطبیقی دارد؟\n<b>۲.</b> آیا تنظیم خودکار ارتفاع دارد؟\n<b>۳.</b> هزینه‌ی تعویض یک چراغ چقدر است؟ (رقم دقیق به مدل بستگی دارد و باید از فروشنده پرسیده شود)\n<b>۴.</b> آیا قوانین کشور مقصد با آن سازگار است؟\n\nبرای مقایسه می‌توانید از این پرامپت استفاده کنید:\n<code>Compare the headlight systems of [car A] and [car B]: type (LED, Matrix LED, Laser), claimed range, adaptive features, and typical replacement cost. Separate official claims from reviews, and tell me what you are unsure about.</code>\n\nاعداد بالا ادعای سازنده یا گزارش رسانه‌هاست."
+  {
+    "at": "2026-11-20T08:30:00Z",
+    "cat": "ai",
+    "photo": "https://techrooz.github.io/v/cover_bmw.jpg",
+    "source": "",
+    "caption": "🚗 <b>ریل چراغ لیزری BMW رو دیدی؟ این هم نسخه‌ی کاربردیش برای خرید ماشین</b>\n\nتوی ریل گفتیم BMW با چراغ لیزری (گزینه‌ی اختیاری روی i8، ۲۰۱۴) بُرد نور رو تا حدود ۶۰۰ متر می‌رسوند (این عدد ادعای خود BMW است)، ولی ال‌ایدی ماتریسی هم قوی شد و خیلی جاها جاش رو گرفت. اگه می‌خوای ماشینی بخری، قبل از هر چیز این ۴ سؤال رو بپرس:\n\n1️⃣ <b>ماتریسی (Matrix/Adaptive) هست؟</b> یعنی نور بالا تکه‌تکه خاموش می‌شه تا چشم راننده‌ی روبه‌رو اذیت نشه.\n2️⃣ <b>تنظیم خودکار ارتفاع (auto-leveling) داره؟</b>\n3️⃣ <b>قیمت تعویض یه چراغ چقدره؟</b> توی ماشین‌های پیشرفته می‌تونه خیلی بالا باشه (عدد دقیق بین مدل‌ها فرق می‌کنه؛ از فروشنده بپرس).\n4️⃣ <b>قوانین کشور مقصد چیه؟</b> ممکنه بعضی نسخه‌ها همه‌جا مجاز نباشن.\n\n🤖 <b>پرامپت آماده برای مقایسه (به هر چت هوش مصنوعی بده):</b>\n<code>Compare the headlight systems of [car A] and [car B]: type (LED, Matrix LED, Laser), claimed range, adaptive features, and typical replacement cost. Separate official claims from reviews, and tell me what you are unsure about.</code>\n\n⚠️ اعداد بالا ادعای سازنده یا گزارش رسانه‌هاست و برای مدل مشخص باید از فروشنده بپرسی.\n\n❓ تو کدوم رو انتخاب می‌کنی؟\n🔵 چراغ ۶۰۰ متری\n🟢 ماتریسی هوشمند\n\n#ماشین #BMW #تکنولوژی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "چراغ لیزری یا ال‌ایدی ماتریسی؛ چهار سؤال قبل از خرید خودرو",
+      "body": "چراغ لیزری از ۲۰۱۴ روی BMW i8 عرضه شد و طبق ادعای BMW بُردی تا حدود ۶۰۰ متر دارد؛ اما ال‌ایدی ماتریسی هم پیشرفت کرده است. پیش از خرید خودرو چهار پرسش را بررسی کنید:\n\n<b>۱.</b> آیا چراغ ماتریسی/تطبیقی دارد؟\n<b>۲.</b> آیا تنظیم خودکار ارتفاع دارد؟\n<b>۳.</b> هزینه‌ی تعویض یک چراغ چقدر است؟ (رقم دقیق به مدل بستگی دارد و باید از فروشنده پرسیده شود)\n<b>۴.</b> آیا قوانین کشور مقصد با آن سازگار است؟\n\nبرای مقایسه می‌توانید از این پرامپت استفاده کنید:\n<code>Compare the headlight systems of [car A] and [car B]: type (LED, Matrix LED, Laser), claimed range, adaptive features, and typical replacement cost. Separate official claims from reviews, and tell me what you are unsure about.</code>\n\nاعداد بالا ادعای سازنده یا گزارش رسانه‌هاست."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-11-21T08:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎨 <b>۵ پرامپت برای کاور، پوستر و عکس محصول</b>\n\nبرای پست، استوری یا ارائه. جاهای [ ] رو پر کن 👇\n\n1️⃣ <b>پوستر تکنولوژی</b>\n<code>Minimal tech poster, a glowing cyan and violet chip floating in the center, dark navy background, soft glow, lots of empty space at the top for a title, clean modern design, no text</code>\n\n2️⃣ <b>عکس محصول</b>\n<code>Product photo of [product] on a matte dark surface, soft studio lighting with subtle reflections, shallow depth of field, premium catalog look, no text</code>\n\n3️⃣ <b>کاور پست</b>\n<code>Square social media cover, [topic] concept as a simple 3D icon, bold gradient background in navy and cyan, centered composition, plenty of margin, no text</code>\n\n4️⃣ <b>صحنه‌ی داستانی</b>\n<code>A cozy room at night lit only by a laptop screen, a person coding, warm lamp in the corner, cinematic, shallow depth of field, photorealistic</code>\n\n5️⃣ <b>کاغذ برش‌خورده</b>\n<code>Paper cutout collage style illustration of [topic], layered colored paper, soft shadows, high contrast, flat colors, clean background</code>\n\n💡 همه‌شون «no text» دارن چون ابزارهای تصویرساز فارسی رو معمولاً درست نمی‌نویسن؛ متن فارسی رو بعداً با ادیتور گوشی اضافه کن.\n\n🛠 Microsoft Copilot (نسخه‌ی رایگان داره؛ دسترسی بسته به منطقه فرق می‌کنه). اگه باز نشد، ممکنه نیاز به فیلترشکن داشته باشه.\n\n💬 کدوم رو امتحان کردی؟ نتیجه رو بفرست!\n\n#پرامپت #طراحی #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "پنج پرامپت پوستر، عکس محصول و کاور",
-   "body": "برای ساخت کاور و پوستر می‌توانید از پرامپت‌های زیر استفاده کنید. بخش‌های [ ] را پر کنید.\n\n<b>1. پوستر تکنولوژی</b>\n<code>Minimal tech poster, a glowing cyan and violet chip floating in the center, dark navy background, soft glow, lots of empty space at the top for a title, clean modern design, no text</code>\n\n<b>2. عکس محصول</b>\n<code>Product photo of [product] on a matte dark surface, soft studio lighting with subtle reflections, shallow depth of field, premium catalog look, no text</code>\n\n<b>3. کاور پست</b>\n<code>Square social media cover, [topic] concept as a simple 3D icon, bold gradient background in navy and cyan, centered composition, plenty of margin, no text</code>\n\n<b>4. صحنه‌ی داستانی</b>\n<code>A cozy room at night lit only by a laptop screen, a person coding, warm lamp in the corner, cinematic, shallow depth of field, photorealistic</code>\n\n<b>5. کاغذ برش‌خورده</b>\n<code>Paper cutout collage style illustration of [topic], layered colored paper, soft shadows, high contrast, flat colors, clean background</code>\n\nعبارت no text به این دلیل آمده که ابزارهای تصویرساز معمولاً متن فارسی را درست نمی‌نویسند؛ متن را بعداً با ویرایشگر اضافه کنید. ابزار پیشنهادی Microsoft Copilot است و در صورت باز نشدن، ممکن است فیلترشکن لازم باشد."
+  {
+    "at": "2026-11-21T08:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "",
+    "caption": "🎨 <b>۵ پرامپت برای کاور، پوستر و عکس محصول</b>\n\nبرای پست، استوری یا ارائه. جاهای [ ] رو پر کن 👇\n\n1️⃣ <b>پوستر تکنولوژی</b>\n<code>Minimal tech poster, a glowing cyan and violet chip floating in the center, dark navy background, soft glow, lots of empty space at the top for a title, clean modern design, no text</code>\n\n2️⃣ <b>عکس محصول</b>\n<code>Product photo of [product] on a matte dark surface, soft studio lighting with subtle reflections, shallow depth of field, premium catalog look, no text</code>\n\n3️⃣ <b>کاور پست</b>\n<code>Square social media cover, [topic] concept as a simple 3D icon, bold gradient background in navy and cyan, centered composition, plenty of margin, no text</code>\n\n4️⃣ <b>صحنه‌ی داستانی</b>\n<code>A cozy room at night lit only by a laptop screen, a person coding, warm lamp in the corner, cinematic, shallow depth of field, photorealistic</code>\n\n5️⃣ <b>کاغذ برش‌خورده</b>\n<code>Paper cutout collage style illustration of [topic], layered colored paper, soft shadows, high contrast, flat colors, clean background</code>\n\n💡 همه‌شون «no text» دارن چون ابزارهای تصویرساز فارسی رو معمولاً درست نمی‌نویسن؛ متن فارسی رو بعداً با ادیتور گوشی اضافه کن.\n\n🛠 Microsoft Copilot (نسخه‌ی رایگان داره؛ دسترسی بسته به منطقه فرق می‌کنه). اگه باز نشد، ممکنه نیاز به فیلترشکن داشته باشه.\n\n💬 کدوم رو امتحان کردی؟ نتیجه رو بفرست!\n\n#پرامپت #طراحی #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "پنج پرامپت پوستر، عکس محصول و کاور",
+      "body": "برای ساخت کاور و پوستر می‌توانید از پرامپت‌های زیر استفاده کنید. بخش‌های [ ] را پر کنید.\n\n<b>1. پوستر تکنولوژی</b>\n<code>Minimal tech poster, a glowing cyan and violet chip floating in the center, dark navy background, soft glow, lots of empty space at the top for a title, clean modern design, no text</code>\n\n<b>2. عکس محصول</b>\n<code>Product photo of [product] on a matte dark surface, soft studio lighting with subtle reflections, shallow depth of field, premium catalog look, no text</code>\n\n<b>3. کاور پست</b>\n<code>Square social media cover, [topic] concept as a simple 3D icon, bold gradient background in navy and cyan, centered composition, plenty of margin, no text</code>\n\n<b>4. صحنه‌ی داستانی</b>\n<code>A cozy room at night lit only by a laptop screen, a person coding, warm lamp in the corner, cinematic, shallow depth of field, photorealistic</code>\n\n<b>5. کاغذ برش‌خورده</b>\n<code>Paper cutout collage style illustration of [topic], layered colored paper, soft shadows, high contrast, flat colors, clean background</code>\n\nعبارت no text به این دلیل آمده که ابزارهای تصویرساز معمولاً متن فارسی را درست نمی‌نویسند؛ متن را بعداً با ویرایشگر اضافه کنید. ابزار پیشنهادی Microsoft Copilot است و در صورت باز نشدن، ممکن است فیلترشکن لازم باشد."
+    },
+    "posted": true
   },
-  "posted": true
- },
- {
-  "at": "2026-12-06T16:35:43Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "https://www.nasa.gov/podcasts/curious-universe/how-machine-learning-helps-build-moon-maps/",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "هوش مصنوعی ناسا رد یک برخورد تازه روی ماه را چطور پیدا می‌کند؟",
-   "body": "اگر از یک نقطه روی ماه دو عکس داشته باشیم، تفاوتشان همیشه به معنی عوض‌شدن سطح نیست. نور خورشید و زاویهٔ عکس هم شکل سایه‌ها را عوض می‌کنند. اینجاست که نقشه‌برداری از ماه، بیشتر از کنار هم گذاشتن دو عکس کار می‌برد.\n\nناسا در قسمت ۱ دسامبر پادکست Curious Universe توضیح داد پژوهشگران برای بررسی این حجم از داده چطور از مدل مشترک ناسا و IBM کمک می‌گیرند. خود مدل در سپتامبر معرفی و به‌صورت متن‌باز منتشر شد. ایده این است که برنامه فقط به ظاهر یک عکس تکیه نکند. پژوهشگران داده‌های تصویری، ارتفاع و ویژگی‌های سطح را کنار هم قرار می‌دهند تا به سراغ بخش‌هایی بروند که ارزش بررسی دقیق‌تر دارند.\n\n<b>مثال: یک دهانهٔ تازه</b>\nناسا نمونه‌ای را نشان داده که مدل در آن هم دهانه‌های قدیمی را مشخص کرده، هم یک دهانهٔ تازه را برجسته کرده است. این کار شبیه علامت‌زدن یک قسمت از نقشه برای بررسی است. مدل محل را پیشنهاد می‌دهد؛ پژوهشگر هنوز باید به سراغ تصاویر و اندازه‌گیری‌ها برود و مطمئن شود تفاوت از نور یا خطای داده نیست.\n\n<b>برای آرتمیس چه فرقی می‌کند؟</b>\nنزدیک قطب جنوب ماه، خورشید پایین است و سایه‌ها می‌توانند نشانه‌های سطح را بپوشانند. ابزارهای نقشه‌برداری کمک می‌کنند پژوهشگران سریع‌تر جاهای مهم را پیدا کنند و زمانشان را صرف بررسی همان نقاط کنند. مدل قرار نیست به‌جای متخصص تصمیم بگیرد کجا امن است؛ قرار است کمک کند متخصص بداند اول کجا را دقیق‌تر نگاه کند.\n\n<a href=\"https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/\">تصویر مقایسهٔ دهانه‌ها و توضیح علمی ناسا</a>"
-  }
- },
- {
-  "at": "2026-12-07T13:54:26Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/android/answer/15728899?hl=en-GB",
-  "site_only": true,
-  "posted": true,
-  "caption": "",
-  "site": {
-   "title": "حافظهٔ اندروید پر شده؟ فرق پاک‌کردن کش و دادهٔ برنامه را بدان",
-   "body": "وقتی گوشی می‌گوید جا ندارد، پاک‌کردن داده‌های برنامه همیشه قدم اول نیست. این سه مرحله کمک می‌کند بفهمی چه چیزی واقعاً فضا گرفته و کدام دکمه را نباید اشتباهی بزنی.\n\n۱. اول مقصر را پیدا کن\nدر تنظیمات، بخش حافظه (Storage) را باز کن و ببین کدام برنامه یا دسته فضای بیشتری گرفته. اسم و مسیر منو بسته به مدل گوشی فرق دارد. اگر حجم اصلی از فیلم یا موسیقی آفلاین می‌آید، اول از داخل همان برنامه دانلودهایی را بردار که مطمئنی دوباره می‌توانی بگیری.\n\n۲. کش و داده را یکی نگیر\nدر صفحهٔ اطلاعات برنامه دنبال Storage & cache یا گزینهٔ مشابه بگرد. Clear cache فایل‌های موقت را پاک می‌کند؛ برای همین بازشدن بعدی برنامه ممکن است کمی کندتر باشد. Clear storage داده‌های خود برنامه را پاک می‌کند. اگر فایل، پیش‌نویس یا تنظیمات محلی داری، تا مطمئن نشدی قابل برگشت‌اند سراغش نرو.\n\n۳. نتیجه را اندازه بگیر\nفضای آزاد را قبل و بعد از هر مرحله مقایسه کن. اگر پاک‌کردن کش تغییری جدی ایجاد نکرد، دوباره همان کار را تکرار نکن؛ به فهرست حافظه برگرد و سراغ دسته‌ای برو که واقعاً بزرگ است."
-  }
- },
- {
-  "at": "2026-12-07T14:01:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/chrome/answer/10538231?hl=en-gb",
-  "site_only": true,
-  "posted": true,
-  "caption": "",
-  "site": {
-   "title": "ویدیو زیرنویس ندارد؟ این گزینهٔ کروم روی کامپیوتر را امتحان کن",
-   "body": "اگر ویدیوی آموزشی زیرنویس ندارد، لازم نیست حتماً دنبال نسخهٔ دیگری بگردی. کروم برای صداهای مرورگر در زبان‌های پشتیبانی‌شده می‌تواند متن روی صفحه بسازد. این قابلیت با زیرنویسی که سازنده روی خود ویدیو گذاشته فرق دارد.\n\n<b>از کجا روشنش کنی؟</b>\nدر کرومِ کامپیوتر Settings را باز کن و در Accessibility گزینهٔ Live Caption را روشن کن. یک ویدیو یا پادکست را در مرورگر پخش کن؛ بار اول ممکن است فایل‌های لازم دانلود شوند. فهرست زبان‌های پشتیبانی‌شده را همان‌جا چک کن. این متن را برای اسم‌ها، اعداد و واژه‌های تخصصی حتماً دوباره بررسی کن.\n\n<b>زیرنویس با ترجمه فرق دارد</b>\nLive Caption گفتار را به متن تبدیل می‌کند. Live Translate گزینه‌ای جداست و اگر فعالش کنی، کپشن‌ها برای ترجمه به گوگل فرستاده می‌شوند.\n\nبرای ترفندهای کوتاه‌تر و قابل‌ارسال، از دکمهٔ «عضویت در تلگرام» پایین صفحه وارد کانال تک‌روز شو."
-  }
- },
- {
-  "at": "2026-12-07T14:02:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-us/102647",
-  "site_only": true,
-  "posted": true,
-  "caption": "",
-  "site": {
-   "title": "روی آیفون لازم نیست هر اپ موقعیت دقیق تو را بداند",
-   "body": "برای برنامه‌ای که فقط باید شرایط کلی منطقه را بداند، ممکن است موقعیت تقریبی کافی باشد. روی آیفون می‌توانی این انتخاب را برای هر برنامه جداگانه انجام بدهی، بدون اینکه مکان‌یابی کل گوشی را خاموش کنی.\n\n<b>مسیر تغییر</b>\nSettings > Privacy & Security > Location Services. برنامه را انتخاب کن و اگر Precise Location را می‌بینی، خاموشش کن. این کار کامل دسترسی موقعیت را نمی‌بندد؛ اگر برنامه اصلاً موقعیت لازم ندارد، بهتر است گزینهٔ Never را بررسی کنی.\n\n<b>برای همه یک نسخه نپیچ</b>\nاگه برنامه‌ای برای کار اصلی‌اش مختصات دقیق می‌خواهد، مثل ثبت نقطهٔ شروع یک مسیر، نتیجه را بعد از تغییر امتحان کن. پیشنهاد تک‌روز: از یک اپ ساده شروع کن، نه اینکه یک‌دفعه دسترسی همهٔ برنامه‌ها را عوض کنی."
-  }
- },
- {
-  "at": "2026-12-07T14:03:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/maps/answer/6291838?hl=en",
-  "site_only": true,
-  "posted": true,
-  "caption": "",
-  "site": {
-   "title": "قبل از سفر، نقشه را دانلود کن؛ گوگل‌مپ بدون اینترنت چه کارهایی نمی‌کند؟",
-   "body": "اگر ممکن است وسط مسیر آنتن نداشته باشی، وقتی اینترنت داری نقشهٔ منطقه را روی گوشی بگیر. دانلود نقشه جای اینترنت را کامل پر نمی‌کند، ولی برای مسیریابی با ماشین در محدودهٔ دانلودشده به کارت می‌آید.\n\n<b>روی اندروید چطور ذخیره‌اش کنی؟</b>\nدر Google Maps عکس پروفایل را بزن، وارد Offline maps شو و Select your own map را انتخاب کن. کادر را طوری بگیر که کل مسیر رانندگی‌ات داخلش باشد، نه فقط مقصد. قبل از راه‌افتادن یک بار آفلاین امتحان کن.\n\n<b>چی از دست می‌رود؟</b>\nبدون اینترنت اطلاعات ترافیک زنده و مسیرهای جایگزین رانندگی را نداری؛ جهت‌یابی پیاده، دوچرخه و حمل‌ونقل عمومی هم در حالت آفلاین ارائه نمی‌شوند. دانلود نقشه برای همهٔ منطقه‌ها در دسترس نیست؛ قبل از سفر چکش کن."
-  }
- },
- {
-  "at": "2026-12-07T14:04:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-gb/windows/apps/using-the-clipboard",
-  "site_only": true,
-  "posted": true,
-  "caption": "",
-  "site": {
-   "title": "کنترل‌وی فقط آخری را می‌چسباند؛ تاریخچهٔ کپی ویندوز کجاست؟",
-   "body": "اگر سه لینک را یکی‌یکی کپی کنی و بعد Ctrl+V بزنی، معمولاً فقط آخرین لینک می‌آید. برای برداشتن دوتای قبلی لازم نیست دوباره صفحه‌ها را پیدا کنی؛ به شرط اینکه تاریخچهٔ کلیپ‌بورد از قبل روشن باشد.\n\n<b>چطور امتحانش کنی؟</b>\nWin+V را بزن و اگر گزینهٔ روشن‌کردن آمد، فعالش کن. حالا دو جملهٔ بی‌خطر و متفاوت را جداگانه کپی کن. در جای مقصد دوباره Win+V را بزن و موردی را که می‌خواهی از فهرست انتخاب کن. برای متن‌هایی که زیاد استفاده می‌کنی، مثل امضای کاری، گزینهٔ سنجاق‌کردن هست.\n\n<b>روی کامپیوتر مشترک</b>\nرمز و اطلاعات شخصی را اینجا ذخیره یا سنجاق نکن. برای پاک‌کردن تاریخچه از Clear all استفاده کن و موارد سنجاق‌شده را هم جدا بردار. همگام‌سازی با دستگاه‌های دیگر لازم نیست تا تاریخچه روی همین کامپیوتر کار کند."
-  }
- },
- {
-  "at": "2026-12-08T14:24:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "فایل را اشتباهی ذخیره کردی؟ از نسخه‌های قبلی ویندوز کمک بگیر",
-   "body": "اگر برای فایل‌های کاری چند وقت یک‌بار نسخهٔ جدا می‌سازی، File History می‌تواند بخشی از این کار را انجام دهد. نکته این است که باید <b>پیش از خراب‌شدن فایل</b> راه افتاده باشد.\n\n<b>۱. مقصد را انتخاب کن.</b> یک حافظهٔ خارجی وصل کن. در Control Panel، بخش System and Security → File History را باز کن و در Select drive مقصد را انتخاب و قابلیت را روشن کن. مایکروسافت مقصد شبکه را هم پشتیبانی می‌کند.\n\n<b>۲. با فایل آزمایشی چک کن.</b> یک سند بی‌اهمیت در Documents بساز. بعد از اولین پشتیبان‌گیری، یک جمله را تغییر بده و چند دقیقه بعد از وضعیت بک‌آپ مطمئن شو. صرف روشن بودن گزینه، وجود نسخهٔ قبلی برای هر فایل را تضمین نمی‌کند.\n\n<b>۳. اول در جای دیگری برگردان.</b> روی پوشهٔ اصلی راست‌کلیک کن و Restore previous versions را باز کن. نسخه را مرور کن و در صورت امکان Restore to را بزن و یک پوشهٔ جدا بده. اول فایل بازیابی‌شده را باز کن، بعد دربارهٔ جایگزینی تصمیم بگیر.\n\nاین ابزار برای پوشه‌های تحت پوشش است، نه تصویر کامل سیستم. برای فایل مهم، یک نسخهٔ جدا هم نگه دار."
-  }
- },
- {
-  "at": "2026-12-08T14:25:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/photos/answer/10694388?co=GENIE.Platform%3DAndroid&hl=en",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "پوشهٔ قفل‌شدهٔ گوگل‌فوتوز؛ قبل از انتقال عکس، بک‌آپ را چک کن",
-   "body": "اگر یک عکس شخصی مدام در گالری کنار عکس‌های معمولی ظاهر می‌شود، Locked Folder می‌تواند آن را از نمای اصلی جدا کند. اما تصمیم اصلی این است: می‌خواهی نسخهٔ پشتیبان ابری داشته باشد یا فقط روی همین دستگاه بماند؟\n\n<b>انتقال را با نمونه امتحان کن.</b> در Google Photos به Collections → Locked برو، پوشه را راه‌اندازی کن و اول یک عکس غیرحساس را منتقل کن. در Photos و جست‌وجو بررسی کن که عکس از نمای عادی کنار رفته و هنوز داخل Locked باز می‌شود.\n\n<b>وضعیت Backup را خودت چک کن.</b> اگر پشتیبان‌گیری Locked Folder خاموش باشد، عکس‌های محلی ممکن است با بازنشانی کارخانه‌ای یا پاک‌کردن داده‌های برنامه از دست بروند. اگر روشن باشد، حریم حساب گوگل هم مهم است. این انتخاب را با توجه به نیازت انجام بده.\n\n<b>نسخه‌های دیگر را فراموش نکن.</b> منتقل کردن یک فایل به پوشهٔ قفل‌شده، کپی‌های قبلی، نسخهٔ ویرایش‌شده یا نسخه‌ای را که به کسی فرستاده‌ای یکجا حذف نمی‌کند. اگر هدفت حریم خصوصی است، محل آن نسخه‌ها را جدا بررسی کن."
-  }
- },
- {
-  "at": "2026-12-08T14:26:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/docs/answer/6388102?hl=en",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "اینترنت قطع می‌شود؟ فایل گوگل‌داکس را از قبل برای کار آفلاین آماده کن",
-   "body": "وقتی اینترنت قطع شده، تازه روشن‌کردن دسترسی آفلاین کمکی نمی‌کند. اگر قرار است فایل جلسه یا متن پروژه در مسیر همراهت باشد، پیش از حرکت یک بار همین آزمایش را انجام بده.\n\n<b>۱. با حساب و مرورگر درست وارد شو.</b> از Chrome یا Edge در حالت عادی استفاده کن، نه ناشناس. در نسخهٔ وب Drive، Settings → Offline را روشن کن. ممکن است لازم باشد افزونهٔ Google Docs Offline را فعال یا نصب کنی.\n\n<b>۲. خودِ فایل را مشخص کن.</b> در صفحهٔ اصلی Docs، Sheets یا Slides از منوی کنار فایل، Available offline را بزن. برای اسنادی که لازم داری به ذخیره‌شدن خودکار فایل‌های اخیر تکیه نکن.\n\n<b>۳. بی‌اینترنت تست کن.</b> روی یک سند آزمایشی، ارتباط را قطع کن، فایل را باز کن و یک جمله اضافه کن. بعد از وصل‌شدن، همگام‌شدن را بررسی کن. اگر فایل کاری مشترک است، نسخهٔ آنلاین را هم باز کن تا مطمئن شوی آخرین تغییر رسیده.\n\nاین مسیر برای فایل‌های بومی Docs، Sheets و Slides است. اگر فقط نسخهٔ خواندنی لازم داری، یک PDF از قبل ذخیره کن."
-  }
- },
- {
-  "at": "2026-12-08T14:27:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-euro/guide/personal-safety/-ips2aad835e1/web",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "چه کسی هنوز به اطلاعات آیفونت دسترسی دارد؟ مرور اشتراک‌گذاری با Safety Check",
-   "body": "اگر تنظیمات اشتراک‌گذاری را مدت‌ها پیش انجام داده‌ای و حالا یادت نیست چه چیزی با چه کسی مشترک است، قبل از خاموش‌کردن یک‌جای همه‌چیز، فهرست را مرور کن. در آیفون سازگار، Settings → Privacy & Security → Safety Check مسیر شروع است.\n\n<b>برای بررسی عادی:</b> Manage Sharing & Access را باز کن. اول افرادی را که می‌شناسی مرور کن و ببین چه اطلاعاتی مشترک است. بعد سراغ دسترسی برنامه‌ها و دستگاه‌های حساب برو. تصمیم به قطع دسترسی را موردی بگیر، نه صرفاً چون موردی در لیست دیده می‌شود.\n\n<b>برای موقعیت فوری:</b> Emergency Reset برای توقف سریع اشتراک‌گذاری‌های تحت پوشش طراحی شده. اگر تغییرات ممکن است طرف مقابل را متوجه کند و خطر بسازد، اول شرایط امن و شیوهٔ کمک گرفتن را در نظر بگیر.\n\n<b>بیرون از آیفون را هم چک کن.</b> Safety Check تنظیمات حساب‌های غیر اپل یا اشتراک‌گذاری در همهٔ سرویس‌های دیگر را مدیریت نمی‌کند. برای پیام‌رسان، شبکهٔ اجتماعی یا سرویس ابری جدا، سراغ تنظیمات همان سرویس برو."
-  }
- },
- {
-  "at": "2026-12-08T14:28:00Z",
-  "cat": "free",
-  "source": "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "فایرفاکس ۱۶۲ لینک را تمیزتر کپی می‌کند؛ کدام میان‌بر باید تنظیم شود؟",
-   "body": "موزیلا در نسخهٔ ۱۶۲ که ۸ دسامبر عرضه شد، رفتار میان‌بر کپی نشانیِ برگهٔ فعلی را تغییر داده: هنگام کپی، پارامترهای رهگیریِ قابل‌تشخیص حذف می‌شوند. اگر زیاد لینکِ مقاله و آموزش می‌فرستی، نتیجه می‌تواند خواناتر باشد.\n\n<b>چطور امتحانش کنی؟</b> اول نسخه را در About Firefox ببین. در نوار آدرس about:keyboard را باز کن، مسیر مربوط به میان‌بر کپی URL برگهٔ فعلی را پیدا کن و کلید دلخواهت را تعیین کن. برای این کار میان‌بر پیش‌فرضی تعیین نشده.\n\n<b>آزمایش دو نسخه:</b> نشانی همان صفحه را یک بار مثل قبل از نوار آدرس کپی کن و یک بار با میان‌بر جدید. هر دو را در یک یادداشت ساده بچسبان و مقایسه کن. قبل از فرستادن، لینک جدید را باز کن و مطمئن شو همچنان همان صفحه و همان گزینه‌های لازم را نشان می‌دهد.\n\nهر چیزی بعد از علامت سؤال رهگیری نیست؛ بعضی پارامترها انتخاب محصول یا نتیجهٔ جست‌وجو را مشخص می‌کنند. لینک دعوت، پرداخت یا دسترسی خصوصی را برای امتحان پخش نکن. اگر این ترفند به دردت خورد، نکته‌های کوتاه مرورگر را هم از دکمهٔ عضویت در تلگرام دنبال کن."
-  }
- },
- {
-  "at": "2026-12-09T13:52:00Z",
-  "cat": "news",
-  "source": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "خانهٔ فضانوردان روی ماه را چه کسی می‌سازد؟ جزئیات توافق ناسا و ایتالیا",
-   "body": "ناسا ۸ دسامبر اعلام کرد با آژانس فضایی ایتالیا برای ماژول اقامت چندمنظورهٔ ماه توافق کرده. ارزش خبر در تقسیم کار است: ایتالیا طراحی و توسعهٔ ماژول را برعهده می‌گیرد و ناسا آن را با سامانه‌های مأموریت یکپارچه می‌کند، پرتاب می‌کند و به سطح ماه می‌رساند.\n\n<b>۳۰ روز یعنی چه؟</b> طبق اطلاعیه، فضانوردان آمریکایی و شرکای بین‌المللی می‌توانند تا ۳۰ روز در این ماژول اقامت کنند. این عدد دربارهٔ ظرفیت اقامت در ماژول است، نه تاریخ پرتاب یا مدت قطعی اولین مأموریت.\n\n<b>قدم بعدی را کجا ببینیم؟</b> توافق، مسئول ساخت و تحویل را مشخص می‌کند. تا وقتی ناسا برنامهٔ مأموریت را اعلام نکرده، تاریخ قطعی فرود یا خدمه را از این خبر نتیجه نگیریم. برای دنبال‌کردن پیشرفت، فرق بین «توافق»، «آماده‌بودن سخت‌افزار» و «تحویل روی ماه» را در اطلاعیه‌های بعدی نگه دار."
-  }
- },
- {
-  "at": "2026-12-09T13:53:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-asia/guide/iphone/iph62000de98/26/ios/26",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "دوربین آیفون هر بار تنظیم دلخواهت را فراموش می‌کند؟ این آزمایش را انجام بده",
-   "body": "اگر برای ضبط ریلز هر بار دوربین را باز می‌کنی و دوباره به حالت Video می‌روی، می‌توانی از آیفون بخواهی بعضی تنظیمات آخر را نگه دارد. این کار وضوح دوربین را زیاد نمی‌کند؛ فقط آماده‌سازی ضبط را کوتاه‌تر می‌کند.\n\n<b>فقط چیزی را که لازم داری نگه دار.</b> به Settings → Camera → Preserve Settings برو. Camera Mode را روشن کن تا آخرین حالت انتخابی بماند. بسته به مدل، گزینه‌های دیگری برای حفظ آخرین انتخاب هم وجود دارد. همه را با هم روشن نکن؛ اول ببین کدام رفتار در کار خودت وقت می‌گیرد.\n\n<b>قبل از ضبط اصلی چک کن.</b> حالت Video را انتخاب کن، Camera را ببند و دوباره باز کن. ده ثانیه ویدیوی آزمایشی بگیر و قاب، صدا و نور را ببین. اگر بیشتر عکس می‌گیری و ماندن دوربین روی Video اذیتت کرد، همان گزینهٔ Camera Mode را خاموش کن."
-  }
- },
- {
-  "at": "2026-12-09T13:54:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/photos/answer/6128850?co=GENIE.Platform%3DAndroid&hl=en",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "قبل از فرستادن اسکرین‌شات، این سه بخش را از تصویر حذف کن",
-   "body": "ممکن است وسط تصویر فقط یک خطای ساده دیده شود، اما بالای صفحه اعلان پیام، کنار تصویر نام حساب و پایینش بخشی از یک شماره یا لینک دعوت مانده باشد. قبل از فرستادن برای پشتیبانی یا انتشار در کانال، تصویر را یک بار مثل مخاطب نگاه کن.\n\n<b>۱. حاشیه را ببر.</b> در Google Photos گزینهٔ Crop را بزن و فقط بخش لازم برای توضیح مسئله را نگه دار. نوار اعلان یا تب‌های نامربوط معمولاً لازم نیستند.\n\n<b>۲. وسط تصویر را جدا بررسی کن.</b> در نسخه‌ای که Markup و Redact دارد، اسم و شناسهٔ غیرضروری را بپوشان. برای عدد حساس بهتر است آن بخش را کامل ببری یا با پوشش مات بپوشانی، نه اینکه یک خط کم‌رنگ روی آن بکشی.\n\n<b>۳. فایل خروجی را باز کن.</b> یک کپی ذخیره کن و روی آن زوم کن. همان کپی ویرایش‌شده را بفرست، نه نسخهٔ اصلی را. پیام‌های خصوصی و کدهای یک‌بارمصرف اصلاً لازم نیست در عکس باشند."
-  }
- },
- {
-  "at": "2026-12-09T13:55:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/mail/answer/7674059/send-and-open-confidential-emails-computer",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "ایمیل محرمانهٔ جیمیل چه چیزهایی را محدود می‌کند، و چه چیزهایی را نه؟",
-   "body": "در Gmail، Confidential mode زمانی به درد می‌خورد که می‌خواهی دسترسی به یک پیام مدت‌دار باشد. در پنجرهٔ نوشتن ایمیل روی آیکن مربوط به حالت محرمانه بزن، انقضا را تعیین کن و قبل از ارسال گیرنده و روش بازکردن پیام را بازبینی کن.\n\n<b>چه چیزی محدود می‌شود؟</b> جیمیل گزینه‌های عادی فوروارد، کپی، چاپ و دانلود را برای گیرنده محدود می‌کند. اگر قبل از انقضا نظرت عوض شد، می‌توانی پیام را در Sent باز کنی و Remove access را بزنی.\n\n<b>چه چیزی محدود نمی‌شود؟</b> کسی که پیام را می‌بیند می‌تواند از صفحه عکس بگیرد. حذف دسترسی هم نسخه‌ای را که قبلاً ثبت شده از دستگاه دیگران پاک نمی‌کند. اگر نباید گیرنده یک داده را ببیند، راه‌حل مطمئن این است که آن داده را اصلاً در ایمیل نگذاری.\n\n<b>آزمایش:</b> اول روی یک پیام بدون اطلاعات حساس امتحان کن تا مسیر دسترسی و برداشتن آن را ببینی."
-  }
- },
- {
-  "at": "2026-12-09T13:56:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows?authuser=0",
-  "posted": true,
-  "site_only": true,
-  "caption": "",
-  "site": {
-   "title": "موقع ضبط صفحه، اعلان‌ها را بی‌صدا کن بدون اینکه هر برنامه را جدا ببندی",
-   "body": "قبل از ضبط آموزشی، یک اعلان بانکی یا پیام شخصی ممکن است برای لحظه‌ای روی تصویر بیفتد. در ویندوز، Settings → System → Notifications را باز کن و Do not disturb را روشن کن. می‌توانی برای بعضی وضعیت‌ها یا ساعت‌ها آن را خودکار هم تنظیم کنی.\n\n<b>استثناها را چک کن.</b> از Set priority notifications ببین چه تماس، یادآوری یا برنامه‌ای می‌تواند هنوز اعلان نشان بدهد. برای فیلم گرفتن، فهرست مجاز را محدود نگه دار. این تنظیم به‌خودی‌خود پنجره‌ها یا نام فایل‌هایی را که از قبل بازند پنهان نمی‌کند.\n\n<b>با یک کلیپ آزمایشی مطمئن شو.</b> ده ثانیه از فضای خالی ضبط کن و یک اعلان آزمایشی بی‌اهمیت بفرست. بعد تصویر را پخش کن تا ببینی چیزی روی صفحه نیفتاده. پس از ضبط اگر منتظر پیام مهمی هستی، حالت را خاموش کن و مرکز اعلان‌ها را مرور کن."
-  }
- },
- {
-  "at": "2026-12-09T14:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/google-workspace-individual/answer/11608416",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>برای هماهنگی جلسه، چند بار «فلان ساعت خوبی؟» نفرست</b>\n\nاگر حساب گوگل تو Appointment schedules دارد، ساعت‌های آزاد را در تقویم تعریف کن و لینک رزرو را بده. اول خودت صفحهٔ رزرو را باز کن و منطقهٔ زمانی و مدت جلسه را چک کن. قابلیت‌های اضافی ممکن است به نوع حساب بستگی داشته باشند.\n\n<a href=\"https://support.google.com/google-workspace-individual/answer/11608416\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-09T15:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/102188",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>یه اپ کی به دوربین یا مکان دست زده؟</b>\n\nدر Settings → Privacy &amp; Security گزینهٔ App Privacy Report را روشن کن. گزارش از زمان روشن‌شدن جمع می‌شود و می‌تواند زمان استفاده از بعضی حسگرها و دامنه‌های تماس‌گرفته‌شده را نشان دهد. دیدن یک دامنه به‌تنهایی دلیل جاسوسی نیست.\n\n<a href=\"https://support.apple.com/en-ie/102188\">منبع رسمی</a>",
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/privacy.jpg"
- },
- {
-  "at": "2026-12-09T15:40:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>ویندوز شب‌ها رنگ صفحه رو گرم‌تر کنه؟</b>\n\nاز Settings → System → Display → Night light برنامهٔ شبانه بساز. برای مطالعه امتحانش کن؛ موقع اصلاح رنگ عکس یا ویدیو خاموشش کن تا رنگی را که واقعاً قرار است منتشر کنی بهتر ببینی.\n\n<a href=\"https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows\">منبع رسمی</a>",
-  "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/night.mp4",
-  "video_max": 8
- },
- {
-  "at": "2026-12-09T16:20:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-us/111106",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>تماس ناشناس رو نمی‌خوای جواب بدی؟ حواست به تماس پیک هم باشه</b>\n\nدر تنظیمات Phone، گزینهٔ Screen Unknown Callers را ببین. اگر Silence را فعال کنی، تماس شماره‌های ذخیره‌نشده می‌تواند بی‌صدا به پیام‌گیر برود. قبل از فعال‌سازی، شماره‌هایی را که منتظرشان هستی ذخیره کن و روی گزینه‌های وابسته به منطقه حساب قطعی نکن.\n\n<a href=\"https://support.apple.com/en-us/111106\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-09T17:00:00Z",
-  "cat": "free",
-  "source": "https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>ایمیل رسیدها رو خودکار توی یه پوشه بریز</b>\n\nدر Thunderbird یک Message Filter بر اساس فرستنده یا عنوان بساز و مقصد را پوشهٔ «رسیدها» بگذار. اول با یک ایمیل معمولی امتحانش کن؛ شرط خیلی کلی ممکن است ایمیل نامربوط را هم از صندوق ورودی جابه‌جا کند.\n\n<a href=\"https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters\">منبع رسمی</a>",
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/mail.jpg"
- },
- {
-  "at": "2026-12-09T17:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/photos/answer/7378858?co=GENIE_PLATFORM%3DAndroid&hl=en",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>همهٔ گالری رو برای یک نفر باز نکن</b>\n\nدر Google Photos، Partner Sharing برای اشتراک پیوسته است، نه فرستادن یک عکس. برای یک سفر یا مهمانی، یک آلبوم مشخص انتخاب بهتری است اگر نمی‌خواهی عکس‌های بعدی و نامربوط هم وارد اشتراک شوند. تنظیمات فعلی را پیش از تأیید مرور کن.\n\n<a href=\"https://support.google.com/photos/answer/7378858?co=GENIE_PLATFORM%3DAndroid&amp;hl=en\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T05:00:00Z",
-  "cat": "ai",
-  "source": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "🤖 <b>از گوگل آنالیتیکس بپرس کدوم صفحه بازدید آورد</b>\n\nگوگل در مطلب ۸ دسامبر چند کاربرد Ask Advisor را برای مرور آمار سال نشان داده. اگر ابزار در حساب تو فعال است، یک سؤال با بازهٔ دقیق بپرس و عدد را با گزارش اصلی تطبیق بده. رشد بازدید یک صفحه به‌تنهایی دلیل رشد فروش نیست.\n\n<a href=\"https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T05:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/guide/iphone/iph6d01d862/27/ios/27",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>یه جواب تکراری رو با چند حرف روی آیفون تایپ کن</b>\n\nدر Settings → General → Keyboard → Text Replacement برای جملهٔ پرکاربردت یک میان‌بر نامعمول بگذار؛ مثلاً «رسخ» برای «رسید، ممنون. بررسی می‌کنم.» اول در Notes امتحانش کن؛ از یک کلمهٔ معمول به‌عنوان میان‌بر استفاده نکن.\n\n<a href=\"https://support.apple.com/en-ie/guide/iphone/iph6d01d862/27/ios/27\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T06:20:00Z",
-  "cat": "free",
-  "source": "https://learn.microsoft.com/en-us/windows/powertoys/always-on-top",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>ماشین‌حساب پشت پنجره‌ها گم می‌شه؟ بالای همه نگهش دار</b>\n\nاگر PowerToys نصب داری، Always On Top را فعال کن. وقتی ماشین‌حساب پنجرهٔ فعال است Win+Ctrl+T بزن. برای آزاد کردن دوباره همان کلیدها را بزن. لازم نیست برنامه‌ات حالت خاصی برای این کار داشته باشد.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/always-on-top\">منبع رسمی</a>",
-  "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/top.mp4",
-  "video_max": 8
- },
- {
-  "at": "2026-12-10T07:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/pixelphone/answer/7444033?hl=en-AS",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>روی پیکسل آدرس رو ببین و هم‌زمان پیام بنویس</b>\n\nدر صفحهٔ برنامه‌های اخیر، آیکن برنامهٔ اول و بعد Split screen را بزن؛ برنامهٔ دوم را انتخاب کن. اگر گزینه نمی‌آید، ممکن است برنامه یا نسخهٔ دستگاهت از آن پشتیبانی نکند.\n\n<a href=\"https://support.google.com/pixelphone/answer/7444033?hl=en-AS\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T07:40:00Z",
-  "cat": "games",
-  "source": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "🎮 <b>ساسکواچ تنها نمی‌مونه؛ آپدیت Apple Arcade چه روزی میاد؟</b>\n\nاپل ۸ دسامبر اعلام کرد قابلیت Imaginary Friends برای Sneaky Sasquatch در ۱۵ دسامبر اضافه می‌شود تا بتوانی در Sasquatch Valley با دوستان بازی کنی. این تاریخ اعلام‌شدهٔ آپدیت است، نه خبر فعال‌شدنش امروز.\n\n<a href=\"https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T08:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/docs/answer/78413?hl=en",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>کارهای عقب‌افتاده توی جدول گم نشن</b>\n\nدر Google Sheets ستون وضعیت را انتخاب کن، Format → Conditional formatting را باز کن و برای متن دقیق «عقب‌افتاده» یک رنگ بگذار. این قانون فقط ظاهر سلول را عوض می‌کند؛ اگر متن غلط باشد رنگ هم ظاهر نمی‌شود.\n\n<a href=\"https://support.google.com/docs/answer/78413?hl=en\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T09:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/111795",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>می‌خوای یه عکس نشون بدی و گوشی توی همون برنامه بمونه؟</b>\n\nدر Accessibility قابلیت Guided Access و رمز خروجش را تنظیم کن. برنامهٔ مدنظر را باز کن و از میان‌بر دسترسی‌پذیری برای شروع استفاده کن. اول ورود و خروج را خودت امتحان کن؛ قفل یک برنامه لزوماً جلوی دیدن محتوای دیگر داخل همان برنامه را نمی‌گیرد.\n\n<a href=\"https://support.apple.com/en-ie/111795\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T09:40:00Z",
-  "cat": "ai",
-  "source": "https://support.google.com/gemini/answer/16047321?hl=en-6",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "🤖 <b>پیش‌نویس Gemini رو برای اصلاح به داکس ببر</b>\n\nبرای متن ساخته‌شده در Canvas نسخهٔ وب، گزینهٔ Export to Docs را بزن تا ادامهٔ اصلاح در یک سند انجام شود. برای متن گروهی، قبل از اشتراک‌گذاری بررسی کن چه اطلاعاتی داخلش مانده و چه کسی به سند دسترسی دارد.\n\n<a href=\"https://support.google.com/gemini/answer/16047321?hl=en-6\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T10:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/chrome/answer/2391819",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>تب‌های یک پروژه رو با یک کلیک جمع کن</b>\n\nروی تب راست‌کلیک کن و Add tab to group را بزن. به گروه اسم بده و تب‌های همان پروژه را داخلش بکش. کلیک روی اسم گروه فقط آن را جمع می‌کند؛ با Delete group اشتباه نگیر.\n\n<a href=\"https://support.google.com/chrome/answer/2391819\">منبع رسمی</a>",
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/chrome.jpg"
- },
- {
-  "at": "2026-12-10T11:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/translate/answer/6142473?hl=en-YT",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>ترجمهٔ بدون اینترنت؛ قبل از بیرون رفتن تستش کن</b>\n\nدر Google Translate برای زبان‌هایی که علامت دانلود دارند، بستهٔ زبان لازم را با اینترنت بگیر. یک جمله را در حالت پرواز امتحان کن. پشتیبانی آفلاین همهٔ زبان‌ها و همهٔ حالت‌ها یکسان نیست.\n\n<a href=\"https://support.google.com/translate/answer/6142473?hl=en-YT\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T11:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/accounts/answer/1187538?hl=en-GB",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>اگر گوشیِ تأیید دومرحله‌ای دستت نبود چی؟</b>\n\nاگر Google 2-Step Verification فعاله، Backup codes را از قسمت امنیت بگیر و یک نسخهٔ امن خارج از همان گوشی نگه دار. هر کد برای یک‌بار استفاده است؛ اسکرین‌شاتش را برای کسی نفرست.\n\n<a href=\"https://support.google.com/accounts/answer/1187538?hl=en-GB\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T12:20:00Z",
-  "cat": "mobile",
-  "source": "https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>برای شروع چت در Signal لازم نیست شماره‌ات رو به طرف بدی</b>\n\nنام کاربری دقیق یا لینک آن را بده و در Settings → Privacy → Phone Number مشخص کن چه کسی شماره‌ات را می‌بیند یا با شماره پیدایت می‌کند. نام کاربری جای شمارهٔ لازم برای ثبت‌نام را نمی‌گیرد.\n\n<a href=\"https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames\">منبع رسمی</a>",
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/signal.jpg"
- },
- {
-  "at": "2026-12-10T13:00:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/docs/answer/11528737?co=GENIE.Platform%3DDesktop&hl=en",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>جدول عریض توی داکس جا نمی‌شه؟ حالت بدون صفحه رو ببین</b>\n\nاگر سند برای خواندن روی صفحه است، File → Page setup → Pageless را امتحان کن. قبل از تحویل نسخهٔ چاپی دوباره Pages را مرور کن، چون صفحه‌بندی صحنهٔ چاپ با نمای پیوسته فرق دارد.\n\n<a href=\"https://support.google.com/docs/answer/11528737?co=GENIE.Platform%3DDesktop&amp;hl=en\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T13:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-euro/guide/iphone/iph80ba26e1f/ios",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>لیست خرید آیفون رو بر اساس بخش فروشگاه مرتب کن</b>\n\nدر Reminders یک فهرست از نوع Groceries بساز و چند قلم اضافه کن تا دسته‌بندی خودکار را ببینی. اگر یک جنس جای اشتباهی رفت جابه‌جایش کن. عملکرد دسته‌بندی ممکن است با زبان دستگاه متفاوت باشد.\n\n<a href=\"https://support.apple.com/en-euro/guide/iphone/iph80ba26e1f/ios\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T13:50:00Z",
-  "cat": "iran",
-  "source": "https://li.neshan.org/blog/free-map-service-for-startups/",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "نقشهٔ پایهٔ نشان برای کسب‌وکارهای نوپا؛ چطور درخواست بدیم؟",
-   "body": "اگر برای سایت یا اپت فقط نمایش نقشه لازم داری، مثلاً می‌خوای شعبه‌ها یا محدودهٔ ارسال را نشان بدهی، نشان برای تیم‌های نوپا اعتبار حمایتی در نظر گرفته. طبق اعلام ۱۴ آذر، مبلغ ثابت و یکسانی برای همه اعلام نشده و اعتبار با نیاز و مرحلهٔ رشد کسب‌وکار تعیین می‌شود.\n\n<b>از کجا شروع کنیم؟</b> در پنل توسعه‌دهندگان نشان ثبت‌نام و احراز هویت کن. از بخش پشتیبانی، «ثبت درخواست جدید» را باز کن و درخواست استفادهٔ رایگان از نقشه بده. اگر پذیرفته شد، از نمونه‌ها و راهنمای SDK برای اضافه کردن نقشه استفاده کن.\n\n<b>چه چیزی را قبل از شروع بپرسی؟</b> اگر محصولت باید مسیر بسازد یا آدرس را به مختصات تبدیل کند، پوشش این خدمات را جداگانه بپرس. برای روشن شدن نیاز، در درخواستت بنویس نقشه کجای محصول دیده می‌شود و مصرف تقریبی‌ات چقدر است. این پیشنهاد برای دقیق‌تر شدن درخواست است، نه شرط رسمی ثبت آن."
-  }
- },
- {
-  "at": "2026-12-10T13:51:00Z",
-  "cat": "news",
-  "source": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "ناسا چطور احتمال سرمای شدید را چند هفته جلوتر بررسی می‌کند؟",
-   "body": "برای تصمیمی مثل آماده‌کردن شبکهٔ برق، دانستن ساعت شروع سرما تنها سؤال نیست. گاهی از چند هفته قبل، همین که احتمال یک موج سرمای غیرعادی بالاتر از معمول باشد، به تصمیم‌گیرها فرصت بررسی می‌دهد. ناسا ۹ دسامبر از نسخهٔ تازهٔ مدل میان‌مدت S2S گفت.\n\n<b>آب اقیانوس چرا مهم است؟</b> تغییر دمای آب و مقدار برف روی زمین می‌تواند مدت بیشتری از یک الگوی جوی روزانه دوام بیاورد. مدل از مشاهدات ماهواره‌ای و داده‌های دیگر استفاده می‌کند و چند شبیه‌سازی را با شرایط اولیهٔ کمی متفاوت اجرا می‌کند تا دامنهٔ نتایج ممکن را بسنجد.\n\n<b>یک نمونه از گزارش:</b> در بازآزمایی سرمای شدید تگزاس در سال ۲۰۲۱، خروجی مدل از سه هفته قبل احتمال رویداد را حدود ۴۰ درصد نشان داد؛ احتمال تاریخی حدود ۵ درصد بود. این بررسی بعد از رویداد انجام شده، و حتی ۴۰ درصد هم به معنی پیش‌بینی قطعی آن سرمای خاص نیست."
-  }
- },
- {
-  "at": "2026-12-10T13:52:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/drive/answer/2409045",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "PDF اصلاح شد؟ همان فایل را در گوگل‌درایو به‌روزرسانی کن",
-   "body": "فرض کن برای یک تیم لینک کاتالوگ را فرستادی و حالا یک جدول داخل PDF غلط درآمده. اگر فایل دوم را جداگانه بارگذاری کنی، آدم‌ها ممکن است همچنان نسخهٔ اول را باز کنند. به‌جای ساختن فایل مستقل، نسخهٔ تازه را برای همان فایل قبلی بارگذاری کن.\n\n<b>در نسخهٔ وب Drive:</b> فایل را انتخاب کن، از منوی More سراغ File information و Manage versions برو و Upload new version را بزن. بعد از بارگذاری، همان فایل را دوباره باز کن و مثلاً شمارهٔ نسخه یا صفحهٔ تغییرکرده را بررسی کن.\n\n<b>نسخهٔ قبلی مهم است؟</b> در Manage versions می‌توانی روی نسخهٔ لازم Keep forever بگذاری یا آن را دانلود کنی. گوگل می‌گوید نسخه‌های عادی ممکن است پس از ۳۰ روز یا وجود ۱۰۰ نسخهٔ جدیدتر حذف شوند. تاریخچهٔ خودِ Docs و Sheets جداست."
-  }
- },
- {
-  "at": "2026-12-10T13:53:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-gb/accounts-billing/security/sign-in-options-in-windows",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "وقتی از میز دور می‌شی، گوشی می‌تونه به قفل ویندوز کمک کنه",
-   "body": "اگر کامپیوتر مشترک یا صفحه‌نمایش رو به راهرو داری، باز ماندن یک پنجرهٔ کاری حتی برای چند ثانیه دردسرساز است. Dynamic Lock در ویندوز از اتصال بلوتوث گوشیِ جفت‌شده استفاده می‌کند تا پس از دور شدن، رایانه را قفل کند.\n\n<b>راه‌اندازی:</b> گوشی را از تنظیمات Bluetooth &amp; devices با رایانه جفت کن. بعد در Settings → Accounts → Sign-in options، بخش Dynamic lock را باز کن و اجازهٔ قفل خودکار هنگام دور بودن را فعال کن.\n\n<b>یک بار عمداً آزمایش کن:</b> گوشی را همراه ببر و برای بررسی نتیجه به میز برگرد. قفل شدن آنی نیست و اگر گوشی روی میز بماند، این روش کمکی نمی‌کند. اگر خروج فوری است یا چیزی حساس روی صفحه است، از میان‌بر Windows + L استفاده کن."
-  }
- },
- {
-  "at": "2026-12-10T13:54:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "قبل از روشن کردن پاک‌سازی خودکار ویندوز، این سه جا را بخوان",
-   "body": "ممکن است علت پر شدن درایو ویندوز فایل‌های موقت باشد، یا دانلودهای بزرگی که هنوز لازمشان داری. Storage Sense می‌تواند بخشی از پاک‌سازی را خودکار کند، اما اول باید مشخص کنی چه چیزهایی اجازهٔ حذف یا تغییر دارند.\n\n<b>مسیر:</b> Settings → System → Storage → Storage Sense. قبل از شروع، سه گزینه را مرور کن: زمان خالی شدن سطل بازیافت، پاک کردن فایل‌های Downloads، و آنلاین‌ماندن نسخهٔ محلی فایل‌های ابری. فایل‌های Downloads تا وقتی سیاست حذف را تنظیم نکنی به‌صورت پیش‌فرض پاک نمی‌شوند.\n\n<b>برای شروع:</b> اگر هنوز فایلی را از سطل بازیافت لازم داری، اول برگردانش. دانلودهای مهم را از پوشهٔ موقت کار جدا کن، و فایل‌های ابری لازم برای کار آفلاین را در سرویس خود با گزینهٔ نگه‌داری روی دستگاه مشخص کن. بعد از اولین اجرا، از صفحهٔ Storage ببین کدام بخش تغییر کرده."
-  }
- },
- {
-  "at": "2026-12-10T14:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/youtube/answer/14106294?co=GENIE.Platform%3DAndroid&hl=en-80",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>صدای یوتیوب یهو بلند می‌شه؟ این گزینه رو چک کن</b>\n\nدر تنظیمات همان ویدیو Stable volume را پیدا کن. اختلاف بخش‌های آرام و بلند را کم می‌کند. روی بعضی ویدیوها گزینه قابل‌استفاده نیست؛ برای موسیقی می‌توانی روشن و خاموش بودنش را مقایسه کنی.\n\n<a href=\"https://support.google.com/youtube/answer/14106294?co=GENIE.Platform%3DAndroid&amp;hl=en-80\">منبع رسمی</a>",
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/volume.jpg"
- },
- {
-  "at": "2026-12-10T15:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.mozilla.org/en-US/kb/relay-masks-android",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>برای یک ثبت‌نام، ایمیل اصلی‌ت رو منتشر نکن</b>\n\nدر فایرفاکس اندروید سازگار، با حساب موزیلا که Relay روی آن فعال است، ببین هنگام وارد کردن ایمیل گزینهٔ ماسک داری یا نه. ماسک ایمیل را به صندوق خودت هدایت می‌کند. برای حساب مهم، مطمئن شو دسترسی به ماسک را از دست نمی‌دهی.\n\n<a href=\"https://support.mozilla.org/en-US/kb/relay-masks-android\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T15:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/maps/answer/1628031?co=GENIE.Platform%3DAndroid&hl=en",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>گوگل‌مپ فاصلهٔ مستقیم دو نقطه رو هم می‌گه</b>\n\nدر اندروید روی نقطهٔ شروع نگه دار، Measure distance را بزن و نقطهٔ دوم را مشخص کن. این عدد مسیر رانندگی نیست؛ برای اندازه‌گیری یک مسیر شکسته چند نقطه اضافه کن.\n\n<a href=\"https://support.google.com/maps/answer/1628031?co=GENIE.Platform%3DAndroid&amp;hl=en\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T16:20:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-euro/guide/iphone/iph07c867f28/27/ios/27",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>روی آیفون یه الگوی ویبرهٔ مخصوص بساز</b>\n\nدر Settings → Sounds &amp; Haptics یکی از صداها و سپس Haptics را بزن. با Create New Vibration ریتم خودت را بساز و امتحانش کن. لازم نیست برای عوض کردن ریتم لرزش فایل صوتی نصب کنی.\n\n<a href=\"https://support.apple.com/en-euro/guide/iphone/iph07c867f28/27/ios/27\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T17:00:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>متن توی اسکرین‌شات ویندوز رو دوباره تایپ نکن</b>\n\nاسکرین‌شات را در Snipping Tool باز کن و Text actions را بزن؛ بعد متن لازم را کپی کن. اعداد، فاصله‌ها و حروف شبیه هم را با تصویر مقایسه کن، مخصوصاً اگر کد یا شناسه است.\n\n<a href=\"https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-10T17:40:00Z",
-  "cat": "games",
-  "source": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "🎮 <b>برنده‌های اپ‌استور یه دستهٔ مشترک ندارن</b>\n\nدر فهرست جوایز ۲۰۲۶ اپل، برنده‌ها بر اساس دستگاه و دسته معرفی شده‌اند. اگر دنبال بازی گوشی هستی، مستقیم سراغ دستهٔ بازی آیفون برو؛ همهٔ گزینه‌های فهرست برای یک دستگاه یا با قیمت یکسان نیستند.\n\n<a href=\"https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-11T05:25:00Z",
-  "cat": "free",
-  "source": "https://metto.ir/map?lang=fa",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Tehran%2C_Subway_station.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "نقشهٔ آنلاین متروی تهران؛ قبل از حرکت ایستگاه تعویض خط را پیدا کن",
-   "body": "وقتی دو خط مترو روی نقشه از کنار هم رد می‌شوند، الزاماً ایستگاه مشترک ندارند. برای سفری که باید وسط راه خط عوض کنی، اول در نقشهٔ آنلاین ایستگاه مبدأ و مقصد را پیدا کن. شماره و رنگ هر دو خط را یادداشت کن و محل تعویض خط را روی نقشه بررسی کن.\n\nاگر مقصدت یک انشعاب است، نام ایستگاه انتهایی جهت حرکت را با تابلوی سکو مقایسه کن. برای مسیرهای جدید یا تغییر ساعت، اطلاعیهٔ بهره‌بردار و تابلوهای ایستگاه را ملاک بگیر؛ نقشهٔ آنلاین به‌خودی‌خود گزارش زندهٔ اختلال نیست.\n\nعکس آرشیوی ایستگاه حسین‌آباد: <a href=\"https://commons.wikimedia.org/wiki/File:Tehran%2C_Subway_station.jpg\">Mehrraz</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:26:00Z",
-  "cat": "free",
-  "source": "https://air.tehran.ir/",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tehran_Clean_Air_21_%282025_-_Tehran_Picture_Agency%29.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "شاخص هوای تهران را با عدد محله اشتباه نگیر",
-   "body": "یک عدد برای کل تهران، شرایط تک‌تک خیابان‌ها را نشان نمی‌دهد. اگر می‌خواهی دادهٔ آنلاین را مقایسه کنی، در درگاه شرکت کنترل کیفیت هوا علاوه بر شاخص کلی، نام ایستگاه و زمان ثبت را ببین. ایستگاه نزدیک‌تر معمولاً برای بررسی محلی نقطهٔ شروع بهتری است، ولی لزوماً شرایط دقیق خیابان تو را اندازه نمی‌گیرد.\n\nاعداد را فقط با بازهٔ یکسان مقایسه کن: یک عدد برخط و شاخص ۲۴ ساعته پاسخ یک سؤال نیستند. اگر برای ایستگاهی داده‌ای ثبت نشده، جای خالی را به معنی هوای پاک نگیر. عکس بالای مطلب آرشیوی است و وضعیت امروز را نشان نمی‌دهد.\n\nعکس آرشیوی تهران، ۲۰۲۵: <a href=\"https://commons.wikimedia.org/wiki/File:Tehran_Clean_Air_21_%282025_-_Tehran_Picture_Agency%29.jpg\">شایان مهرابی، آرش نجاری و محسن ابوالقاسم / آژانس عکس تهران</a>، <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:27:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_ThinkPad_USB_TrackPoint_keyboard.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "Win + Z؛ به‌جای جابه‌جایی پنجره‌ها، برایشان جا تعیین کن",
-   "body": "برای اینکه هم‌زمان متن و منبعش را ببینی، پنجرهٔ متن را فعال کن و در ویندوز ۱۱ کلید Windows و Z را بزن. از چیدمان‌ها یکی را انتخاب کن، پنجره را در بخش مناسب بگذار و برای بخش دیگر، مرورگر یا فایل مرجع را انتخاب کن.\n\nبرای وارد کردن عددها یک چیدمان نصف‌به‌نصف معمولاً کفایت می‌کند. اگر گزارش یا PDF فضای بیشتری می‌خواهد، طرح نامتقارن را امتحان کن. تعداد طرح‌هایی که می‌بینی به اندازهٔ صفحه و پنجره بستگی دارد. اگر فقط چپ و راست می‌خواهی، Windows + فلش چپ یا راست راه مستقیم‌تری است.\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_USB_TrackPoint_keyboard.jpg\">Takeshi Kuboki</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:28:00Z",
-  "cat": "free",
-  "source": "https://www.usb.org/cable_connector",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/90/P059724-370222.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "روی کابل USB-C فقط وات را نبین؛ سرعت داده سؤال جداگانه‌ای است",
-   "body": "کابلی که با آن گوشی را شارژ می‌کنی ممکن است برای انتقال یک آرشیو بزرگ انتخاب خوبی نباشد. پشتیبانی از توان شارژ و نرخ انتقال داده دو مشخصهٔ جداگانه‌اند. برای خرید یا عیب‌یابی، مشخصات کابل را جدا از درگاه کامپیوتر و حافظهٔ خارجی بخوان؛ کابل سریع‌تر نمی‌تواند درگاه یا حافظهٔ کندتر را سریع کند.\n\nروی بسته یا صفحهٔ سازنده دنبال نرخ داده با واحد Gbps بگرد و برای شارژ هم عدد وات را جدا بخوان. اگر سرعت مطمئن نیست، به‌جای اعتماد به شکل فیش، یک فایل بزرگ و غیرحساس را با دو کابل روی همان دستگاه و همان درگاه مقایسه کن.\n\nعکس کابل USB‑C: <a href=\"https://commons.wikimedia.org/wiki/File:P059724-370222.jpg\">Łukasz Kobus / European Commission</a>، <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:29:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-us/102658",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Back_of_iPhone_8_and_iPhone_14_Pro_%2852818642919%29.jpg",
-  "caption": "",
-  "posted": true,
-  "site_only": true,
-  "site": {
-   "title": "در آیفون کارکرده، «قطعهٔ اصلی» با «بدون تعمیر» یکی نیست",
-   "body": "پیش از خرید آیفون کارکرده، در مدل و نسخهٔ سازگار به Settings → General → About برو و بخش Parts and Service History را بررسی کن. اگر کنار قطعه Genuine می‌بینی، یعنی در تعمیر از قطعه و فرایند اصلی اپل استفاده شده؛ نه اینکه هیچ قطعه‌ای عوض نشده است. Unknown هم همیشه مترادف تقلبی نیست: ممکن است قطعه درست کار نکند یا پس از تعمیر تأیید نشده باشد.\n\nقطعاتی که در این بخش دیده می‌شوند به مدل دستگاه بستگی دارند و اپل فقط آخرین سرویس هر قطعه را نشان می‌دهد. نبودن بخش را تضمین سلامت ندان. دوربین، تاچ و امکاناتی را که واقعاً برایت مهم‌اند روی خود دستگاه تست کن.\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Back_of_iPhone_8_and_iPhone_14_Pro_%2852818642919%29.jpg\">Alan Levine</a>، <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>."
-  }
- },
- {
-  "at": "2026-12-11T05:40:00Z",
-  "cat": "news",
-  "source": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
-  "caption": "<b>ریویان از تاکسی بدون‌رانندهٔ D2 رونمایی کرد</b>\n\nاین مدل از پلتفرم R2 استفاده می‌کنه و ریویان می‌گه قرار است سال ۲۰۲۸ در شبکهٔ اوبر راه بیفته. در شیشه‌های جانبی می‌شه اطلاعاتی مثل حروف اول اسم مسافر رو دید؛ چیزی که موقع پیدا کردن ماشین به درد می‌خوره. عکس، <b>R2 معمولی</b>ه، نه خود D2.\n\n<a href=\"https://rivian.com/stories/rivian-autonomy-and-ai-day-2026\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:RivianR2.jpg\">عکس: Lcaa9</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · بدون تغییر",
-  "posted": true,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/17/RivianR2.jpg"
- },
- {
-  "at": "2026-12-11T06:20:00Z",
-  "cat": "news",
-  "source": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-  "caption": "<b>این نقطهٔ تندرو توی آسمون، فضاپیمای ناساست</b>\n\nوسط کادر رو نگاه کن: نقطه‌ای که سریع‌تر جابه‌جا می‌شه «اروپا کلیپر»ه. تلسکوپ پالومار موقع گذر ۳ دسامبر از نزدیک زمین، فضاپیما رو دید. نقطهٔ کم‌نور و کندتر بالای اون یه سیارکه که اتفاقی وارد قاب شده. ویدیو از کنار هم گذاشتن رصدهای واقعی به‌دست اومده. برای کسی که اهل نجومه بفرست.\n\n<a href=\"https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/\">منبع اصلی</a>\nویدیو: R. DeColibus / B. Buratti, NASA/JPL-Caltech/Palomar Observatory",
-  "posted": true,
-  "silent": true,
-  "video_src": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26825/animations/PIA26825.mp4"
- },
- {
-  "at": "2026-12-11T08:20:00Z",
-  "cat": "mobile",
-  "source": "https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen",
-  "caption": "<b>SSD مغناطیسی سامسونگ؛ عدد ۴۰۰۰ دقیقاً برای چیه؟</b>\n\nسامسونگ P7 Wanderer رو برای کار با گوشی و تولید محتوا معرفی کرده. ۴۰۰۰ مگابایت‌برثانیه سقف سرعت <b>خواندن ترتیبی</b> در شرایط سازنده و با USB4 سازگاره، نه سرعت قطعی ضبط روی هر گوشی. قبل از خرید، اول پشتیبانی گوشی از ضبط روی حافظهٔ خارجی و بعد سرعت درگاه و کابل رو چک کن.\n\n<a href=\"https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen\">منبع اصلی</a>\n\nعکس آرشیوی مدل T5؛ نه P7: <a href=\"https://commons.wikimedia.org/wiki/File:Samsung_T5_Portable_External_SSD_%28Solid_State_Drive%29_%2843544308485%29.jpg\">Tony Webster</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>.",
-  "posted": true,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Samsung_T5_Portable_External_SSD_%28Solid_State_Drive%29_%2843544308485%29.jpg"
- },
- {
-  "at": "2026-12-11T09:40:00Z",
-  "cat": "games",
-  "source": "https://store.steampowered.com/gamerecording",
-  "caption": "<b>لحظهٔ خوب بازی از دست رفت؟ استیم می‌تونه از قبل ضبط کرده باشه</b>\n\nدر Steam Game Recording، ضبط پس‌زمینه رو برای بازی موردنظر روشن کن. بعد از بازی روی تایم‌لاین برو، فقط همون صحنه رو برش بزن و MP4 بگیر. عکس، نمای واقعی Steam Machine است؛ برای استفاده از این قابلیت لازم نیست خودِ این دستگاه رو بخری. برای هم‌تیمی‌ای که همیشه می‌گه «کاش ضبط کرده بودم» بفرست.\n\n<a href=\"https://store.steampowered.com/gamerecording\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:Steam_machine_front.jpg\">عکس: Masem</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · بدون تغییر",
-  "posted": true,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Steam_machine_front.jpg"
- },
- {
-  "at": "2026-12-11T12:20:00Z",
-  "cat": "news",
-  "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-  "caption": "<b>اولین عکس‌های تلسکوپ رومن چه فرقی دارن؟</b>\n\nناسا ۷ دسامبر هفت تصویر از تلسکوپ رومن منتشر کرد. یکی از آن‌ها نمای سحابی جبار است که از کنار هم گذاشتن هشت میدان دید ساخته شده. عکسِ این پست از مراسم رونماییه: نیکی فاکس دارد تصویر دیگری از مجموعه، یعنی ابر ماژلانی بزرگ، را معرفی می‌کند.\n\n<a href=\"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-030).jpg\">عکس مراسم: NASA Ames / Brandon Torres Navarrete</a>",
-  "posted": true,
-  "silent": true,
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg/1280px-NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg"
- },
- {
-  "at": "2026-12-11T13:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/guide/iphone/use-sound-recognition-iphf2dc33312/ios",
-  "caption": "<b>زنگ در رو نمی‌شنوی؟ آیفون می‌تونه بهت اعلان بده</b>\n\nSettings ← Accessibility ← Sound Recognition. بعد از فعال‌سازی، صدای موردنظرت مثل زنگ در رو انتخاب کن و در محیط واقعی تستش کن. برای هشدارهای اضطراری به این قابلیت به‌تنهایی تکیه نکن.\n\n<a href=\"https://support.apple.com/en-lamr/guide/iphone/iphf2dc33312/27/ios/27\">منبع و راهنما</a>\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Doorbell_button.jpg\">drb400atx</a>، <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>.",
-  "posted": true,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/92/Doorbell_button.jpg"
- },
- {
-  "at": "2026-12-11T14:20:00Z",
-  "cat": "news",
-  "source": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/",
-  "caption": "<b>آخر هفته دنبال شهاب می‌گردی؟ لازم نیست صورت فلکی رو بلد باشی</b>\n\nناسا اوج بارش جوزایی رو شب ۱۳ تا ۱۴ دسامبر، برابر با شب ۲۲ به ۲۳ آذر، پیش‌بینی کرده. رد شهاب‌ها می‌تونه تو بخش‌های مختلف آسمون دیده بشه؛ لازم نیست مستقیم به صورت فلکی جوزا زل بزنی. دنبال افق باز و نور مصنوعی کمتر باش و قبل از رفتن، ابرناکی محل رو چک کن.\n\nعکس واقعی از کویر مرکزی ایران، آرشیو ۲۰۱۵: <a href=\"https://commons.wikimedia.org/wiki/File:Geminid_meteor_shower.jpg\">Amir shahcheraghian</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.\n<a href=\"https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/\">راهنمای رصد ناسا</a>",
-  "posted": true,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Geminid_meteor_shower.jpg"
- },
- {
-  "at": "2026-12-11T15:40:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-gb/111772",
-  "caption": "<b>با دو ضربه به پشت آیفون یه کار تکراری رو انجام بده</b>\n\nدر آیفون سازگار از Settings ← Accessibility ← Touch ← Back Tap، برای Double Tap یا Triple Tap یه عمل مثل Screenshot انتخاب کن. روی قاب فعلی‌ات امتحان کن؛ اگر ناخواسته اجرا می‌شه، سه‌ضربه رو امتحان کن.\n\n<a href=\"https://support.apple.com/en-gb/111772\">منبع و راهنما</a>\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_14_Blue.jpg\">メイド理世</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.",
-  "posted": true,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Back_view_of_iPhone_14_Blue.jpg"
- },
- {
-  "at": "2026-12-11T17:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/chrome/answer/10051760?co=GENIE.Platform%3DDesktop&hl=en",
-  "caption": "<b>لینک بلند رو از نمایشگر کامپیوتر مستقیم به گوشی ببر</b>\n\nدر کروم دسکتاپ برای صفحهٔ باز، گزینهٔ Create QR code رو از منوی Cast, save, and share انتخاب کن. گوشی با دوربین کد رو می‌خونه. برای صفحهٔ خصوصی، مجوز ورود همچنان لازمه.\n\n<a href=\"https://support.google.com/chrome/answer/10051760?co=GENIE.Platform%3DDesktop&amp;hl=en\">منبع و راهنما</a>\n\nعکس نمونهٔ اسکن QR: <a href=\"https://commons.wikimedia.org/wiki/File:QR_Code_use.jpg\">Frank Edens</a>، <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>.",
-  "posted": true,
-  "silent": true,
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/QR_Code_use.jpg"
- },
- {
-  "at": "2026-11-02T12:00:00Z",
-  "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
-  "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
-  "source": "https://www.engadget.com/2303446/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/",
-  "posted": false,
-  "hold": true,
-  "cat": "games"
- },
- {
-  "at": "2026-11-17T16:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎬 <b>۵ پرامپت برای ساخت ویدیوی ۴ تا ۶ ثانیه‌ای با هوش مصنوعی</b>\n\nفرمول ساده‌ی همه‌شون: سوژه + حرکت + حرکت دوربین + نور + سبک 👇\n\n1️⃣ <b>چای و باران</b>\n<code>Slow dolly-in on a steaming cup of tea on a wooden table beside a rainy window, warm soft light, shallow depth of field, calm mood, 5 seconds, cinematic</code>\n\n2️⃣ <b>خیابان شب</b>\n<code>A quiet city street at night after rain, neon reflections on the wet asphalt, a person with an umbrella walks away from the camera, slow tracking shot, cinematic, 6 seconds</code>\n\n3️⃣ <b>طبیعت و مه</b>\n<code>Aerial slow flight over a misty pine forest at sunrise, light rays through the fog, smooth drone movement, realistic, 6 seconds</code>\n\n4️⃣ <b>قهوه‌ریزی</b>\n<code>Macro shot of coffee being poured into a white cup, steam rising, slow motion, dark background with soft side light, 4 seconds</code>\n\n5️⃣ <b>گربه کنار پنجره</b>\n<code>A cat sitting on a windowsill watching snow fall outside, gentle camera push-in, soft daylight, cozy atmosphere, 5 seconds</code>\n\n💡 <b>نکته‌ها:</b>\n▪️ فقط یه حرکت اصلی توی هر پرامپت بنویس؛ چند حرکت همزمان معمولاً خراب می‌شه\n▪️ حرکت دوربین رو صریح بنویس (dolly-in، tracking، aerial)\n▪️ انتظار نداشته باش بار اول عالی باشه؛ ۲ تا ۳ بار امتحان کن\n\n⚠️ <b>صادقانه:</b> ابزارهای ساخت ویدیو (مثل Kling، Hailuo، Veo، Runway و...) رو ما برای ایران تست نکردیم. بیشترشون ممکنه نیاز به فیلترشکن یا اعتبار/اشتراک داشته باشن و نسخه‌ی رایگانشون محدودیت داره. پرامپت‌ها رو برای هر ابزاری می‌تونی استفاده کنی.\n\n💬 تو از کدوم ابزار ویدیو بدون مشکل استفاده می‌کنی؟ کامنت بذار تا بقیه هم بدونن.\n\n#پرامپت_ویدیو #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "پنج پرامپت ویدیوی سینمایی کوتاه",
-   "body": "فرمول پرامپت ویدیو: سوژه، حرکت، حرکت دوربین، نور و سبک. پنج نمونه:\n\n<b>1. چای و باران</b>\n<code>Slow dolly-in on a steaming cup of tea on a wooden table beside a rainy window, warm soft light, shallow depth of field, calm mood, 5 seconds, cinematic</code>\n\n<b>2. خیابان شب</b>\n<code>A quiet city street at night after rain, neon reflections on the wet asphalt, a person with an umbrella walks away from the camera, slow tracking shot, cinematic, 6 seconds</code>\n\n<b>3. طبیعت و مه</b>\n<code>Aerial slow flight over a misty pine forest at sunrise, light rays through the fog, smooth drone movement, realistic, 6 seconds</code>\n\n<b>4. قهوه‌ریزی</b>\n<code>Macro shot of coffee being poured into a white cup, steam rising, slow motion, dark background with soft side light, 4 seconds</code>\n\n<b>5. گربه کنار پنجره</b>\n<code>A cat sitting on a windowsill watching snow fall outside, gentle camera push-in, soft daylight, cozy atmosphere, 5 seconds</code>\n\nتوجه: ابزارهای تولید ویدیو را برای کاربران ایران بررسی نکرده‌ایم. بسیاری از آن‌ها ممکن است نیازمند فیلترشکن یا اعتبار پولی باشند."
+  {
+    "at": "2026-12-06T16:35:43Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "https://www.nasa.gov/podcasts/curious-universe/how-machine-learning-helps-build-moon-maps/",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "هوش مصنوعی ناسا رد یک برخورد تازه روی ماه را چطور پیدا می‌کند؟",
+      "body": "اگر از یک نقطه روی ماه دو عکس داشته باشیم، تفاوتشان همیشه به معنی عوض‌شدن سطح نیست. نور خورشید و زاویهٔ عکس هم شکل سایه‌ها را عوض می‌کنند. اینجاست که نقشه‌برداری از ماه، بیشتر از کنار هم گذاشتن دو عکس کار می‌برد.\n\nناسا در قسمت ۱ دسامبر پادکست Curious Universe توضیح داد پژوهشگران برای بررسی این حجم از داده چطور از مدل مشترک ناسا و IBM کمک می‌گیرند. خود مدل در سپتامبر معرفی و به‌صورت متن‌باز منتشر شد. ایده این است که برنامه فقط به ظاهر یک عکس تکیه نکند. پژوهشگران داده‌های تصویری، ارتفاع و ویژگی‌های سطح را کنار هم قرار می‌دهند تا به سراغ بخش‌هایی بروند که ارزش بررسی دقیق‌تر دارند.\n\n<b>مثال: یک دهانهٔ تازه</b>\nناسا نمونه‌ای را نشان داده که مدل در آن هم دهانه‌های قدیمی را مشخص کرده، هم یک دهانهٔ تازه را برجسته کرده است. این کار شبیه علامت‌زدن یک قسمت از نقشه برای بررسی است. مدل محل را پیشنهاد می‌دهد؛ پژوهشگر هنوز باید به سراغ تصاویر و اندازه‌گیری‌ها برود و مطمئن شود تفاوت از نور یا خطای داده نیست.\n\n<b>برای آرتمیس چه فرقی می‌کند؟</b>\nنزدیک قطب جنوب ماه، خورشید پایین است و سایه‌ها می‌توانند نشانه‌های سطح را بپوشانند. ابزارهای نقشه‌برداری کمک می‌کنند پژوهشگران سریع‌تر جاهای مهم را پیدا کنند و زمانشان را صرف بررسی همان نقاط کنند. مدل قرار نیست به‌جای متخصص تصمیم بگیرد کجا امن است؛ قرار است کمک کند متخصص بداند اول کجا را دقیق‌تر نگاه کند.\n\n<a href=\"https://science.nasa.gov/science-research/artificial-intelligence-lunar-foundation-model/\">تصویر مقایسهٔ دهانه‌ها و توضیح علمی ناسا</a>"
+    }
   },
-  "posted": false,
-  "hold": true,
-  "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-11-21T16:30:00Z",
-  "cat": "ai",
-  "photo": "",
-  "source": "",
-  "caption": "🎥 <b>۵ پرامپت ویدیو برای ریل، استوری و پس‌زمینه</b>\n\n\n1️⃣ <b>چرخش گوشی</b>\n<code>A smartphone slowly rotating on a dark glossy surface, cyan and violet rim light, soft reflections, smooth orbit camera, 6 seconds, product commercial style</code>\n\n2️⃣ <b>ذرات و لوگو</b>\n<code>Glowing cyan particles flowing and forming a simple chip shape on a dark navy background, slow camera push-in, soft bloom, 5 seconds</code>\n\n3️⃣ <b>دست و صفحه‌کلید</b>\n<code>Close-up of hands typing on a laptop keyboard at night, soft screen glow on the face out of focus, slow rack focus, 5 seconds, cinematic</code>\n\n4️⃣ <b>رباتِ پرنده</b>\n<code>A small friendly white robot floating through a bright modern room, gentle handheld camera follow, soft daylight, 6 seconds, 3D animation style</code>\n\n5️⃣ <b>لوپ آرام</b>\n<code>Seamless loop: slow-moving gradient waves in navy, cyan and violet, smooth, minimal, calm, 6 seconds, no objects</code>\n\n💡 برای استوری، آخرش اضافه کن <code>vertical 9:16</code>.\n\n⚠️ مثل پست قبلی: ابزارهای ویدیو رو ما برای ایران تست نکردیم و ممکنه فیلترشکن یا اشتراک بخوان.\n\n💬 این هفته چی ساختی؟ همین‌جا برامون بفرست.\n📌 برای دوستی که ریل می‌سازه بفرست 👀\n\n#پرامپت_ویدیو #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
-  "site": {
-   "title": "پنج پرامپت ویدیو برای محتوا و تبلیغ",
-   "body": "پنج پرامپت ویدیوی کوتاه برای ریل، استوری و پس‌زمینه:\n\n<b>1. چرخش گوشی</b>\n<code>A smartphone slowly rotating on a dark glossy surface, cyan and violet rim light, soft reflections, smooth orbit camera, 6 seconds, product commercial style</code>\n\n<b>2. ذرات و لوگو</b>\n<code>Glowing cyan particles flowing and forming a simple chip shape on a dark navy background, slow camera push-in, soft bloom, 5 seconds</code>\n\n<b>3. دست و صفحه‌کلید</b>\n<code>Close-up of hands typing on a laptop keyboard at night, soft screen glow on the face out of focus, slow rack focus, 5 seconds, cinematic</code>\n\n<b>4. رباتِ پرنده</b>\n<code>A small friendly white robot floating through a bright modern room, gentle handheld camera follow, soft daylight, 6 seconds, 3D animation style</code>\n\n<b>5. لوپ آرام</b>\n<code>Seamless loop: slow-moving gradient waves in navy, cyan and violet, smooth, minimal, calm, 6 seconds, no objects</code>\n\nبرای استوری در پایان عبارت vertical 9:16 را اضافه کنید. ابزارهای تولید ویدیو برای کاربران ایران بررسی نشده‌اند و ممکن است نیاز به فیلترشکن یا اشتراک داشته باشند."
+  {
+    "at": "2026-12-07T13:54:26Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/android/answer/15728899?hl=en-GB",
+    "site_only": true,
+    "posted": true,
+    "caption": "",
+    "site": {
+      "title": "حافظهٔ اندروید پر شده؟ فرق پاک‌کردن کش و دادهٔ برنامه را بدان",
+      "body": "وقتی گوشی می‌گوید جا ندارد، پاک‌کردن داده‌های برنامه همیشه قدم اول نیست. این سه مرحله کمک می‌کند بفهمی چه چیزی واقعاً فضا گرفته و کدام دکمه را نباید اشتباهی بزنی.\n\n۱. اول مقصر را پیدا کن\nدر تنظیمات، بخش حافظه (Storage) را باز کن و ببین کدام برنامه یا دسته فضای بیشتری گرفته. اسم و مسیر منو بسته به مدل گوشی فرق دارد. اگر حجم اصلی از فیلم یا موسیقی آفلاین می‌آید، اول از داخل همان برنامه دانلودهایی را بردار که مطمئنی دوباره می‌توانی بگیری.\n\n۲. کش و داده را یکی نگیر\nدر صفحهٔ اطلاعات برنامه دنبال Storage & cache یا گزینهٔ مشابه بگرد. Clear cache فایل‌های موقت را پاک می‌کند؛ برای همین بازشدن بعدی برنامه ممکن است کمی کندتر باشد. Clear storage داده‌های خود برنامه را پاک می‌کند. اگر فایل، پیش‌نویس یا تنظیمات محلی داری، تا مطمئن نشدی قابل برگشت‌اند سراغش نرو.\n\n۳. نتیجه را اندازه بگیر\nفضای آزاد را قبل و بعد از هر مرحله مقایسه کن. اگر پاک‌کردن کش تغییری جدی ایجاد نکرد، دوباره همان کار را تکرار نکن؛ به فهرست حافظه برگرد و سراغ دسته‌ای برو که واقعاً بزرگ است."
+    }
   },
-  "posted": false,
-  "hold": true,
-  "hold_reason": "video tool availability/names not verified"
- },
- {
-  "at": "2026-12-11T05:00:00Z",
-  "cat": "news",
-  "source": "https://samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world",
-  "caption": "<b>عینک هوشمند سامسونگ از کجا عرضه می‌شه؟</b>\n\nسامسونگ ۱۰ دسامبر رو برای شروع فروش در آمریکا و کرهٔ جنوبی اعلام کرده؛ طراحی‌ها از Gentle Monster و Warby Parker هستن. این اعلامیه به معنی عرضه در ایران نیست. اگه به خرید فکر می‌کنی، قبل از قیمت، سازگاری مدل گوشیت رو توی جدول رسمی چک کن.\n\n<a href=\"https://samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T07:00:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/calendar/answer/7638168?hl=en-US-u-mu-fahrenhe",
-  "caption": "<b>جلسه توی ساعت مرخصی؟ این گزینهٔ تقویم گوگل رو ببین</b>\n\nاگر توی حساب کاری‌ات گزینهٔ Out of office فعاله، برای زمان مرخصی یه رویداد از همین نوع بساز. قبل از ذخیره مشخص کن کدوم دعوت‌ها رد بشن و پیام رد دعوت رو هم بخون.\n\n<a href=\"https://support.google.com/calendar/answer/7638168?hl=en-US-u-mu-fahrenhe\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T07:40:00Z",
-  "cat": "free",
-  "source": "https://support.mozilla.org/en-US/kb/take-screenshots-firefox?redirectlocale=en-US&redirectslug=firefox-screenshots",
-  "caption": "<b>عکس از یه صفحهٔ بلند، بدون چسبوندن چند اسکرین‌شات</b>\n\nدر فایرفاکس دسکتاپ، روی بخش خالی صفحه راست‌کلیک کن و Take Screenshot رو بزن. Save full page کل صفحهٔ وب رو یک‌جا می‌گیره. قبل از اشتراک، بخش‌های خارج از دید اولیه رو هم مرور کن.\n\n<a href=\"https://support.mozilla.org/en-US/kb/take-screenshots-firefox?redirectlocale=en-US&amp;redirectslug=firefox-screenshots\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T09:00:00Z",
-  "cat": "ai",
-  "source": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
-  "caption": "<b>توی چت هوش مصنوعی، فرم واقعی می‌بینی؟</b>\n\nمایکروسافت ۹ دسامبر در گزارش Copilot Studio از پیش‌نمایش MCP Apps گفت: ابزار می‌تونه رابط تعاملی داخل گفت‌وگو نشون بده. فرقش با جواب متنی اینه که کاربر می‌تونه همان‌جا با فرم یا ابزار تعامل کنه. این خبر دربارهٔ Copilot Studioئه، نه فعال‌شدن قابلیت برای همهٔ کاربران Copilot.\n\n<a href=\"https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T10:20:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/android/answer/14508957?hl=en",
-  "caption": "<b>اسم چیزی رو توی تصویر نمی‌دونی؟ لازم نیست از برنامه بیرون بیای</b>\n\nروی اندروید سازگار، دکمهٔ خانه یا نوار پیمایش پایین رو نگه دار و دور سوژه خط بکش. Circle to Search از همون بخش صفحه جست‌وجو می‌کنه. برای عکس یا صفحه‌ای که اطلاعات خصوصی داره، ازش استفاده نکن.\n\n<a href=\"https://support.google.com/android/answer/14508957?hl=en\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T11:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/maps/answer/6257830",
-  "caption": "<b>آدرس تکراری رو با اسم دلخواهت توی گوگل‌مپ پیدا کن</b>\n\nمکان رو باز کن و اگر Add a label رو می‌بینی، براش یه برچسب خصوصی مثل «پارکینگ کلاس» بذار. دفعهٔ بعد به‌جای اسم دقیق خیابون، همون برچسب رو جست‌وجو کن. برچسب برای حساب خودته؛ اسم عمومی مکان عوض نمی‌شه.\n\n<a href=\"https://support.google.com/maps/answer/6257830\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T11:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/chrome/answer/12929150?hl=en-EN",
-  "caption": "<b>کروم با تب‌های زیاد کند می‌شه؟ تنظیم Memory Saver رو امتحان کن</b>\n\nدر کروم دسکتاپ از Settings ← Performance، گزینهٔ Memory Saver رو روشن کن. تب بلااستفاده وقتی برگردی ممکنه دوباره بارگذاری بشه؛ اگر یه سایت باید همیشه فعال بمونه، به استثناها اضافه‌اش کن.\n\n<a href=\"https://support.google.com/chrome/answer/12929150?hl=en-EN\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T13:40:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/youtube/answer/10788593?hl=en-GB0",
-  "caption": "<b>یه بخش تمرینی یوتیوب رو دوباره‌ودوباره گوش کن</b>\n\nروی نسخهٔ دسکتاپ یوتیوب، روی پخش‌کننده راست‌کلیک کن و Loop رو بزن تا کل ویدیو تکرار بشه. برای تمرین یه عبارت، ویدیوی کوتاه‌تر بردار چون این گزینه فقط یک بخش از ویدیو رو جدا نمی‌کنه.\n\n<a href=\"https://support.google.com/youtube/answer/10788593?hl=en-GB0\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T15:00:00Z",
-  "cat": "news",
-  "source": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
-  "caption": "<b>فایرفاکس برای رمزنگاریِ بعد از کوانتوم چه کار می‌کنه؟</b>\n\nموزیلا در گزارش تازه‌اش از جلو انداختن برنامهٔ مهاجرت به رمزنگاری پساکوانتومی گفته. این یه تغییر تدریجی در زیرساخت مرورگره، نه علامت اینکه رمز همهٔ سایت‌ها همین حالا شکسته. برای کاربر عادی، قدم عملی همون به‌روز نگه‌داشتن مرورگره.\n\n<a href=\"https://blog.mozilla.org/en/mozilla/post-quantum-transition/\">منبع اصلی</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T16:20:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/accessibility/windows/make-it-easier-to-focus-on-tasks",
-  "caption": "<b>حوصلهٔ خوندن مقاله روی مانیتور رو نداری؟ Edge می‌خونه</b>\n\nروی صفحهٔ وب، از منوی Edge گزینهٔ Read aloud رو بزن. نوار بالا برای مکث، تغییر سرعت یا انتخاب صداست. اول یه مقالهٔ کوتاه رو امتحان کن تا ببینی تلفظ زبانش برات مناسبه.\n\n<a href=\"https://support.microsoft.com/en-us/accessibility/windows/make-it-easier-to-focus-on-tasks\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- },
- {
-  "at": "2026-12-11T17:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/guide/iphone/iphcf0b71b0e/ios",
-  "caption": "<b>شمارهٔ روی جعبه رو با دوربین آیفون کپی کن</b>\n\nدوربین رو روی نوشته بگیر و اگر دکمهٔ Live Text ظاهر شد، متن رو انتخاب و Copy کن. شماره‌سریال رو قبل از استفاده با خود جعبه چک کن؛ صفر و حرف O همیشه به‌راحتی از هم تشخیص داده نمی‌شن.\n\n<a href=\"https://support.apple.com/en-ie/guide/iphone/iphcf0b71b0e/ios\">منبع و راهنما</a>",
-  "posted": false,
-  "silent": true,
-  "hold": true
- }
+  {
+    "at": "2026-12-07T14:01:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/chrome/answer/10538231?hl=en-gb",
+    "site_only": true,
+    "posted": true,
+    "caption": "",
+    "site": {
+      "title": "ویدیو زیرنویس ندارد؟ این گزینهٔ کروم روی کامپیوتر را امتحان کن",
+      "body": "اگر ویدیوی آموزشی زیرنویس ندارد، لازم نیست حتماً دنبال نسخهٔ دیگری بگردی. کروم برای صداهای مرورگر در زبان‌های پشتیبانی‌شده می‌تواند متن روی صفحه بسازد. این قابلیت با زیرنویسی که سازنده روی خود ویدیو گذاشته فرق دارد.\n\n<b>از کجا روشنش کنی؟</b>\nدر کرومِ کامپیوتر Settings را باز کن و در Accessibility گزینهٔ Live Caption را روشن کن. یک ویدیو یا پادکست را در مرورگر پخش کن؛ بار اول ممکن است فایل‌های لازم دانلود شوند. فهرست زبان‌های پشتیبانی‌شده را همان‌جا چک کن. این متن را برای اسم‌ها، اعداد و واژه‌های تخصصی حتماً دوباره بررسی کن.\n\n<b>زیرنویس با ترجمه فرق دارد</b>\nLive Caption گفتار را به متن تبدیل می‌کند. Live Translate گزینه‌ای جداست و اگر فعالش کنی، کپشن‌ها برای ترجمه به گوگل فرستاده می‌شوند.\n\nبرای ترفندهای کوتاه‌تر و قابل‌ارسال، از دکمهٔ «عضویت در تلگرام» پایین صفحه وارد کانال تک‌روز شو."
+    }
+  },
+  {
+    "at": "2026-12-07T14:02:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-us/102647",
+    "site_only": true,
+    "posted": true,
+    "caption": "",
+    "site": {
+      "title": "روی آیفون لازم نیست هر اپ موقعیت دقیق تو را بداند",
+      "body": "برای برنامه‌ای که فقط باید شرایط کلی منطقه را بداند، ممکن است موقعیت تقریبی کافی باشد. روی آیفون می‌توانی این انتخاب را برای هر برنامه جداگانه انجام بدهی، بدون اینکه مکان‌یابی کل گوشی را خاموش کنی.\n\n<b>مسیر تغییر</b>\nSettings > Privacy & Security > Location Services. برنامه را انتخاب کن و اگر Precise Location را می‌بینی، خاموشش کن. این کار کامل دسترسی موقعیت را نمی‌بندد؛ اگر برنامه اصلاً موقعیت لازم ندارد، بهتر است گزینهٔ Never را بررسی کنی.\n\n<b>برای همه یک نسخه نپیچ</b>\nاگه برنامه‌ای برای کار اصلی‌اش مختصات دقیق می‌خواهد، مثل ثبت نقطهٔ شروع یک مسیر، نتیجه را بعد از تغییر امتحان کن. پیشنهاد تک‌روز: از یک اپ ساده شروع کن، نه اینکه یک‌دفعه دسترسی همهٔ برنامه‌ها را عوض کنی."
+    }
+  },
+  {
+    "at": "2026-12-07T14:03:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/maps/answer/6291838?hl=en",
+    "site_only": true,
+    "posted": true,
+    "caption": "",
+    "site": {
+      "title": "قبل از سفر، نقشه را دانلود کن؛ گوگل‌مپ بدون اینترنت چه کارهایی نمی‌کند؟",
+      "body": "اگر ممکن است وسط مسیر آنتن نداشته باشی، وقتی اینترنت داری نقشهٔ منطقه را روی گوشی بگیر. دانلود نقشه جای اینترنت را کامل پر نمی‌کند، ولی برای مسیریابی با ماشین در محدودهٔ دانلودشده به کارت می‌آید.\n\n<b>روی اندروید چطور ذخیره‌اش کنی؟</b>\nدر Google Maps عکس پروفایل را بزن، وارد Offline maps شو و Select your own map را انتخاب کن. کادر را طوری بگیر که کل مسیر رانندگی‌ات داخلش باشد، نه فقط مقصد. قبل از راه‌افتادن یک بار آفلاین امتحان کن.\n\n<b>چی از دست می‌رود؟</b>\nبدون اینترنت اطلاعات ترافیک زنده و مسیرهای جایگزین رانندگی را نداری؛ جهت‌یابی پیاده، دوچرخه و حمل‌ونقل عمومی هم در حالت آفلاین ارائه نمی‌شوند. دانلود نقشه برای همهٔ منطقه‌ها در دسترس نیست؛ قبل از سفر چکش کن."
+    }
+  },
+  {
+    "at": "2026-12-07T14:04:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-gb/windows/apps/using-the-clipboard",
+    "site_only": true,
+    "posted": true,
+    "caption": "",
+    "site": {
+      "title": "کنترل‌وی فقط آخری را می‌چسباند؛ تاریخچهٔ کپی ویندوز کجاست؟",
+      "body": "اگر سه لینک را یکی‌یکی کپی کنی و بعد Ctrl+V بزنی، معمولاً فقط آخرین لینک می‌آید. برای برداشتن دوتای قبلی لازم نیست دوباره صفحه‌ها را پیدا کنی؛ به شرط اینکه تاریخچهٔ کلیپ‌بورد از قبل روشن باشد.\n\n<b>چطور امتحانش کنی؟</b>\nWin+V را بزن و اگر گزینهٔ روشن‌کردن آمد، فعالش کن. حالا دو جملهٔ بی‌خطر و متفاوت را جداگانه کپی کن. در جای مقصد دوباره Win+V را بزن و موردی را که می‌خواهی از فهرست انتخاب کن. برای متن‌هایی که زیاد استفاده می‌کنی، مثل امضای کاری، گزینهٔ سنجاق‌کردن هست.\n\n<b>روی کامپیوتر مشترک</b>\nرمز و اطلاعات شخصی را اینجا ذخیره یا سنجاق نکن. برای پاک‌کردن تاریخچه از Clear all استفاده کن و موارد سنجاق‌شده را هم جدا بردار. همگام‌سازی با دستگاه‌های دیگر لازم نیست تا تاریخچه روی همین کامپیوتر کار کند."
+    }
+  },
+  {
+    "at": "2026-12-08T14:24:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "فایل را اشتباهی ذخیره کردی؟ از نسخه‌های قبلی ویندوز کمک بگیر",
+      "body": "اگر برای فایل‌های کاری چند وقت یک‌بار نسخهٔ جدا می‌سازی، File History می‌تواند بخشی از این کار را انجام دهد. نکته این است که باید <b>پیش از خراب‌شدن فایل</b> راه افتاده باشد.\n\n<b>۱. مقصد را انتخاب کن.</b> یک حافظهٔ خارجی وصل کن. در Control Panel، بخش System and Security → File History را باز کن و در Select drive مقصد را انتخاب و قابلیت را روشن کن. مایکروسافت مقصد شبکه را هم پشتیبانی می‌کند.\n\n<b>۲. با فایل آزمایشی چک کن.</b> یک سند بی‌اهمیت در Documents بساز. بعد از اولین پشتیبان‌گیری، یک جمله را تغییر بده و چند دقیقه بعد از وضعیت بک‌آپ مطمئن شو. صرف روشن بودن گزینه، وجود نسخهٔ قبلی برای هر فایل را تضمین نمی‌کند.\n\n<b>۳. اول در جای دیگری برگردان.</b> روی پوشهٔ اصلی راست‌کلیک کن و Restore previous versions را باز کن. نسخه را مرور کن و در صورت امکان Restore to را بزن و یک پوشهٔ جدا بده. اول فایل بازیابی‌شده را باز کن، بعد دربارهٔ جایگزینی تصمیم بگیر.\n\nاین ابزار برای پوشه‌های تحت پوشش است، نه تصویر کامل سیستم. برای فایل مهم، یک نسخهٔ جدا هم نگه دار."
+    }
+  },
+  {
+    "at": "2026-12-08T14:25:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/photos/answer/10694388?co=GENIE.Platform%3DAndroid&hl=en",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "پوشهٔ قفل‌شدهٔ گوگل‌فوتوز؛ قبل از انتقال عکس، بک‌آپ را چک کن",
+      "body": "اگر یک عکس شخصی مدام در گالری کنار عکس‌های معمولی ظاهر می‌شود، Locked Folder می‌تواند آن را از نمای اصلی جدا کند. اما تصمیم اصلی این است: می‌خواهی نسخهٔ پشتیبان ابری داشته باشد یا فقط روی همین دستگاه بماند؟\n\n<b>انتقال را با نمونه امتحان کن.</b> در Google Photos به Collections → Locked برو، پوشه را راه‌اندازی کن و اول یک عکس غیرحساس را منتقل کن. در Photos و جست‌وجو بررسی کن که عکس از نمای عادی کنار رفته و هنوز داخل Locked باز می‌شود.\n\n<b>وضعیت Backup را خودت چک کن.</b> اگر پشتیبان‌گیری Locked Folder خاموش باشد، عکس‌های محلی ممکن است با بازنشانی کارخانه‌ای یا پاک‌کردن داده‌های برنامه از دست بروند. اگر روشن باشد، حریم حساب گوگل هم مهم است. این انتخاب را با توجه به نیازت انجام بده.\n\n<b>نسخه‌های دیگر را فراموش نکن.</b> منتقل کردن یک فایل به پوشهٔ قفل‌شده، کپی‌های قبلی، نسخهٔ ویرایش‌شده یا نسخه‌ای را که به کسی فرستاده‌ای یکجا حذف نمی‌کند. اگر هدفت حریم خصوصی است، محل آن نسخه‌ها را جدا بررسی کن."
+    }
+  },
+  {
+    "at": "2026-12-08T14:26:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/docs/answer/6388102?hl=en",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "اینترنت قطع می‌شود؟ فایل گوگل‌داکس را از قبل برای کار آفلاین آماده کن",
+      "body": "وقتی اینترنت قطع شده، تازه روشن‌کردن دسترسی آفلاین کمکی نمی‌کند. اگر قرار است فایل جلسه یا متن پروژه در مسیر همراهت باشد، پیش از حرکت یک بار همین آزمایش را انجام بده.\n\n<b>۱. با حساب و مرورگر درست وارد شو.</b> از Chrome یا Edge در حالت عادی استفاده کن، نه ناشناس. در نسخهٔ وب Drive، Settings → Offline را روشن کن. ممکن است لازم باشد افزونهٔ Google Docs Offline را فعال یا نصب کنی.\n\n<b>۲. خودِ فایل را مشخص کن.</b> در صفحهٔ اصلی Docs، Sheets یا Slides از منوی کنار فایل، Available offline را بزن. برای اسنادی که لازم داری به ذخیره‌شدن خودکار فایل‌های اخیر تکیه نکن.\n\n<b>۳. بی‌اینترنت تست کن.</b> روی یک سند آزمایشی، ارتباط را قطع کن، فایل را باز کن و یک جمله اضافه کن. بعد از وصل‌شدن، همگام‌شدن را بررسی کن. اگر فایل کاری مشترک است، نسخهٔ آنلاین را هم باز کن تا مطمئن شوی آخرین تغییر رسیده.\n\nاین مسیر برای فایل‌های بومی Docs، Sheets و Slides است. اگر فقط نسخهٔ خواندنی لازم داری، یک PDF از قبل ذخیره کن."
+    }
+  },
+  {
+    "at": "2026-12-08T14:27:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-euro/guide/personal-safety/-ips2aad835e1/web",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "چه کسی هنوز به اطلاعات آیفونت دسترسی دارد؟ مرور اشتراک‌گذاری با Safety Check",
+      "body": "اگر تنظیمات اشتراک‌گذاری را مدت‌ها پیش انجام داده‌ای و حالا یادت نیست چه چیزی با چه کسی مشترک است، قبل از خاموش‌کردن یک‌جای همه‌چیز، فهرست را مرور کن. در آیفون سازگار، Settings → Privacy & Security → Safety Check مسیر شروع است.\n\n<b>برای بررسی عادی:</b> Manage Sharing & Access را باز کن. اول افرادی را که می‌شناسی مرور کن و ببین چه اطلاعاتی مشترک است. بعد سراغ دسترسی برنامه‌ها و دستگاه‌های حساب برو. تصمیم به قطع دسترسی را موردی بگیر، نه صرفاً چون موردی در لیست دیده می‌شود.\n\n<b>برای موقعیت فوری:</b> Emergency Reset برای توقف سریع اشتراک‌گذاری‌های تحت پوشش طراحی شده. اگر تغییرات ممکن است طرف مقابل را متوجه کند و خطر بسازد، اول شرایط امن و شیوهٔ کمک گرفتن را در نظر بگیر.\n\n<b>بیرون از آیفون را هم چک کن.</b> Safety Check تنظیمات حساب‌های غیر اپل یا اشتراک‌گذاری در همهٔ سرویس‌های دیگر را مدیریت نمی‌کند. برای پیام‌رسان، شبکهٔ اجتماعی یا سرویس ابری جدا، سراغ تنظیمات همان سرویس برو."
+    }
+  },
+  {
+    "at": "2026-12-08T14:28:00Z",
+    "cat": "free",
+    "source": "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "فایرفاکس ۱۶۲ لینک را تمیزتر کپی می‌کند؛ کدام میان‌بر باید تنظیم شود؟",
+      "body": "موزیلا در نسخهٔ ۱۶۲ که ۸ دسامبر عرضه شد، رفتار میان‌بر کپی نشانیِ برگهٔ فعلی را تغییر داده: هنگام کپی، پارامترهای رهگیریِ قابل‌تشخیص حذف می‌شوند. اگر زیاد لینکِ مقاله و آموزش می‌فرستی، نتیجه می‌تواند خواناتر باشد.\n\n<b>چطور امتحانش کنی؟</b> اول نسخه را در About Firefox ببین. در نوار آدرس about:keyboard را باز کن، مسیر مربوط به میان‌بر کپی URL برگهٔ فعلی را پیدا کن و کلید دلخواهت را تعیین کن. برای این کار میان‌بر پیش‌فرضی تعیین نشده.\n\n<b>آزمایش دو نسخه:</b> نشانی همان صفحه را یک بار مثل قبل از نوار آدرس کپی کن و یک بار با میان‌بر جدید. هر دو را در یک یادداشت ساده بچسبان و مقایسه کن. قبل از فرستادن، لینک جدید را باز کن و مطمئن شو همچنان همان صفحه و همان گزینه‌های لازم را نشان می‌دهد.\n\nهر چیزی بعد از علامت سؤال رهگیری نیست؛ بعضی پارامترها انتخاب محصول یا نتیجهٔ جست‌وجو را مشخص می‌کنند. لینک دعوت، پرداخت یا دسترسی خصوصی را برای امتحان پخش نکن. اگر این ترفند به دردت خورد، نکته‌های کوتاه مرورگر را هم از دکمهٔ عضویت در تلگرام دنبال کن."
+    }
+  },
+  {
+    "at": "2026-12-09T13:52:00Z",
+    "cat": "news",
+    "source": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "خانهٔ فضانوردان روی ماه را چه کسی می‌سازد؟ جزئیات توافق ناسا و ایتالیا",
+      "body": "ناسا ۸ دسامبر اعلام کرد با آژانس فضایی ایتالیا برای ماژول اقامت چندمنظورهٔ ماه توافق کرده. ارزش خبر در تقسیم کار است: ایتالیا طراحی و توسعهٔ ماژول را برعهده می‌گیرد و ناسا آن را با سامانه‌های مأموریت یکپارچه می‌کند، پرتاب می‌کند و به سطح ماه می‌رساند.\n\n<b>۳۰ روز یعنی چه؟</b> طبق اطلاعیه، فضانوردان آمریکایی و شرکای بین‌المللی می‌توانند تا ۳۰ روز در این ماژول اقامت کنند. این عدد دربارهٔ ظرفیت اقامت در ماژول است، نه تاریخ پرتاب یا مدت قطعی اولین مأموریت.\n\n<b>قدم بعدی را کجا ببینیم؟</b> توافق، مسئول ساخت و تحویل را مشخص می‌کند. تا وقتی ناسا برنامهٔ مأموریت را اعلام نکرده، تاریخ قطعی فرود یا خدمه را از این خبر نتیجه نگیریم. برای دنبال‌کردن پیشرفت، فرق بین «توافق»، «آماده‌بودن سخت‌افزار» و «تحویل روی ماه» را در اطلاعیه‌های بعدی نگه دار."
+    }
+  },
+  {
+    "at": "2026-12-09T13:53:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-asia/guide/iphone/iph62000de98/26/ios/26",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "دوربین آیفون هر بار تنظیم دلخواهت را فراموش می‌کند؟ این آزمایش را انجام بده",
+      "body": "اگر برای ضبط ریلز هر بار دوربین را باز می‌کنی و دوباره به حالت Video می‌روی، می‌توانی از آیفون بخواهی بعضی تنظیمات آخر را نگه دارد. این کار وضوح دوربین را زیاد نمی‌کند؛ فقط آماده‌سازی ضبط را کوتاه‌تر می‌کند.\n\n<b>فقط چیزی را که لازم داری نگه دار.</b> به Settings → Camera → Preserve Settings برو. Camera Mode را روشن کن تا آخرین حالت انتخابی بماند. بسته به مدل، گزینه‌های دیگری برای حفظ آخرین انتخاب هم وجود دارد. همه را با هم روشن نکن؛ اول ببین کدام رفتار در کار خودت وقت می‌گیرد.\n\n<b>قبل از ضبط اصلی چک کن.</b> حالت Video را انتخاب کن، Camera را ببند و دوباره باز کن. ده ثانیه ویدیوی آزمایشی بگیر و قاب، صدا و نور را ببین. اگر بیشتر عکس می‌گیری و ماندن دوربین روی Video اذیتت کرد، همان گزینهٔ Camera Mode را خاموش کن."
+    }
+  },
+  {
+    "at": "2026-12-09T13:54:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/photos/answer/6128850?co=GENIE.Platform%3DAndroid&hl=en",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "قبل از فرستادن اسکرین‌شات، این سه بخش را از تصویر حذف کن",
+      "body": "ممکن است وسط تصویر فقط یک خطای ساده دیده شود، اما بالای صفحه اعلان پیام، کنار تصویر نام حساب و پایینش بخشی از یک شماره یا لینک دعوت مانده باشد. قبل از فرستادن برای پشتیبانی یا انتشار در کانال، تصویر را یک بار مثل مخاطب نگاه کن.\n\n<b>۱. حاشیه را ببر.</b> در Google Photos گزینهٔ Crop را بزن و فقط بخش لازم برای توضیح مسئله را نگه دار. نوار اعلان یا تب‌های نامربوط معمولاً لازم نیستند.\n\n<b>۲. وسط تصویر را جدا بررسی کن.</b> در نسخه‌ای که Markup و Redact دارد، اسم و شناسهٔ غیرضروری را بپوشان. برای عدد حساس بهتر است آن بخش را کامل ببری یا با پوشش مات بپوشانی، نه اینکه یک خط کم‌رنگ روی آن بکشی.\n\n<b>۳. فایل خروجی را باز کن.</b> یک کپی ذخیره کن و روی آن زوم کن. همان کپی ویرایش‌شده را بفرست، نه نسخهٔ اصلی را. پیام‌های خصوصی و کدهای یک‌بارمصرف اصلاً لازم نیست در عکس باشند."
+    }
+  },
+  {
+    "at": "2026-12-09T13:55:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/mail/answer/7674059/send-and-open-confidential-emails-computer",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "ایمیل محرمانهٔ جیمیل چه چیزهایی را محدود می‌کند، و چه چیزهایی را نه؟",
+      "body": "در Gmail، Confidential mode زمانی به درد می‌خورد که می‌خواهی دسترسی به یک پیام مدت‌دار باشد. در پنجرهٔ نوشتن ایمیل روی آیکن مربوط به حالت محرمانه بزن، انقضا را تعیین کن و قبل از ارسال گیرنده و روش بازکردن پیام را بازبینی کن.\n\n<b>چه چیزی محدود می‌شود؟</b> جیمیل گزینه‌های عادی فوروارد، کپی، چاپ و دانلود را برای گیرنده محدود می‌کند. اگر قبل از انقضا نظرت عوض شد، می‌توانی پیام را در Sent باز کنی و Remove access را بزنی.\n\n<b>چه چیزی محدود نمی‌شود؟</b> کسی که پیام را می‌بیند می‌تواند از صفحه عکس بگیرد. حذف دسترسی هم نسخه‌ای را که قبلاً ثبت شده از دستگاه دیگران پاک نمی‌کند. اگر نباید گیرنده یک داده را ببیند، راه‌حل مطمئن این است که آن داده را اصلاً در ایمیل نگذاری.\n\n<b>آزمایش:</b> اول روی یک پیام بدون اطلاعات حساس امتحان کن تا مسیر دسترسی و برداشتن آن را ببینی."
+    }
+  },
+  {
+    "at": "2026-12-09T13:56:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows?authuser=0",
+    "posted": true,
+    "site_only": true,
+    "caption": "",
+    "site": {
+      "title": "موقع ضبط صفحه، اعلان‌ها را بی‌صدا کن بدون اینکه هر برنامه را جدا ببندی",
+      "body": "قبل از ضبط آموزشی، یک اعلان بانکی یا پیام شخصی ممکن است برای لحظه‌ای روی تصویر بیفتد. در ویندوز، Settings → System → Notifications را باز کن و Do not disturb را روشن کن. می‌توانی برای بعضی وضعیت‌ها یا ساعت‌ها آن را خودکار هم تنظیم کنی.\n\n<b>استثناها را چک کن.</b> از Set priority notifications ببین چه تماس، یادآوری یا برنامه‌ای می‌تواند هنوز اعلان نشان بدهد. برای فیلم گرفتن، فهرست مجاز را محدود نگه دار. این تنظیم به‌خودی‌خود پنجره‌ها یا نام فایل‌هایی را که از قبل بازند پنهان نمی‌کند.\n\n<b>با یک کلیپ آزمایشی مطمئن شو.</b> ده ثانیه از فضای خالی ضبط کن و یک اعلان آزمایشی بی‌اهمیت بفرست. بعد تصویر را پخش کن تا ببینی چیزی روی صفحه نیفتاده. پس از ضبط اگر منتظر پیام مهمی هستی، حالت را خاموش کن و مرکز اعلان‌ها را مرور کن."
+    }
+  },
+  {
+    "at": "2026-12-09T14:20:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/google-workspace-individual/answer/11608416",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>برای هماهنگی جلسه، چند بار «فلان ساعت خوبی؟» نفرست</b>\n\nاگر حساب گوگل تو Appointment schedules دارد، ساعت‌های آزاد را در تقویم تعریف کن و لینک رزرو را بده. اول خودت صفحهٔ رزرو را باز کن و منطقهٔ زمانی و مدت جلسه را چک کن. قابلیت‌های اضافی ممکن است به نوع حساب بستگی داشته باشند.\n\n<a href=\"https://support.google.com/google-workspace-individual/answer/11608416\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-09T15:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-ie/102188",
+    "posted": true,
+    "silent": true,
+    "caption": "⚡ <b>یه اپ کی به دوربین یا مکان دست زده؟</b>\n\nدر Settings → Privacy &amp; Security گزینهٔ App Privacy Report را روشن کن. گزارش از زمان روشن‌شدن جمع می‌شود و می‌تواند زمان استفاده از بعضی حسگرها و دامنه‌های تماس‌گرفته‌شده را نشان دهد. دیدن یک دامنه به‌تنهایی دلیل جاسوسی نیست.\n\n<a href=\"https://support.apple.com/en-ie/102188\">منبع رسمی</a>",
+    "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/privacy.jpg"
+  },
+  {
+    "at": "2026-12-09T15:40:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows",
+    "posted": true,
+    "silent": true,
+    "caption": "⚡ <b>ویندوز شب‌ها رنگ صفحه رو گرم‌تر کنه؟</b>\n\nاز Settings → System → Display → Night light برنامهٔ شبانه بساز. برای مطالعه امتحانش کن؛ موقع اصلاح رنگ عکس یا ویدیو خاموشش کن تا رنگی را که واقعاً قرار است منتشر کنی بهتر ببینی.\n\n<a href=\"https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows\">منبع رسمی</a>",
+    "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/night.mp4",
+    "video_max": 8
+  },
+  {
+    "at": "2026-12-09T16:20:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-us/111106",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>تماس ناشناس رو نمی‌خوای جواب بدی؟ حواست به تماس پیک هم باشه</b>\n\nدر تنظیمات Phone، گزینهٔ Screen Unknown Callers را ببین. اگر Silence را فعال کنی، تماس شماره‌های ذخیره‌نشده می‌تواند بی‌صدا به پیام‌گیر برود. قبل از فعال‌سازی، شماره‌هایی را که منتظرشان هستی ذخیره کن و روی گزینه‌های وابسته به منطقه حساب قطعی نکن.\n\n<a href=\"https://support.apple.com/en-us/111106\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-09T17:00:00Z",
+    "cat": "free",
+    "source": "https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters",
+    "posted": true,
+    "silent": true,
+    "caption": "⚡ <b>ایمیل رسیدها رو خودکار توی یه پوشه بریز</b>\n\nدر Thunderbird یک Message Filter بر اساس فرستنده یا عنوان بساز و مقصد را پوشهٔ «رسیدها» بگذار. اول با یک ایمیل معمولی امتحانش کن؛ شرط خیلی کلی ممکن است ایمیل نامربوط را هم از صندوق ورودی جابه‌جا کند.\n\n<a href=\"https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters\">منبع رسمی</a>",
+    "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/mail.jpg"
+  },
+  {
+    "at": "2026-12-09T17:40:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/photos/answer/7378858?co=GENIE_PLATFORM%3DAndroid&hl=en",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>همهٔ گالری رو برای یک نفر باز نکن</b>\n\nدر Google Photos، Partner Sharing برای اشتراک پیوسته است، نه فرستادن یک عکس. برای یک سفر یا مهمانی، یک آلبوم مشخص انتخاب بهتری است اگر نمی‌خواهی عکس‌های بعدی و نامربوط هم وارد اشتراک شوند. تنظیمات فعلی را پیش از تأیید مرور کن.\n\n<a href=\"https://support.google.com/photos/answer/7378858?co=GENIE_PLATFORM%3DAndroid&amp;hl=en\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T05:00:00Z",
+    "cat": "ai",
+    "source": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "🤖 <b>از گوگل آنالیتیکس بپرس کدوم صفحه بازدید آورد</b>\n\nگوگل در مطلب ۸ دسامبر چند کاربرد Ask Advisor را برای مرور آمار سال نشان داده. اگر ابزار در حساب تو فعال است، یک سؤال با بازهٔ دقیق بپرس و عدد را با گزارش اصلی تطبیق بده. رشد بازدید یک صفحه به‌تنهایی دلیل رشد فروش نیست.\n\n<a href=\"https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T05:40:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-ie/guide/iphone/iph6d01d862/27/ios/27",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>یه جواب تکراری رو با چند حرف روی آیفون تایپ کن</b>\n\nدر Settings → General → Keyboard → Text Replacement برای جملهٔ پرکاربردت یک میان‌بر نامعمول بگذار؛ مثلاً «رسخ» برای «رسید، ممنون. بررسی می‌کنم.» اول در Notes امتحانش کن؛ از یک کلمهٔ معمول به‌عنوان میان‌بر استفاده نکن.\n\n<a href=\"https://support.apple.com/en-ie/guide/iphone/iph6d01d862/27/ios/27\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T06:20:00Z",
+    "cat": "free",
+    "source": "https://learn.microsoft.com/en-us/windows/powertoys/always-on-top",
+    "posted": true,
+    "silent": true,
+    "caption": "⚡ <b>ماشین‌حساب پشت پنجره‌ها گم می‌شه؟ بالای همه نگهش دار</b>\n\nاگر PowerToys نصب داری، Always On Top را فعال کن. وقتی ماشین‌حساب پنجرهٔ فعال است Win+Ctrl+T بزن. برای آزاد کردن دوباره همان کلیدها را بزن. لازم نیست برنامه‌ات حالت خاصی برای این کار داشته باشد.\n\n<a href=\"https://learn.microsoft.com/en-us/windows/powertoys/always-on-top\">منبع رسمی</a>",
+    "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/top.mp4",
+    "video_max": 8
+  },
+  {
+    "at": "2026-12-10T07:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/pixelphone/answer/7444033?hl=en-AS",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>روی پیکسل آدرس رو ببین و هم‌زمان پیام بنویس</b>\n\nدر صفحهٔ برنامه‌های اخیر، آیکن برنامهٔ اول و بعد Split screen را بزن؛ برنامهٔ دوم را انتخاب کن. اگر گزینه نمی‌آید، ممکن است برنامه یا نسخهٔ دستگاهت از آن پشتیبانی نکند.\n\n<a href=\"https://support.google.com/pixelphone/answer/7444033?hl=en-AS\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T07:40:00Z",
+    "cat": "games",
+    "source": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "🎮 <b>ساسکواچ تنها نمی‌مونه؛ آپدیت Apple Arcade چه روزی میاد؟</b>\n\nاپل ۸ دسامبر اعلام کرد قابلیت Imaginary Friends برای Sneaky Sasquatch در ۱۵ دسامبر اضافه می‌شود تا بتوانی در Sasquatch Valley با دوستان بازی کنی. این تاریخ اعلام‌شدهٔ آپدیت است، نه خبر فعال‌شدنش امروز.\n\n<a href=\"https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T08:20:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/docs/answer/78413?hl=en",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>کارهای عقب‌افتاده توی جدول گم نشن</b>\n\nدر Google Sheets ستون وضعیت را انتخاب کن، Format → Conditional formatting را باز کن و برای متن دقیق «عقب‌افتاده» یک رنگ بگذار. این قانون فقط ظاهر سلول را عوض می‌کند؛ اگر متن غلط باشد رنگ هم ظاهر نمی‌شود.\n\n<a href=\"https://support.google.com/docs/answer/78413?hl=en\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T09:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-ie/111795",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>می‌خوای یه عکس نشون بدی و گوشی توی همون برنامه بمونه؟</b>\n\nدر Accessibility قابلیت Guided Access و رمز خروجش را تنظیم کن. برنامهٔ مدنظر را باز کن و از میان‌بر دسترسی‌پذیری برای شروع استفاده کن. اول ورود و خروج را خودت امتحان کن؛ قفل یک برنامه لزوماً جلوی دیدن محتوای دیگر داخل همان برنامه را نمی‌گیرد.\n\n<a href=\"https://support.apple.com/en-ie/111795\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T09:40:00Z",
+    "cat": "ai",
+    "source": "https://support.google.com/gemini/answer/16047321?hl=en-6",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "🤖 <b>پیش‌نویس Gemini رو برای اصلاح به داکس ببر</b>\n\nبرای متن ساخته‌شده در Canvas نسخهٔ وب، گزینهٔ Export to Docs را بزن تا ادامهٔ اصلاح در یک سند انجام شود. برای متن گروهی، قبل از اشتراک‌گذاری بررسی کن چه اطلاعاتی داخلش مانده و چه کسی به سند دسترسی دارد.\n\n<a href=\"https://support.google.com/gemini/answer/16047321?hl=en-6\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T10:20:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/chrome/answer/2391819",
+    "posted": true,
+    "silent": true,
+    "caption": "⚡ <b>تب‌های یک پروژه رو با یک کلیک جمع کن</b>\n\nروی تب راست‌کلیک کن و Add tab to group را بزن. به گروه اسم بده و تب‌های همان پروژه را داخلش بکش. کلیک روی اسم گروه فقط آن را جمع می‌کند؛ با Delete group اشتباه نگیر.\n\n<a href=\"https://support.google.com/chrome/answer/2391819\">منبع رسمی</a>",
+    "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/chrome.jpg"
+  },
+  {
+    "at": "2026-12-10T11:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/translate/answer/6142473?hl=en-YT",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>ترجمهٔ بدون اینترنت؛ قبل از بیرون رفتن تستش کن</b>\n\nدر Google Translate برای زبان‌هایی که علامت دانلود دارند، بستهٔ زبان لازم را با اینترنت بگیر. یک جمله را در حالت پرواز امتحان کن. پشتیبانی آفلاین همهٔ زبان‌ها و همهٔ حالت‌ها یکسان نیست.\n\n<a href=\"https://support.google.com/translate/answer/6142473?hl=en-YT\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T11:40:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/accounts/answer/1187538?hl=en-GB",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>اگر گوشیِ تأیید دومرحله‌ای دستت نبود چی؟</b>\n\nاگر Google 2-Step Verification فعاله، Backup codes را از قسمت امنیت بگیر و یک نسخهٔ امن خارج از همان گوشی نگه دار. هر کد برای یک‌بار استفاده است؛ اسکرین‌شاتش را برای کسی نفرست.\n\n<a href=\"https://support.google.com/accounts/answer/1187538?hl=en-GB\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T12:20:00Z",
+    "cat": "mobile",
+    "source": "https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames",
+    "posted": true,
+    "silent": true,
+    "caption": "⚡ <b>برای شروع چت در Signal لازم نیست شماره‌ات رو به طرف بدی</b>\n\nنام کاربری دقیق یا لینک آن را بده و در Settings → Privacy → Phone Number مشخص کن چه کسی شماره‌ات را می‌بیند یا با شماره پیدایت می‌کند. نام کاربری جای شمارهٔ لازم برای ثبت‌نام را نمی‌گیرد.\n\n<a href=\"https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames\">منبع رسمی</a>",
+    "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/signal.jpg"
+  },
+  {
+    "at": "2026-12-10T13:00:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/docs/answer/11528737?co=GENIE.Platform%3DDesktop&hl=en",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>جدول عریض توی داکس جا نمی‌شه؟ حالت بدون صفحه رو ببین</b>\n\nاگر سند برای خواندن روی صفحه است، File → Page setup → Pageless را امتحان کن. قبل از تحویل نسخهٔ چاپی دوباره Pages را مرور کن، چون صفحه‌بندی صحنهٔ چاپ با نمای پیوسته فرق دارد.\n\n<a href=\"https://support.google.com/docs/answer/11528737?co=GENIE.Platform%3DDesktop&amp;hl=en\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T13:40:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-euro/guide/iphone/iph80ba26e1f/ios",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>لیست خرید آیفون رو بر اساس بخش فروشگاه مرتب کن</b>\n\nدر Reminders یک فهرست از نوع Groceries بساز و چند قلم اضافه کن تا دسته‌بندی خودکار را ببینی. اگر یک جنس جای اشتباهی رفت جابه‌جایش کن. عملکرد دسته‌بندی ممکن است با زبان دستگاه متفاوت باشد.\n\n<a href=\"https://support.apple.com/en-euro/guide/iphone/iph80ba26e1f/ios\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T13:50:00Z",
+    "cat": "iran",
+    "source": "https://li.neshan.org/blog/free-map-service-for-startups/",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "نقشهٔ پایهٔ نشان برای کسب‌وکارهای نوپا؛ چطور درخواست بدیم؟",
+      "body": "اگر برای سایت یا اپت فقط نمایش نقشه لازم داری، مثلاً می‌خوای شعبه‌ها یا محدودهٔ ارسال را نشان بدهی، نشان برای تیم‌های نوپا اعتبار حمایتی در نظر گرفته. طبق اعلام ۱۴ آذر، مبلغ ثابت و یکسانی برای همه اعلام نشده و اعتبار با نیاز و مرحلهٔ رشد کسب‌وکار تعیین می‌شود.\n\n<b>از کجا شروع کنیم؟</b> در پنل توسعه‌دهندگان نشان ثبت‌نام و احراز هویت کن. از بخش پشتیبانی، «ثبت درخواست جدید» را باز کن و درخواست استفادهٔ رایگان از نقشه بده. اگر پذیرفته شد، از نمونه‌ها و راهنمای SDK برای اضافه کردن نقشه استفاده کن.\n\n<b>چه چیزی را قبل از شروع بپرسی؟</b> اگر محصولت باید مسیر بسازد یا آدرس را به مختصات تبدیل کند، پوشش این خدمات را جداگانه بپرس. برای روشن شدن نیاز، در درخواستت بنویس نقشه کجای محصول دیده می‌شود و مصرف تقریبی‌ات چقدر است. این پیشنهاد برای دقیق‌تر شدن درخواست است، نه شرط رسمی ثبت آن."
+    }
+  },
+  {
+    "at": "2026-12-10T13:51:00Z",
+    "cat": "news",
+    "source": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "ناسا چطور احتمال سرمای شدید را چند هفته جلوتر بررسی می‌کند؟",
+      "body": "برای تصمیمی مثل آماده‌کردن شبکهٔ برق، دانستن ساعت شروع سرما تنها سؤال نیست. گاهی از چند هفته قبل، همین که احتمال یک موج سرمای غیرعادی بالاتر از معمول باشد، به تصمیم‌گیرها فرصت بررسی می‌دهد. ناسا ۹ دسامبر از نسخهٔ تازهٔ مدل میان‌مدت S2S گفت.\n\n<b>آب اقیانوس چرا مهم است؟</b> تغییر دمای آب و مقدار برف روی زمین می‌تواند مدت بیشتری از یک الگوی جوی روزانه دوام بیاورد. مدل از مشاهدات ماهواره‌ای و داده‌های دیگر استفاده می‌کند و چند شبیه‌سازی را با شرایط اولیهٔ کمی متفاوت اجرا می‌کند تا دامنهٔ نتایج ممکن را بسنجد.\n\n<b>یک نمونه از گزارش:</b> در بازآزمایی سرمای شدید تگزاس در سال ۲۰۲۱، خروجی مدل از سه هفته قبل احتمال رویداد را حدود ۴۰ درصد نشان داد؛ احتمال تاریخی حدود ۵ درصد بود. این بررسی بعد از رویداد انجام شده، و حتی ۴۰ درصد هم به معنی پیش‌بینی قطعی آن سرمای خاص نیست."
+    }
+  },
+  {
+    "at": "2026-12-10T13:52:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/drive/answer/2409045",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "PDF اصلاح شد؟ همان فایل را در گوگل‌درایو به‌روزرسانی کن",
+      "body": "فرض کن برای یک تیم لینک کاتالوگ را فرستادی و حالا یک جدول داخل PDF غلط درآمده. اگر فایل دوم را جداگانه بارگذاری کنی، آدم‌ها ممکن است همچنان نسخهٔ اول را باز کنند. به‌جای ساختن فایل مستقل، نسخهٔ تازه را برای همان فایل قبلی بارگذاری کن.\n\n<b>در نسخهٔ وب Drive:</b> فایل را انتخاب کن، از منوی More سراغ File information و Manage versions برو و Upload new version را بزن. بعد از بارگذاری، همان فایل را دوباره باز کن و مثلاً شمارهٔ نسخه یا صفحهٔ تغییرکرده را بررسی کن.\n\n<b>نسخهٔ قبلی مهم است؟</b> در Manage versions می‌توانی روی نسخهٔ لازم Keep forever بگذاری یا آن را دانلود کنی. گوگل می‌گوید نسخه‌های عادی ممکن است پس از ۳۰ روز یا وجود ۱۰۰ نسخهٔ جدیدتر حذف شوند. تاریخچهٔ خودِ Docs و Sheets جداست."
+    }
+  },
+  {
+    "at": "2026-12-10T13:53:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-gb/accounts-billing/security/sign-in-options-in-windows",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "وقتی از میز دور می‌شی، گوشی می‌تونه به قفل ویندوز کمک کنه",
+      "body": "اگر کامپیوتر مشترک یا صفحه‌نمایش رو به راهرو داری، باز ماندن یک پنجرهٔ کاری حتی برای چند ثانیه دردسرساز است. Dynamic Lock در ویندوز از اتصال بلوتوث گوشیِ جفت‌شده استفاده می‌کند تا پس از دور شدن، رایانه را قفل کند.\n\n<b>راه‌اندازی:</b> گوشی را از تنظیمات Bluetooth &amp; devices با رایانه جفت کن. بعد در Settings → Accounts → Sign-in options، بخش Dynamic lock را باز کن و اجازهٔ قفل خودکار هنگام دور بودن را فعال کن.\n\n<b>یک بار عمداً آزمایش کن:</b> گوشی را همراه ببر و برای بررسی نتیجه به میز برگرد. قفل شدن آنی نیست و اگر گوشی روی میز بماند، این روش کمکی نمی‌کند. اگر خروج فوری است یا چیزی حساس روی صفحه است، از میان‌بر Windows + L استفاده کن."
+    }
+  },
+  {
+    "at": "2026-12-10T13:54:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "قبل از روشن کردن پاک‌سازی خودکار ویندوز، این سه جا را بخوان",
+      "body": "ممکن است علت پر شدن درایو ویندوز فایل‌های موقت باشد، یا دانلودهای بزرگی که هنوز لازمشان داری. Storage Sense می‌تواند بخشی از پاک‌سازی را خودکار کند، اما اول باید مشخص کنی چه چیزهایی اجازهٔ حذف یا تغییر دارند.\n\n<b>مسیر:</b> Settings → System → Storage → Storage Sense. قبل از شروع، سه گزینه را مرور کن: زمان خالی شدن سطل بازیافت، پاک کردن فایل‌های Downloads، و آنلاین‌ماندن نسخهٔ محلی فایل‌های ابری. فایل‌های Downloads تا وقتی سیاست حذف را تنظیم نکنی به‌صورت پیش‌فرض پاک نمی‌شوند.\n\n<b>برای شروع:</b> اگر هنوز فایلی را از سطل بازیافت لازم داری، اول برگردانش. دانلودهای مهم را از پوشهٔ موقت کار جدا کن، و فایل‌های ابری لازم برای کار آفلاین را در سرویس خود با گزینهٔ نگه‌داری روی دستگاه مشخص کن. بعد از اولین اجرا، از صفحهٔ Storage ببین کدام بخش تغییر کرده."
+    }
+  },
+  {
+    "at": "2026-12-10T14:20:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/youtube/answer/14106294?co=GENIE.Platform%3DAndroid&hl=en-80",
+    "posted": true,
+    "silent": true,
+    "caption": "⚡ <b>صدای یوتیوب یهو بلند می‌شه؟ این گزینه رو چک کن</b>\n\nدر تنظیمات همان ویدیو Stable volume را پیدا کن. اختلاف بخش‌های آرام و بلند را کم می‌کند. روی بعضی ویدیوها گزینه قابل‌استفاده نیست؛ برای موسیقی می‌توانی روشن و خاموش بودنش را مقایسه کنی.\n\n<a href=\"https://support.google.com/youtube/answer/14106294?co=GENIE.Platform%3DAndroid&amp;hl=en-80\">منبع رسمی</a>",
+    "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/volume.jpg"
+  },
+  {
+    "at": "2026-12-10T15:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.mozilla.org/en-US/kb/relay-masks-android",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>برای یک ثبت‌نام، ایمیل اصلی‌ت رو منتشر نکن</b>\n\nدر فایرفاکس اندروید سازگار، با حساب موزیلا که Relay روی آن فعال است، ببین هنگام وارد کردن ایمیل گزینهٔ ماسک داری یا نه. ماسک ایمیل را به صندوق خودت هدایت می‌کند. برای حساب مهم، مطمئن شو دسترسی به ماسک را از دست نمی‌دهی.\n\n<a href=\"https://support.mozilla.org/en-US/kb/relay-masks-android\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T15:40:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/maps/answer/1628031?co=GENIE.Platform%3DAndroid&hl=en",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>گوگل‌مپ فاصلهٔ مستقیم دو نقطه رو هم می‌گه</b>\n\nدر اندروید روی نقطهٔ شروع نگه دار، Measure distance را بزن و نقطهٔ دوم را مشخص کن. این عدد مسیر رانندگی نیست؛ برای اندازه‌گیری یک مسیر شکسته چند نقطه اضافه کن.\n\n<a href=\"https://support.google.com/maps/answer/1628031?co=GENIE.Platform%3DAndroid&amp;hl=en\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T16:20:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-euro/guide/iphone/iph07c867f28/27/ios/27",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>روی آیفون یه الگوی ویبرهٔ مخصوص بساز</b>\n\nدر Settings → Sounds &amp; Haptics یکی از صداها و سپس Haptics را بزن. با Create New Vibration ریتم خودت را بساز و امتحانش کن. لازم نیست برای عوض کردن ریتم لرزش فایل صوتی نصب کنی.\n\n<a href=\"https://support.apple.com/en-euro/guide/iphone/iph07c867f28/27/ios/27\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T17:00:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "⚡ <b>متن توی اسکرین‌شات ویندوز رو دوباره تایپ نکن</b>\n\nاسکرین‌شات را در Snipping Tool باز کن و Text actions را بزن؛ بعد متن لازم را کپی کن. اعداد، فاصله‌ها و حروف شبیه هم را با تصویر مقایسه کن، مخصوصاً اگر کد یا شناسه است.\n\n<a href=\"https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-10T17:40:00Z",
+    "cat": "games",
+    "source": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+    "posted": true,
+    "silent": true,
+    "link": true,
+    "caption": "🎮 <b>برنده‌های اپ‌استور یه دستهٔ مشترک ندارن</b>\n\nدر فهرست جوایز ۲۰۲۶ اپل، برنده‌ها بر اساس دستگاه و دسته معرفی شده‌اند. اگر دنبال بازی گوشی هستی، مستقیم سراغ دستهٔ بازی آیفون برو؛ همهٔ گزینه‌های فهرست برای یک دستگاه یا با قیمت یکسان نیستند.\n\n<a href=\"https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/\">منبع رسمی</a>"
+  },
+  {
+    "at": "2026-12-11T05:25:00Z",
+    "cat": "free",
+    "source": "https://metto.ir/map?lang=fa",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Tehran%2C_Subway_station.jpg",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "نقشهٔ آنلاین متروی تهران؛ قبل از حرکت ایستگاه تعویض خط را پیدا کن",
+      "body": "وقتی دو خط مترو روی نقشه از کنار هم رد می‌شوند، الزاماً ایستگاه مشترک ندارند. برای سفری که باید وسط راه خط عوض کنی، اول در نقشهٔ آنلاین ایستگاه مبدأ و مقصد را پیدا کن. شماره و رنگ هر دو خط را یادداشت کن و محل تعویض خط را روی نقشه بررسی کن.\n\nاگر مقصدت یک انشعاب است، نام ایستگاه انتهایی جهت حرکت را با تابلوی سکو مقایسه کن. برای مسیرهای جدید یا تغییر ساعت، اطلاعیهٔ بهره‌بردار و تابلوهای ایستگاه را ملاک بگیر؛ نقشهٔ آنلاین به‌خودی‌خود گزارش زندهٔ اختلال نیست.\n\nعکس آرشیوی ایستگاه حسین‌آباد: <a href=\"https://commons.wikimedia.org/wiki/File:Tehran%2C_Subway_station.jpg\">Mehrraz</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>."
+    }
+  },
+  {
+    "at": "2026-12-11T05:26:00Z",
+    "cat": "free",
+    "source": "https://air.tehran.ir/",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tehran_Clean_Air_21_%282025_-_Tehran_Picture_Agency%29.jpg",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "شاخص هوای تهران را با عدد محله اشتباه نگیر",
+      "body": "یک عدد برای کل تهران، شرایط تک‌تک خیابان‌ها را نشان نمی‌دهد. اگر می‌خواهی دادهٔ آنلاین را مقایسه کنی، در درگاه شرکت کنترل کیفیت هوا علاوه بر شاخص کلی، نام ایستگاه و زمان ثبت را ببین. ایستگاه نزدیک‌تر معمولاً برای بررسی محلی نقطهٔ شروع بهتری است، ولی لزوماً شرایط دقیق خیابان تو را اندازه نمی‌گیرد.\n\nاعداد را فقط با بازهٔ یکسان مقایسه کن: یک عدد برخط و شاخص ۲۴ ساعته پاسخ یک سؤال نیستند. اگر برای ایستگاهی داده‌ای ثبت نشده، جای خالی را به معنی هوای پاک نگیر. عکس بالای مطلب آرشیوی است و وضعیت امروز را نشان نمی‌دهد.\n\nعکس آرشیوی تهران، ۲۰۲۵: <a href=\"https://commons.wikimedia.org/wiki/File:Tehran_Clean_Air_21_%282025_-_Tehran_Picture_Agency%29.jpg\">شایان مهرابی، آرش نجاری و محسن ابوالقاسم / آژانس عکس تهران</a>، <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
+    }
+  },
+  {
+    "at": "2026-12-11T05:27:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_ThinkPad_USB_TrackPoint_keyboard.jpg",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "Win + Z؛ به‌جای جابه‌جایی پنجره‌ها، برایشان جا تعیین کن",
+      "body": "برای اینکه هم‌زمان متن و منبعش را ببینی، پنجرهٔ متن را فعال کن و در ویندوز ۱۱ کلید Windows و Z را بزن. از چیدمان‌ها یکی را انتخاب کن، پنجره را در بخش مناسب بگذار و برای بخش دیگر، مرورگر یا فایل مرجع را انتخاب کن.\n\nبرای وارد کردن عددها یک چیدمان نصف‌به‌نصف معمولاً کفایت می‌کند. اگر گزارش یا PDF فضای بیشتری می‌خواهد، طرح نامتقارن را امتحان کن. تعداد طرح‌هایی که می‌بینی به اندازهٔ صفحه و پنجره بستگی دارد. اگر فقط چپ و راست می‌خواهی، Windows + فلش چپ یا راست راه مستقیم‌تری است.\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_USB_TrackPoint_keyboard.jpg\">Takeshi Kuboki</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>."
+    }
+  },
+  {
+    "at": "2026-12-11T05:28:00Z",
+    "cat": "free",
+    "source": "https://www.usb.org/cable_connector",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/90/P059724-370222.jpg",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "روی کابل USB-C فقط وات را نبین؛ سرعت داده سؤال جداگانه‌ای است",
+      "body": "کابلی که با آن گوشی را شارژ می‌کنی ممکن است برای انتقال یک آرشیو بزرگ انتخاب خوبی نباشد. پشتیبانی از توان شارژ و نرخ انتقال داده دو مشخصهٔ جداگانه‌اند. برای خرید یا عیب‌یابی، مشخصات کابل را جدا از درگاه کامپیوتر و حافظهٔ خارجی بخوان؛ کابل سریع‌تر نمی‌تواند درگاه یا حافظهٔ کندتر را سریع کند.\n\nروی بسته یا صفحهٔ سازنده دنبال نرخ داده با واحد Gbps بگرد و برای شارژ هم عدد وات را جدا بخوان. اگر سرعت مطمئن نیست، به‌جای اعتماد به شکل فیش، یک فایل بزرگ و غیرحساس را با دو کابل روی همان دستگاه و همان درگاه مقایسه کن.\n\nعکس کابل USB‑C: <a href=\"https://commons.wikimedia.org/wiki/File:P059724-370222.jpg\">Łukasz Kobus / European Commission</a>، <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
+    }
+  },
+  {
+    "at": "2026-12-11T05:29:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-us/102658",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Back_of_iPhone_8_and_iPhone_14_Pro_%2852818642919%29.jpg",
+    "caption": "",
+    "posted": true,
+    "site_only": true,
+    "site": {
+      "title": "در آیفون کارکرده، «قطعهٔ اصلی» با «بدون تعمیر» یکی نیست",
+      "body": "پیش از خرید آیفون کارکرده، در مدل و نسخهٔ سازگار به Settings → General → About برو و بخش Parts and Service History را بررسی کن. اگر کنار قطعه Genuine می‌بینی، یعنی در تعمیر از قطعه و فرایند اصلی اپل استفاده شده؛ نه اینکه هیچ قطعه‌ای عوض نشده است. Unknown هم همیشه مترادف تقلبی نیست: ممکن است قطعه درست کار نکند یا پس از تعمیر تأیید نشده باشد.\n\nقطعاتی که در این بخش دیده می‌شوند به مدل دستگاه بستگی دارند و اپل فقط آخرین سرویس هر قطعه را نشان می‌دهد. نبودن بخش را تضمین سلامت ندان. دوربین، تاچ و امکاناتی را که واقعاً برایت مهم‌اند روی خود دستگاه تست کن.\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Back_of_iPhone_8_and_iPhone_14_Pro_%2852818642919%29.jpg\">Alan Levine</a>، <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>."
+    }
+  },
+  {
+    "at": "2026-12-11T05:40:00Z",
+    "cat": "news",
+    "source": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+    "caption": "<b>ریویان از تاکسی بدون‌رانندهٔ D2 رونمایی کرد</b>\n\nاین مدل از پلتفرم R2 استفاده می‌کنه و ریویان می‌گه قرار است سال ۲۰۲۸ در شبکهٔ اوبر راه بیفته. در شیشه‌های جانبی می‌شه اطلاعاتی مثل حروف اول اسم مسافر رو دید؛ چیزی که موقع پیدا کردن ماشین به درد می‌خوره. عکس، <b>R2 معمولی</b>ه، نه خود D2.\n\n<a href=\"https://rivian.com/stories/rivian-autonomy-and-ai-day-2026\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:RivianR2.jpg\">عکس: Lcaa9</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · بدون تغییر",
+    "posted": true,
+    "silent": true,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/17/RivianR2.jpg"
+  },
+  {
+    "at": "2026-12-11T06:20:00Z",
+    "cat": "news",
+    "source": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+    "caption": "<b>این نقطهٔ تندرو توی آسمون، فضاپیمای ناساست</b>\n\nوسط کادر رو نگاه کن: نقطه‌ای که سریع‌تر جابه‌جا می‌شه «اروپا کلیپر»ه. تلسکوپ پالومار موقع گذر ۳ دسامبر از نزدیک زمین، فضاپیما رو دید. نقطهٔ کم‌نور و کندتر بالای اون یه سیارکه که اتفاقی وارد قاب شده. ویدیو از کنار هم گذاشتن رصدهای واقعی به‌دست اومده. برای کسی که اهل نجومه بفرست.\n\n<a href=\"https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/\">منبع اصلی</a>\nویدیو: R. DeColibus / B. Buratti, NASA/JPL-Caltech/Palomar Observatory",
+    "posted": true,
+    "silent": true,
+    "video_src": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26825/animations/PIA26825.mp4"
+  },
+  {
+    "at": "2026-12-11T08:20:00Z",
+    "cat": "mobile",
+    "source": "https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen",
+    "caption": "<b>SSD مغناطیسی سامسونگ؛ عدد ۴۰۰۰ دقیقاً برای چیه؟</b>\n\nسامسونگ P7 Wanderer رو برای کار با گوشی و تولید محتوا معرفی کرده. ۴۰۰۰ مگابایت‌برثانیه سقف سرعت <b>خواندن ترتیبی</b> در شرایط سازنده و با USB4 سازگاره، نه سرعت قطعی ضبط روی هر گوشی. قبل از خرید، اول پشتیبانی گوشی از ضبط روی حافظهٔ خارجی و بعد سرعت درگاه و کابل رو چک کن.\n\n<a href=\"https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen\">منبع اصلی</a>\n\nعکس آرشیوی مدل T5؛ نه P7: <a href=\"https://commons.wikimedia.org/wiki/File:Samsung_T5_Portable_External_SSD_%28Solid_State_Drive%29_%2843544308485%29.jpg\">Tony Webster</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>.",
+    "posted": true,
+    "silent": true,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Samsung_T5_Portable_External_SSD_%28Solid_State_Drive%29_%2843544308485%29.jpg"
+  },
+  {
+    "at": "2026-12-11T09:40:00Z",
+    "cat": "games",
+    "source": "https://store.steampowered.com/gamerecording",
+    "caption": "<b>لحظهٔ خوب بازی از دست رفت؟ استیم می‌تونه از قبل ضبط کرده باشه</b>\n\nدر Steam Game Recording، ضبط پس‌زمینه رو برای بازی موردنظر روشن کن. بعد از بازی روی تایم‌لاین برو، فقط همون صحنه رو برش بزن و MP4 بگیر. عکس، نمای واقعی Steam Machine است؛ برای استفاده از این قابلیت لازم نیست خودِ این دستگاه رو بخری. برای هم‌تیمی‌ای که همیشه می‌گه «کاش ضبط کرده بودم» بفرست.\n\n<a href=\"https://store.steampowered.com/gamerecording\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:Steam_machine_front.jpg\">عکس: Masem</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · بدون تغییر",
+    "posted": true,
+    "silent": true,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Steam_machine_front.jpg"
+  },
+  {
+    "at": "2026-12-11T12:20:00Z",
+    "cat": "news",
+    "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "caption": "<b>اولین عکس‌های تلسکوپ رومن چه فرقی دارن؟</b>\n\nناسا ۷ دسامبر هفت تصویر از تلسکوپ رومن منتشر کرد. یکی از آن‌ها نمای سحابی جبار است که از کنار هم گذاشتن هشت میدان دید ساخته شده. عکسِ این پست از مراسم رونماییه: نیکی فاکس دارد تصویر دیگری از مجموعه، یعنی ابر ماژلانی بزرگ، را معرفی می‌کند.\n\n<a href=\"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\">منبع اصلی</a>\n<a href=\"https://commons.wikimedia.org/wiki/File:NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-030).jpg\">عکس مراسم: NASA Ames / Brandon Torres Navarrete</a>",
+    "posted": true,
+    "silent": true,
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg/1280px-NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_%28ACD26-0161-030%29.jpg"
+  },
+  {
+    "at": "2026-12-11T13:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/guide/iphone/use-sound-recognition-iphf2dc33312/ios",
+    "caption": "<b>زنگ در رو نمی‌شنوی؟ آیفون می‌تونه بهت اعلان بده</b>\n\nSettings ← Accessibility ← Sound Recognition. بعد از فعال‌سازی، صدای موردنظرت مثل زنگ در رو انتخاب کن و در محیط واقعی تستش کن. برای هشدارهای اضطراری به این قابلیت به‌تنهایی تکیه نکن.\n\n<a href=\"https://support.apple.com/en-lamr/guide/iphone/iphf2dc33312/27/ios/27\">منبع و راهنما</a>\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Doorbell_button.jpg\">drb400atx</a>، <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>.",
+    "posted": true,
+    "silent": true,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/92/Doorbell_button.jpg"
+  },
+  {
+    "at": "2026-12-11T14:20:00Z",
+    "cat": "news",
+    "source": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "caption": "<b>آخر هفته دنبال شهاب می‌گردی؟ لازم نیست صورت فلکی رو بلد باشی</b>\n\nناسا اوج بارش جوزایی رو شب ۱۳ تا ۱۴ دسامبر، برابر با شب ۲۲ به ۲۳ آذر، پیش‌بینی کرده. رد شهاب‌ها می‌تونه تو بخش‌های مختلف آسمون دیده بشه؛ لازم نیست مستقیم به صورت فلکی جوزا زل بزنی. دنبال افق باز و نور مصنوعی کمتر باش و قبل از رفتن، ابرناکی محل رو چک کن.\n\nعکس واقعی از کویر مرکزی ایران، آرشیو ۲۰۱۵: <a href=\"https://commons.wikimedia.org/wiki/File:Geminid_meteor_shower.jpg\">Amir shahcheraghian</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.\n<a href=\"https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/\">راهنمای رصد ناسا</a>",
+    "posted": true,
+    "silent": true,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Geminid_meteor_shower.jpg"
+  },
+  {
+    "at": "2026-12-11T15:40:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-gb/111772",
+    "caption": "<b>با دو ضربه به پشت آیفون یه کار تکراری رو انجام بده</b>\n\nدر آیفون سازگار از Settings ← Accessibility ← Touch ← Back Tap، برای Double Tap یا Triple Tap یه عمل مثل Screenshot انتخاب کن. روی قاب فعلی‌ات امتحان کن؛ اگر ناخواسته اجرا می‌شه، سه‌ضربه رو امتحان کن.\n\n<a href=\"https://support.apple.com/en-gb/111772\">منبع و راهنما</a>\n\nعکس: <a href=\"https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_14_Blue.jpg\">メイド理世</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.",
+    "posted": true,
+    "silent": true,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Back_view_of_iPhone_14_Blue.jpg"
+  },
+  {
+    "at": "2026-12-11T17:40:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/chrome/answer/10051760?co=GENIE.Platform%3DDesktop&hl=en",
+    "caption": "<b>لینک بلند رو از نمایشگر کامپیوتر مستقیم به گوشی ببر</b>\n\nدر کروم دسکتاپ برای صفحهٔ باز، گزینهٔ Create QR code رو از منوی Cast, save, and share انتخاب کن. گوشی با دوربین کد رو می‌خونه. برای صفحهٔ خصوصی، مجوز ورود همچنان لازمه.\n\n<a href=\"https://support.google.com/chrome/answer/10051760?co=GENIE.Platform%3DDesktop&amp;hl=en\">منبع و راهنما</a>\n\nعکس نمونهٔ اسکن QR: <a href=\"https://commons.wikimedia.org/wiki/File:QR_Code_use.jpg\">Frank Edens</a>، <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>.",
+    "posted": true,
+    "silent": true,
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/QR_Code_use.jpg"
+  },
+  {
+    "at": "2026-11-02T12:00:00Z",
+    "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
+    "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
+    "source": "https://www.engadget.com/2303446/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/",
+    "posted": false,
+    "hold": true,
+    "cat": "games"
+  },
+  {
+    "at": "2026-11-17T16:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "",
+    "caption": "🎬 <b>۵ پرامپت برای ساخت ویدیوی ۴ تا ۶ ثانیه‌ای با هوش مصنوعی</b>\n\nفرمول ساده‌ی همه‌شون: سوژه + حرکت + حرکت دوربین + نور + سبک 👇\n\n1️⃣ <b>چای و باران</b>\n<code>Slow dolly-in on a steaming cup of tea on a wooden table beside a rainy window, warm soft light, shallow depth of field, calm mood, 5 seconds, cinematic</code>\n\n2️⃣ <b>خیابان شب</b>\n<code>A quiet city street at night after rain, neon reflections on the wet asphalt, a person with an umbrella walks away from the camera, slow tracking shot, cinematic, 6 seconds</code>\n\n3️⃣ <b>طبیعت و مه</b>\n<code>Aerial slow flight over a misty pine forest at sunrise, light rays through the fog, smooth drone movement, realistic, 6 seconds</code>\n\n4️⃣ <b>قهوه‌ریزی</b>\n<code>Macro shot of coffee being poured into a white cup, steam rising, slow motion, dark background with soft side light, 4 seconds</code>\n\n5️⃣ <b>گربه کنار پنجره</b>\n<code>A cat sitting on a windowsill watching snow fall outside, gentle camera push-in, soft daylight, cozy atmosphere, 5 seconds</code>\n\n💡 <b>نکته‌ها:</b>\n▪️ فقط یه حرکت اصلی توی هر پرامپت بنویس؛ چند حرکت همزمان معمولاً خراب می‌شه\n▪️ حرکت دوربین رو صریح بنویس (dolly-in، tracking، aerial)\n▪️ انتظار نداشته باش بار اول عالی باشه؛ ۲ تا ۳ بار امتحان کن\n\n⚠️ <b>صادقانه:</b> ابزارهای ساخت ویدیو (مثل Kling، Hailuo، Veo، Runway و...) رو ما برای ایران تست نکردیم. بیشترشون ممکنه نیاز به فیلترشکن یا اعتبار/اشتراک داشته باشن و نسخه‌ی رایگانشون محدودیت داره. پرامپت‌ها رو برای هر ابزاری می‌تونی استفاده کنی.\n\n💬 تو از کدوم ابزار ویدیو بدون مشکل استفاده می‌کنی؟ کامنت بذار تا بقیه هم بدونن.\n\n#پرامپت_ویدیو #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "پنج پرامپت ویدیوی سینمایی کوتاه",
+      "body": "فرمول پرامپت ویدیو: سوژه، حرکت، حرکت دوربین، نور و سبک. پنج نمونه:\n\n<b>1. چای و باران</b>\n<code>Slow dolly-in on a steaming cup of tea on a wooden table beside a rainy window, warm soft light, shallow depth of field, calm mood, 5 seconds, cinematic</code>\n\n<b>2. خیابان شب</b>\n<code>A quiet city street at night after rain, neon reflections on the wet asphalt, a person with an umbrella walks away from the camera, slow tracking shot, cinematic, 6 seconds</code>\n\n<b>3. طبیعت و مه</b>\n<code>Aerial slow flight over a misty pine forest at sunrise, light rays through the fog, smooth drone movement, realistic, 6 seconds</code>\n\n<b>4. قهوه‌ریزی</b>\n<code>Macro shot of coffee being poured into a white cup, steam rising, slow motion, dark background with soft side light, 4 seconds</code>\n\n<b>5. گربه کنار پنجره</b>\n<code>A cat sitting on a windowsill watching snow fall outside, gentle camera push-in, soft daylight, cozy atmosphere, 5 seconds</code>\n\nتوجه: ابزارهای تولید ویدیو را برای کاربران ایران بررسی نکرده‌ایم. بسیاری از آن‌ها ممکن است نیازمند فیلترشکن یا اعتبار پولی باشند."
+    },
+    "posted": false,
+    "hold": true,
+    "hold_reason": "video tool availability/names not verified"
+  },
+  {
+    "at": "2026-11-21T16:30:00Z",
+    "cat": "ai",
+    "photo": "",
+    "source": "",
+    "caption": "🎥 <b>۵ پرامپت ویدیو برای ریل، استوری و پس‌زمینه</b>\n\n\n1️⃣ <b>چرخش گوشی</b>\n<code>A smartphone slowly rotating on a dark glossy surface, cyan and violet rim light, soft reflections, smooth orbit camera, 6 seconds, product commercial style</code>\n\n2️⃣ <b>ذرات و لوگو</b>\n<code>Glowing cyan particles flowing and forming a simple chip shape on a dark navy background, slow camera push-in, soft bloom, 5 seconds</code>\n\n3️⃣ <b>دست و صفحه‌کلید</b>\n<code>Close-up of hands typing on a laptop keyboard at night, soft screen glow on the face out of focus, slow rack focus, 5 seconds, cinematic</code>\n\n4️⃣ <b>رباتِ پرنده</b>\n<code>A small friendly white robot floating through a bright modern room, gentle handheld camera follow, soft daylight, 6 seconds, 3D animation style</code>\n\n5️⃣ <b>لوپ آرام</b>\n<code>Seamless loop: slow-moving gradient waves in navy, cyan and violet, smooth, minimal, calm, 6 seconds, no objects</code>\n\n💡 برای استوری، آخرش اضافه کن <code>vertical 9:16</code>.\n\n⚠️ مثل پست قبلی: ابزارهای ویدیو رو ما برای ایران تست نکردیم و ممکنه فیلترشکن یا اشتراک بخوان.\n\n💬 این هفته چی ساختی؟ همین‌جا برامون بفرست.\n📌 برای دوستی که ریل می‌سازه بفرست 👀\n\n#پرامپت_ویدیو #هوش_مصنوعی\n\n⚡ تک‌روز | @techrooz_fa",
+    "site": {
+      "title": "پنج پرامپت ویدیو برای محتوا و تبلیغ",
+      "body": "پنج پرامپت ویدیوی کوتاه برای ریل، استوری و پس‌زمینه:\n\n<b>1. چرخش گوشی</b>\n<code>A smartphone slowly rotating on a dark glossy surface, cyan and violet rim light, soft reflections, smooth orbit camera, 6 seconds, product commercial style</code>\n\n<b>2. ذرات و لوگو</b>\n<code>Glowing cyan particles flowing and forming a simple chip shape on a dark navy background, slow camera push-in, soft bloom, 5 seconds</code>\n\n<b>3. دست و صفحه‌کلید</b>\n<code>Close-up of hands typing on a laptop keyboard at night, soft screen glow on the face out of focus, slow rack focus, 5 seconds, cinematic</code>\n\n<b>4. رباتِ پرنده</b>\n<code>A small friendly white robot floating through a bright modern room, gentle handheld camera follow, soft daylight, 6 seconds, 3D animation style</code>\n\n<b>5. لوپ آرام</b>\n<code>Seamless loop: slow-moving gradient waves in navy, cyan and violet, smooth, minimal, calm, 6 seconds, no objects</code>\n\nبرای استوری در پایان عبارت vertical 9:16 را اضافه کنید. ابزارهای تولید ویدیو برای کاربران ایران بررسی نشده‌اند و ممکن است نیاز به فیلترشکن یا اشتراک داشته باشند."
+    },
+    "posted": false,
+    "hold": true,
+    "hold_reason": "video tool availability/names not verified"
+  },
+  {
+    "at": "2026-12-11T05:00:00Z",
+    "cat": "news",
+    "source": "https://samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world",
+    "caption": "<b>عینک هوشمند سامسونگ از کجا عرضه می‌شه؟</b>\n\nسامسونگ ۱۰ دسامبر رو برای شروع فروش در آمریکا و کرهٔ جنوبی اعلام کرده؛ طراحی‌ها از Gentle Monster و Warby Parker هستن. این اعلامیه به معنی عرضه در ایران نیست. اگه به خرید فکر می‌کنی، قبل از قیمت، سازگاری مدل گوشیت رو توی جدول رسمی چک کن.\n\n<a href=\"https://samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T07:00:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/calendar/answer/7638168?hl=en-US-u-mu-fahrenhe",
+    "caption": "<b>جلسه توی ساعت مرخصی؟ این گزینهٔ تقویم گوگل رو ببین</b>\n\nاگر توی حساب کاری‌ات گزینهٔ Out of office فعاله، برای زمان مرخصی یه رویداد از همین نوع بساز. قبل از ذخیره مشخص کن کدوم دعوت‌ها رد بشن و پیام رد دعوت رو هم بخون.\n\n<a href=\"https://support.google.com/calendar/answer/7638168?hl=en-US-u-mu-fahrenhe\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T07:40:00Z",
+    "cat": "free",
+    "source": "https://support.mozilla.org/en-US/kb/take-screenshots-firefox?redirectlocale=en-US&redirectslug=firefox-screenshots",
+    "caption": "<b>عکس از یه صفحهٔ بلند، بدون چسبوندن چند اسکرین‌شات</b>\n\nدر فایرفاکس دسکتاپ، روی بخش خالی صفحه راست‌کلیک کن و Take Screenshot رو بزن. Save full page کل صفحهٔ وب رو یک‌جا می‌گیره. قبل از اشتراک، بخش‌های خارج از دید اولیه رو هم مرور کن.\n\n<a href=\"https://support.mozilla.org/en-US/kb/take-screenshots-firefox?redirectlocale=en-US&amp;redirectslug=firefox-screenshots\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T09:00:00Z",
+    "cat": "ai",
+    "source": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
+    "caption": "<b>توی چت هوش مصنوعی، فرم واقعی می‌بینی؟</b>\n\nمایکروسافت ۹ دسامبر در گزارش Copilot Studio از پیش‌نمایش MCP Apps گفت: ابزار می‌تونه رابط تعاملی داخل گفت‌وگو نشون بده. فرقش با جواب متنی اینه که کاربر می‌تونه همان‌جا با فرم یا ابزار تعامل کنه. این خبر دربارهٔ Copilot Studioئه، نه فعال‌شدن قابلیت برای همهٔ کاربران Copilot.\n\n<a href=\"https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T10:20:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/android/answer/14508957?hl=en",
+    "caption": "<b>اسم چیزی رو توی تصویر نمی‌دونی؟ لازم نیست از برنامه بیرون بیای</b>\n\nروی اندروید سازگار، دکمهٔ خانه یا نوار پیمایش پایین رو نگه دار و دور سوژه خط بکش. Circle to Search از همون بخش صفحه جست‌وجو می‌کنه. برای عکس یا صفحه‌ای که اطلاعات خصوصی داره، ازش استفاده نکن.\n\n<a href=\"https://support.google.com/android/answer/14508957?hl=en\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T11:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/maps/answer/6257830",
+    "caption": "<b>آدرس تکراری رو با اسم دلخواهت توی گوگل‌مپ پیدا کن</b>\n\nمکان رو باز کن و اگر Add a label رو می‌بینی، براش یه برچسب خصوصی مثل «پارکینگ کلاس» بذار. دفعهٔ بعد به‌جای اسم دقیق خیابون، همون برچسب رو جست‌وجو کن. برچسب برای حساب خودته؛ اسم عمومی مکان عوض نمی‌شه.\n\n<a href=\"https://support.google.com/maps/answer/6257830\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T11:40:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/chrome/answer/12929150?hl=en-EN",
+    "caption": "<b>کروم با تب‌های زیاد کند می‌شه؟ تنظیم Memory Saver رو امتحان کن</b>\n\nدر کروم دسکتاپ از Settings ← Performance، گزینهٔ Memory Saver رو روشن کن. تب بلااستفاده وقتی برگردی ممکنه دوباره بارگذاری بشه؛ اگر یه سایت باید همیشه فعال بمونه، به استثناها اضافه‌اش کن.\n\n<a href=\"https://support.google.com/chrome/answer/12929150?hl=en-EN\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T13:40:00Z",
+    "cat": "free",
+    "source": "https://support.google.com/youtube/answer/10788593?hl=en-GB0",
+    "caption": "<b>یه بخش تمرینی یوتیوب رو دوباره‌ودوباره گوش کن</b>\n\nروی نسخهٔ دسکتاپ یوتیوب، روی پخش‌کننده راست‌کلیک کن و Loop رو بزن تا کل ویدیو تکرار بشه. برای تمرین یه عبارت، ویدیوی کوتاه‌تر بردار چون این گزینه فقط یک بخش از ویدیو رو جدا نمی‌کنه.\n\n<a href=\"https://support.google.com/youtube/answer/10788593?hl=en-GB0\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T15:00:00Z",
+    "cat": "news",
+    "source": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+    "caption": "<b>فایرفاکس برای رمزنگاریِ بعد از کوانتوم چه کار می‌کنه؟</b>\n\nموزیلا در گزارش تازه‌اش از جلو انداختن برنامهٔ مهاجرت به رمزنگاری پساکوانتومی گفته. این یه تغییر تدریجی در زیرساخت مرورگره، نه علامت اینکه رمز همهٔ سایت‌ها همین حالا شکسته. برای کاربر عادی، قدم عملی همون به‌روز نگه‌داشتن مرورگره.\n\n<a href=\"https://blog.mozilla.org/en/mozilla/post-quantum-transition/\">منبع اصلی</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T16:20:00Z",
+    "cat": "free",
+    "source": "https://support.microsoft.com/en-us/accessibility/windows/make-it-easier-to-focus-on-tasks",
+    "caption": "<b>حوصلهٔ خوندن مقاله روی مانیتور رو نداری؟ Edge می‌خونه</b>\n\nروی صفحهٔ وب، از منوی Edge گزینهٔ Read aloud رو بزن. نوار بالا برای مکث، تغییر سرعت یا انتخاب صداست. اول یه مقالهٔ کوتاه رو امتحان کن تا ببینی تلفظ زبانش برات مناسبه.\n\n<a href=\"https://support.microsoft.com/en-us/accessibility/windows/make-it-easier-to-focus-on-tasks\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-11T17:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.apple.com/en-ie/guide/iphone/iphcf0b71b0e/ios",
+    "caption": "<b>شمارهٔ روی جعبه رو با دوربین آیفون کپی کن</b>\n\nدوربین رو روی نوشته بگیر و اگر دکمهٔ Live Text ظاهر شد، متن رو انتخاب و Copy کن. شماره‌سریال رو قبل از استفاده با خود جعبه چک کن؛ صفر و حرف O همیشه به‌راحتی از هم تشخیص داده نمی‌شن.\n\n<a href=\"https://support.apple.com/en-ie/guide/iphone/iphcf0b71b0e/ios\">منبع و راهنما</a>",
+    "posted": false,
+    "silent": true,
+    "hold": true
+  },
+  {
+    "at": "2026-12-12T06:58:00Z",
+    "cat": "howto",
+    "source": "https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/06/Laptop_PC_Battery_Removed.jpg",
+    "caption": "",
+    "posted": true,
+    "silent": true,
+    "site_only": true,
+    "site": {
+      "title": "چطور قبل از خرید لپ‌تاپ کارکرده گزارش باتری ویندوز را بخوانیم؟",
+      "body": "فروشنده می‌گوید باتری سالم است؟ در ویندوز ۱۱، Command Prompt را با Run as administrator باز کن و دستور <code>powercfg /batteryreport</code> را اجرا کن. مسیر ذخیرهٔ فایل HTML روی همان صفحه چاپ می‌شود؛ فایل را در مرورگر باز کن.\n\nدر بخش Installed batteries دو عدد هم‌واحد را پیدا کن. Design Capacity ظرفیت طراحی باتری است و Full Charge Capacity برآورد ظرفیت فعلی در شارژ کامل. اگر اولی ۵۰ و دومی ۳۵ وات‌ساعت است، باتری حدود ۷۰ درصد ظرفیت طراحی‌اش را نگه می‌دارد. این عدد به معنی ۷۰ درصد زمان کارکرد نیست؛ نور صفحه، پردازنده و برنامه‌ها زمان واقعی را عوض می‌کنند.\n\nدر خرید حضوری، گزارش را روی همان لپ‌تاپ بگیر و یک تست کوتاه بدون شارژر هم انجام بده. اگر گزارش ناقص است یا اعداد عجیب‌اند، از روی یک عدد دربارهٔ سلامت باتری تصمیم نگیر. <a href=\"https://t.me/techrooz_fa\">آموزش‌های کوتاه تک‌روز در تلگرام</a>.\n\nعکس آرشیوی: <a href=\"https://commons.wikimedia.org/wiki/File:Laptop_PC_Battery_Removed.jpg\">Intel Free Press</a>، <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>."
+    }
+  },
+  {
+    "at": "2026-12-12T07:00:00Z",
+    "cat": "news",
+    "source": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+    "photo": "https://media.esa.int/global/public/common/misc/2026/12/esa-bepicolombo-10122026-13x19cm-jmai-2434.jpg?dl=",
+    "caption": "<b>از روی صدای رادیو فهمیدن دو مدارگرد از هم جدا شدن؟</b>\n\nنه از روی صدا؛ از تغییر خیلی کوچیک فرکانس سیگنال. شب ۹ دسامبر، بعد از جدایی دو مدارگرد بپی‌کلمبو در مدار عطارد، تیم کنترل تغییری دید که با تکان ناشی از جدا شدن «میو» جور بود. بعد هم از هر دو مدارگرد سیگنال رسید. عکس از همون اتاق کنترله، نه تصویری از خود جدایی در فضا.\n\n<a href=\"https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury\">گزارش آژانس فضایی اروپا</a> | عکس: <a href=\"https://www.esa.int/media/about-us/directorates/science/bepicolombo/bepicolombo-s-mission-control-for-mpo-mio-separation\">© ESA–J. Mai</a>",
+    "posted": false,
+    "silent": true
+  },
+  {
+    "at": "2026-12-12T07:40:00Z",
+    "cat": "gaming",
+    "source": "https://play0ad.com/download/",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/0_A.D._game_screenshot_Discovery.jpg",
+    "caption": "<b>یه بازی استراتژی رایگان برای کسایی که دلشون برای Age of Empires تنگ شده</b>\n\nتوی 0 A.D. از جمع کردن منابع و ساختن شهر شروع می‌کنی؛ بعد خودت تصمیم می‌گیری منابع رو خرج رشد شهر کنی یا ارتش. بازی متن‌بازه و نسخهٔ رسمی ویندوز، مک و لینوکس داره. این تصویر از گیم‌پلی نسخهٔ قدیمیه، نه ظاهر دقیق نسخهٔ امروز. برای رفیقی بفرست که هنوز عاشق بازی‌های استراتژیه.\n\n<a href=\"https://play0ad.com/download/\">دانلود رسمی</a> | تصویر: <a href=\"https://commons.wikimedia.org/wiki/File:0_A.D._game_screenshot_Discovery.jpg\">Wildfire Games، CC BY-SA 3.0</a> | کلیپ آرشیویِ کوتاه‌شده (در صورت نمایش): <a href=\"https://commons.wikimedia.org/wiki/File:0_A.D._-_Gameplay-Test_15052019_Full-HD.webm\">PantheraLeo1359531</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>",
+    "posted": false,
+    "silent": true,
+    "video_src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/0_A.D._-_Gameplay-Test_15052019_Full-HD.webm",
+    "video_max": 24
+  },
+  {
+    "at": "2026-12-12T09:00:00Z",
+    "cat": "mobile",
+    "source": "https://support.google.com/pixelphone/answer/2819519",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Rear_view_of_Google_Pixel_6_Pro.jpg",
+    "caption": "<b>مهمون اومده؟ لازم نیست رمز وای‌فای رو دونه‌دونه بگی</b>\n\nروی گوشی پیکسل برو Settings ← Network &amp; internet ← Internet. کنار شبکه‌ای که بهش وصلی، تنظیماتش رو باز کن و Share رو بزن. بعد از تأیید هویت، یه QR می‌بینی که مهمون می‌تونه با گوشی خودش اسکنش کنه. اسم منوها روی گوشی‌های دیگه ممکنه فرق کنه.\n\nخودِ QR هم راه ورود به شبکه‌ست؛ توی استوری یا گروه عمومی نذار. اگر مودمت شبکهٔ مهمان داره، کد همون شبکه رو بده.\n\n<a href=\"https://support.google.com/pixelphone/answer/2819519\">راهنمای گوگل</a> | عکس آرشیوی پیکسل: <a href=\"https://commons.wikimedia.org/wiki/File:Rear_view_of_Google_Pixel_6_Pro.jpg\">Miyako Fujimiya، CC0</a>",
+    "posted": false,
+    "silent": true
+  },
+  {
+    "at": "2026-12-12T10:30:00Z",
+    "cat": "ai",
+    "source": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Smartphone_with_ChatGPT_app_and_laptop_%2852917381683%29.jpg/1280px-Smartphone_with_ChatGPT_app_and_laptop_%2852917381683%29.jpg",
+    "caption": "<b>جوابِ هوش مصنوعی لینک داره؛ ولی لینک واقعاً همون حرف رو می‌زنه؟</b>\n\nدفعهٔ بعد که دربارهٔ یه خبر یا قابلیت جدید می‌پرسی، این جمله رو اضافه کن:\n«منبع اصلی و تاریخش رو بده، بعد بگو کجای صفحه ادعات رو تأیید می‌کنه.»\nبعد لینک رو باز کن و فقط عدد یا جملهٔ اصلی رو تطبیق بده. مثلاً «معرفی شد» لزوماً یعنی «برای همه فعال شد» نیست. این چک رو قبل از فوروارد کردن خبر انجام بده.\n\n<a href=\"https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt\">راهنمای جست‌وجو در ChatGPT</a> | عکس آرشیوی: <a href=\"https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_and_laptop_(52917381683).jpg\">Jernej Furman</a>، <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>",
+    "posted": false,
+    "silent": true
+  }
 ]
