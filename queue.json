@@ -777,6 +777,15 @@
   "video_max": 24
  },
  {
+  "at": "2026-12-12T09:00:00Z",
+  "cat": "mobile",
+  "source": "https://support.google.com/pixelphone/answer/2819519",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Rear_view_of_Google_Pixel_6_Pro.jpg",
+  "caption": "<b>مهمون اومده؟ لازم نیست رمز وای‌فای رو دونه‌دونه بگی</b>\n\nروی گوشی پیکسل برو Settings ← Network &amp; internet ← Internet. کنار شبکه‌ای که بهش وصلی، تنظیماتش رو باز کن و Share رو بزن. بعد از تأیید هویت، یه QR می‌بینی که مهمون می‌تونه با گوشی خودش اسکنش کنه. اسم منوها روی گوشی‌های دیگه ممکنه فرق کنه.\n\nخودِ QR هم راه ورود به شبکه‌ست؛ توی استوری یا گروه عمومی نذار. اگر مودمت شبکهٔ مهمان داره، کد همون شبکه رو بده.\n\n<a href=\"https://support.google.com/pixelphone/answer/2819519\">راهنمای گوگل</a> | عکس آرشیوی پیکسل: <a href=\"https://commons.wikimedia.org/wiki/File:Rear_view_of_Google_Pixel_6_Pro.jpg\">Miyako Fujimiya، CC0</a>",
+  "posted": true,
+  "silent": true
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -911,15 +920,6 @@
   "posted": false,
   "silent": true,
   "hold": true
- },
- {
-  "at": "2026-12-12T09:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.google.com/pixelphone/answer/2819519",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Rear_view_of_Google_Pixel_6_Pro.jpg",
-  "caption": "<b>مهمون اومده؟ لازم نیست رمز وای‌فای رو دونه‌دونه بگی</b>\n\nروی گوشی پیکسل برو Settings ← Network &amp; internet ← Internet. کنار شبکه‌ای که بهش وصلی، تنظیماتش رو باز کن و Share رو بزن. بعد از تأیید هویت، یه QR می‌بینی که مهمون می‌تونه با گوشی خودش اسکنش کنه. اسم منوها روی گوشی‌های دیگه ممکنه فرق کنه.\n\nخودِ QR هم راه ورود به شبکه‌ست؛ توی استوری یا گروه عمومی نذار. اگر مودمت شبکهٔ مهمان داره، کد همون شبکه رو بده.\n\n<a href=\"https://support.google.com/pixelphone/answer/2819519\">راهنمای گوگل</a> | عکس آرشیوی پیکسل: <a href=\"https://commons.wikimedia.org/wiki/File:Rear_view_of_Google_Pixel_6_Pro.jpg\">Miyako Fujimiya، CC0</a>",
-  "posted": false,
-  "silent": true
  },
  {
   "at": "2026-12-12T10:30:00Z",
