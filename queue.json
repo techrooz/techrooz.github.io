@@ -301,34 +301,6 @@
   }
  },
  {
-  "at": "2026-12-09T14:20:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/google-workspace-individual/answer/11608416",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>برای هماهنگی جلسه، چند بار «فلان ساعت خوبی؟» نفرست</b>\n\nاگر حساب گوگل تو Appointment schedules دارد، ساعت‌های آزاد را در تقویم تعریف کن و لینک رزرو را بده. اول خودت صفحهٔ رزرو را باز کن و منطقهٔ زمانی و مدت جلسه را چک کن. قابلیت‌های اضافی ممکن است به نوع حساب بستگی داشته باشند.\n\n<a href=\"https://support.google.com/google-workspace-individual/answer/11608416\">منبع رسمی</a>"
- },
- {
-  "at": "2026-12-09T15:00:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/102188",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>یه اپ کی به دوربین یا مکان دست زده؟</b>\n\nدر Settings → Privacy &amp; Security گزینهٔ App Privacy Report را روشن کن. گزارش از زمان روشن‌شدن جمع می‌شود و می‌تواند زمان استفاده از بعضی حسگرها و دامنه‌های تماس‌گرفته‌شده را نشان دهد. دیدن یک دامنه به‌تنهایی دلیل جاسوسی نیست.\n\n<a href=\"https://support.apple.com/en-ie/102188\">منبع رسمی</a>",
-  "photo": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/privacy.jpg"
- },
- {
-  "at": "2026-12-09T15:40:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows",
-  "posted": true,
-  "silent": true,
-  "caption": "⚡ <b>ویندوز شب‌ها رنگ صفحه رو گرم‌تر کنه؟</b>\n\nاز Settings → System → Display → Night light برنامهٔ شبانه بساز. برای مطالعه امتحانش کن؛ موقع اصلاح رنگ عکس یا ویدیو خاموشش کن تا رنگی را که واقعاً قرار است منتشر کنی بهتر ببینی.\n\n<a href=\"https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows\">منبع رسمی</a>",
-  "video_src": "https://raw.githubusercontent.com/TechRooz/techrooz.github.io/8e34471f796b4dc97969ee66bb533e5013130c5d/v/20261209-techrooz/night.mp4",
-  "video_max": 8
- },
- {
   "at": "2026-12-09T16:20:00Z",
   "cat": "mobile",
   "source": "https://support.apple.com/en-us/111106",
@@ -795,6 +767,43 @@
   "silent": true
  },
  {
+  "at": "2026-12-12T15:13:00Z",
+  "cat": "free",
+  "source": "https://support.microsoft.com/en-us/accessibility/office-accessibility/create-accessible-pdfs",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/72/Baum_David_System_90.jpg",
+  "caption": "",
+  "posted": true,
+  "silent": true,
+  "site_only": true,
+  "site": {
+   "title": "چطور از Word یک PDF قابل‌خواندن برای صفحه‌خوان بگیریم؟",
+   "body": "وقتی عنوان‌ها را فقط درشت می‌کنی، ظاهر سند عوض می‌شود اما صفحه‌خوان الزاماً نمی‌فهمد کجا فصل تازه شروع شده است. پیش از خروجی گرفتن، برای عنوان فصل‌ها Heading 1 و برای زیرعنوان‌ها Heading 2 را از بخش Styles انتخاب کن. برای عکس اطلاعاتی هم یک توضیح کوتاه بنویس که پیام عکس را منتقل کند.\n\nاز Review (بازبینی)، Accessibility Checker (بررسی دسترس‌پذیری) را اجرا کن و اخطارهای مرتبط را بررسی کن. در نسخهٔ رومیزی Word برای ویندوز، در Save As (ذخیره با نام) فرمت PDF را انتخاب کن. در Options (گزینه‌ها)، تیک Document structure tags for accessibility را نگه دار. مسیر مک یا نسخهٔ وب متفاوت است؛ صفحهٔ راهنمای مایکروسافت مسیر هرکدام را جدا نشان می‌دهد.\n\nقبل از فرستادن، یک بار سند را با صفحه‌خوان امتحان کن: آیا ترتیب خواندن منطقی است و می‌توان از عنوانی به عنوان بعدی رفت؟ ظاهر درست PDF به‌تنهایی این را تضمین نمی‌کند.\n\nعکس آرشیوی: Lommes؛ رایانهٔ مجهز به نمایشگر بریل | https://commons.wikimedia.org/wiki/File:Baum_David_System_90.jpg | CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ {
+  "at": "2026-12-12T15:14:00Z",
+  "cat": "free",
+  "source": "https://support.google.com/accounts/answer/3024190?hl=en",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/95/Google_data_center.jpg",
+  "caption": "",
+  "posted": true,
+  "silent": true,
+  "site_only": true,
+  "site": {
+   "title": "Google Takeout؛ اول یک خروجی کوچک بگیر، بعد آرشیو کامل",
+   "body": "اگر فقط می‌خواهی یک نسخه از داده‌های یک سرویس گوگل داشته باشی، لازم نیست از همهٔ حساب خروجی بگیری. در Google Takeout گزینهٔ Deselect all (لغو همهٔ انتخاب‌ها) را بزن و فقط سرویس موردنیازت را انتخاب کن. اگر گزینهٔ انتخاب زیربخش‌ها را دیدی، خروجی را به همان بخش‌هایی که لازم داری محدود کن.\n\nدر مرحلهٔ بعد، Export once (خروجی یک‌باره) و نوع فایل ZIP را انتخاب کن. آماده شدن آرشیو فوری نیست. بعد از دریافت، فایل را باز کن و چند موردی را که واقعاً لازم داری بررسی کن. اگر با داده‌های مهم سروکار داری، قبل از حذف هر چیزی یک نسخهٔ دوم هم در محل امن نگه دار. ساخت خروجی، داده‌های اصلی را از حساب پاک نمی‌کند.\n\nلینک دریافت یا فایل آرشیو را برای دیگران نفرست؛ بسته ممکن است اطلاعات شخصی بیشتری از چند فایل موردنظرت داشته باشد. برای ترفندهای کوتاه گوشی و حساب‌های آنلاین، کانال تک‌روز: https://t.me/techrooz_fa\n\nعکس آرشیوی: Lambtron؛ تصویر نمونه، نه محل نگهداری داده‌های حساب شما | https://commons.wikimedia.org/wiki/File:Google_data_center.jpg | CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ {
+  "at": "2026-12-12T15:15:00Z",
+  "cat": "news",
+  "source": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Voyager_testing_at_JPL.jpg",
+  "caption": "<b>وویجر ۱ صداش می‌رسید، اما حرفی برای خوندن نداشت</b>\n\nاز ۱۴ نوامبر فقط سیگنال حامل به زمین می‌رسید؛ یعنی تیم می‌فهمید موج رادیویی هنوز هست، ولی داده‌ای برای خوندن دریافت نمی‌کرد. ناسا می‌گه ۸ دسامبر داده‌های مهندسی دوباره رسیدن. این داده‌ها به تیم می‌گن خودِ فضاپیما چه وضعی داره؛ با داده‌های علمی ابزارها یکی نیستن.\n\n<a href=\"https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/\">گزارش ناسا</a> | عکس آرشیوی از آزمایش یک فضاپیمای وویجر در ۱۹۷۶: <a href=\"https://commons.wikimedia.org/wiki/File:Voyager_testing_at_JPL.jpg\">John Gregoire، NASA/JPL</a>.",
+  "posted": true,
+  "silent": true
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -931,15 +940,6 @@
   "hold": true
  },
  {
-  "at": "2026-12-12T15:15:00Z",
-  "cat": "news",
-  "source": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Voyager_testing_at_JPL.jpg",
-  "caption": "<b>وویجر ۱ صداش می‌رسید، اما حرفی برای خوندن نداشت</b>\n\nاز ۱۴ نوامبر فقط سیگنال حامل به زمین می‌رسید؛ یعنی تیم می‌فهمید موج رادیویی هنوز هست، ولی داده‌ای برای خوندن دریافت نمی‌کرد. ناسا می‌گه ۸ دسامبر داده‌های مهندسی دوباره رسیدن. این داده‌ها به تیم می‌گن خودِ فضاپیما چه وضعی داره؛ با داده‌های علمی ابزارها یکی نیستن.\n\n<a href=\"https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/\">گزارش ناسا</a> | عکس آرشیوی از آزمایش یک فضاپیمای وویجر در ۱۹۷۶: <a href=\"https://commons.wikimedia.org/wiki/File:Voyager_testing_at_JPL.jpg\">John Gregoire، NASA/JPL</a>.",
-  "posted": false,
-  "silent": true
- },
- {
   "at": "2026-12-13T05:50:00Z",
   "cat": "mobile",
   "source": "https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27",
@@ -947,33 +947,5 @@
   "caption": "<b>آیفون سایلنته ولی می‌خوای زنگ یه نفر رو از دست ندی؟</b>\n\n۱) Contacts (مخاطبان) رو باز کن و همون نفر رو انتخاب کن.\n۲) Edit (ویرایش) ← Ringtone (آهنگ زنگ) ← Emergency Bypass رو روشن کن.\n۳) با یه تماس آزمایشی چک کن. این استثنا فقط برای همون مخاطبه؛ برای پیامک جداگانه Text Tone رو ببین.\n\nاین رو برای کسی بفرست که همیشه گوشیش سایلنته ولی منتظر تماس خونه‌ست.\n<a href=\"https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27\">راهنمای اپل</a> | عکس آرشیوی: <a href=\"https://commons.wikimedia.org/wiki/File:Apple_iPhone_15.jpg\">IPHONE 15</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.",
   "posted": false,
   "silent": true
- },
- {
-  "at": "2026-12-12T15:13:00Z",
-  "cat": "free",
-  "source": "https://support.microsoft.com/en-us/accessibility/office-accessibility/create-accessible-pdfs",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/72/Baum_David_System_90.jpg",
-  "caption": "",
-  "posted": true,
-  "silent": true,
-  "site_only": true,
-  "site": {
-   "title": "چطور از Word یک PDF قابل‌خواندن برای صفحه‌خوان بگیریم؟",
-   "body": "وقتی عنوان‌ها را فقط درشت می‌کنی، ظاهر سند عوض می‌شود اما صفحه‌خوان الزاماً نمی‌فهمد کجا فصل تازه شروع شده است. پیش از خروجی گرفتن، برای عنوان فصل‌ها Heading 1 و برای زیرعنوان‌ها Heading 2 را از بخش Styles انتخاب کن. برای عکس اطلاعاتی هم یک توضیح کوتاه بنویس که پیام عکس را منتقل کند.\n\nاز Review (بازبینی)، Accessibility Checker (بررسی دسترس‌پذیری) را اجرا کن و اخطارهای مرتبط را بررسی کن. در نسخهٔ رومیزی Word برای ویندوز، در Save As (ذخیره با نام) فرمت PDF را انتخاب کن. در Options (گزینه‌ها)، تیک Document structure tags for accessibility را نگه دار. مسیر مک یا نسخهٔ وب متفاوت است؛ صفحهٔ راهنمای مایکروسافت مسیر هرکدام را جدا نشان می‌دهد.\n\nقبل از فرستادن، یک بار سند را با صفحه‌خوان امتحان کن: آیا ترتیب خواندن منطقی است و می‌توان از عنوانی به عنوان بعدی رفت؟ ظاهر درست PDF به‌تنهایی این را تضمین نمی‌کند.\n\nعکس آرشیوی: Lommes؛ رایانهٔ مجهز به نمایشگر بریل | https://commons.wikimedia.org/wiki/File:Baum_David_System_90.jpg | CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/"
-  }
- },
- {
-  "at": "2026-12-12T15:14:00Z",
-  "cat": "free",
-  "source": "https://support.google.com/accounts/answer/3024190?hl=en",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/95/Google_data_center.jpg",
-  "caption": "",
-  "posted": true,
-  "silent": true,
-  "site_only": true,
-  "site": {
-   "title": "Google Takeout؛ اول یک خروجی کوچک بگیر، بعد آرشیو کامل",
-   "body": "اگر فقط می‌خواهی یک نسخه از داده‌های یک سرویس گوگل داشته باشی، لازم نیست از همهٔ حساب خروجی بگیری. در Google Takeout گزینهٔ Deselect all (لغو همهٔ انتخاب‌ها) را بزن و فقط سرویس موردنیازت را انتخاب کن. اگر گزینهٔ انتخاب زیربخش‌ها را دیدی، خروجی را به همان بخش‌هایی که لازم داری محدود کن.\n\nدر مرحلهٔ بعد، Export once (خروجی یک‌باره) و نوع فایل ZIP را انتخاب کن. آماده شدن آرشیو فوری نیست. بعد از دریافت، فایل را باز کن و چند موردی را که واقعاً لازم داری بررسی کن. اگر با داده‌های مهم سروکار داری، قبل از حذف هر چیزی یک نسخهٔ دوم هم در محل امن نگه دار. ساخت خروجی، داده‌های اصلی را از حساب پاک نمی‌کند.\n\nلینک دریافت یا فایل آرشیو را برای دیگران نفرست؛ بسته ممکن است اطلاعات شخصی بیشتری از چند فایل موردنظرت داشته باشد. برای ترفندهای کوتاه گوشی و حساب‌های آنلاین، کانال تک‌روز: https://t.me/techrooz_fa\n\nعکس آرشیوی: Lambtron؛ تصویر نمونه، نه محل نگهداری داده‌های حساب شما | https://commons.wikimedia.org/wiki/File:Google_data_center.jpg | CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/"
-  }
  }
 ]
