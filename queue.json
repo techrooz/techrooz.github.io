@@ -301,15 +301,6 @@
   }
  },
  {
-  "at": "2026-12-09T16:20:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-us/111106",
-  "posted": true,
-  "silent": true,
-  "link": true,
-  "caption": "⚡ <b>تماس ناشناس رو نمی‌خوای جواب بدی؟ حواست به تماس پیک هم باشه</b>\n\nدر تنظیمات Phone، گزینهٔ Screen Unknown Callers را ببین. اگر Silence را فعال کنی، تماس شماره‌های ذخیره‌نشده می‌تواند بی‌صدا به پیام‌گیر برود. قبل از فعال‌سازی، شماره‌هایی را که منتظرشان هستی ذخیره کن و روی گزینه‌های وابسته به منطقه حساب قطعی نکن.\n\n<a href=\"https://support.apple.com/en-us/111106\">منبع رسمی</a>"
- },
- {
   "at": "2026-12-09T17:00:00Z",
   "cat": "free",
   "source": "https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters",
@@ -804,6 +795,15 @@
   "silent": true
  },
  {
+  "at": "2026-12-13T05:50:00Z",
+  "cat": "mobile",
+  "source": "https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Apple_iPhone_15.jpg/1280px-Apple_iPhone_15.jpg",
+  "caption": "<b>آیفون سایلنته ولی می‌خوای زنگ یه نفر رو از دست ندی؟</b>\n\n۱) Contacts (مخاطبان) رو باز کن و همون نفر رو انتخاب کن.\n۲) Edit (ویرایش) ← Ringtone (آهنگ زنگ) ← Emergency Bypass رو روشن کن.\n۳) با یه تماس آزمایشی چک کن. این استثنا فقط برای همون مخاطبه؛ برای پیامک جداگانه Text Tone رو ببین.\n\nاین رو برای کسی بفرست که همیشه گوشیش سایلنته ولی منتظر تماس خونه‌ست.\n<a href=\"https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27\">راهنمای اپل</a> | عکس آرشیوی: <a href=\"https://commons.wikimedia.org/wiki/File:Apple_iPhone_15.jpg\">IPHONE 15</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.",
+  "posted": true,
+  "silent": true
+ },
+ {
   "at": "2026-11-02T12:00:00Z",
   "photo": "https://www.engadget.com/img/gallery/all-the-leaks-for-the-portal-prequel-f-stop-have-been-compiled-into-a-playable-game/l-intro-1793554498.jpg",
   "caption": "🎮 <b>بازی کنسل‌شده‌ی Valve زنده شد: پیش‌درآمد Portal رو حالا می‌شه بازی کرد!</b>\n\nاسمش <b>F-Stop</b> بود؛ یه بازی که Valve قبل از Portal ساخت و هیچ‌وقت منتشرش نکرد. مکانیکش؟ با دوربین از اشیا عکس می‌گرفتی و بعد همون اشیا رو توی دنیا جابه‌جا یا عوض می‌کردی 🤯\n\n🔹 توی یه لو رفتن عظیم (بیش از ۱۲ ترابایت داده‌ی Steam) فایل‌هاش بیرون اومد\n🔹 بعد کد منبع و نقشه‌هاش هم لو رفت\n🔹 طرفدارا همه رو کنار هم گذاشتن و الان یه نسخه‌ی کامل و قابل بازی ساختن؛ فقط بعضی تکسچرها و دیالوگ‌ها رو نداره\n\n💡 نظر تک‌روز: Valve هنوز هیچ واکنشی نشون نداده؛ شاید همین سروصدا باعث بشه یه روز رسمی برگرده!\n\n💬 دوست دارید Valve این بازی رو رسمی بسازه؟\n\n#گیم\n\n⚡ تک‌روز | @techrooz_fa",
@@ -938,14 +938,5 @@
   "posted": false,
   "silent": true,
   "hold": true
- },
- {
-  "at": "2026-12-13T05:50:00Z",
-  "cat": "mobile",
-  "source": "https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27",
-  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Apple_iPhone_15.jpg/1280px-Apple_iPhone_15.jpg",
-  "caption": "<b>آیفون سایلنته ولی می‌خوای زنگ یه نفر رو از دست ندی؟</b>\n\n۱) Contacts (مخاطبان) رو باز کن و همون نفر رو انتخاب کن.\n۲) Edit (ویرایش) ← Ringtone (آهنگ زنگ) ← Emergency Bypass رو روشن کن.\n۳) با یه تماس آزمایشی چک کن. این استثنا فقط برای همون مخاطبه؛ برای پیامک جداگانه Text Tone رو ببین.\n\nاین رو برای کسی بفرست که همیشه گوشیش سایلنته ولی منتظر تماس خونه‌ست.\n<a href=\"https://support.apple.com/en-ie/guide/iphone/iph21d43af5b/27/ios/27\">راهنمای اپل</a> | عکس آرشیوی: <a href=\"https://commons.wikimedia.org/wiki/File:Apple_iPhone_15.jpg\">IPHONE 15</a>، <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.",
-  "posted": false,
-  "silent": true
  }
 ]
