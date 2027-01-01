@@ -951,6 +951,8 @@
   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Epson_Perfection_V330_Photo-7864.jpg",
   "caption": "<b>از سه برگه عکس گرفتی؟ به‌جاش یک PDF بفرست</b>\n\n۱. روی اندروید، برنامهٔ Files by Google را باز کن و Scan (اسکن) را بزن.\n۲. برگهٔ اول را بگیر؛ برای بقیه Add (افزودن) را بزن. گوشه‌های کاغذ را در پیش‌نمایش چک کن.\n۳. Done (انجام شد) را بزن. فایل PDF را در Downloads (دانلودها) ← Scanned (اسکن‌شده‌ها) پیدا می‌کنی.\n\nقبل از فرستادن، فایل را باز کن و تعداد صفحه‌ها و خوانایی‌شان را چک کن. این راهنما را برای کسی بفرست که هر صفحه را جدا عکس می‌گیرد.\n\n<a href=\"https://support.google.com/files/answer/15598575\">راهنمای گوگل</a> | عکس نمونهٔ اسکنر رومیزی، نه رابط برنامه: <a href=\"https://commons.wikimedia.org/wiki/File:Epson_Perfection_V330_Photo-7864.jpg\">© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">مجوز</a>",
   "posted": false,
-  "silent": true
+  "silent": true,
+  "hold": true,
+  "hold_reason": "Repeated Telegram photo URL rejections; final network reset left delivery unconfirmed. Keep on hold until native delivery history is reconciled; do not retry automatically."
  }
 ]
